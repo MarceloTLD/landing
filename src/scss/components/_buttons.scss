@@ -1,6 +1,49 @@
+// Base button styles
 .btn {
-  display: flex;
+  display: inline-flex;
   padding: var(--form-padding);
   align-items: center;
   gap: var(--form-gap);
+  text-decoration: none;
+  border-radius: 4px;
+  border: 1px solid var(--color-border);
+  transition: var(--transition-config);
+  font-size: 1rem;
+  cursor: pointer;
+  justify-content: center;
+  text-align: center;
+
+  @media (max-width: 768px) {
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 0.9rem;
+    padding: 0.7rem 0.9rem;
+  }
+
+  // Primary button variant
+  &-primary, &.btn-primary {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+
+    &:hover {
+      background: var(--primary-dark, var(--primary));
+      border-color: var(--primary-dark, var(--primary));
+    }
+  }
+
+  // Secondary button variant
+  &-secondary, &.btn-secondary {
+    background: transparent;
+    color: var(--color-text);
+    border-color: var(--color-border);
+
+    &:hover {
+      background: var(--bg-secondary, var(--bg-body));
+      border-color: var(--primary);
+    }
+  }
 }

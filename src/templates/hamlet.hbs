@@ -32,12 +32,283 @@
     <header class='header'>
       {{> partial-header}}
     </header>
+    <b:if cond='data:view.isHomepage'>
+    {{!-- Hero Section --}}
+    <section class='hero-section'>
+      <div class='container'>
+        <div class='hero-content'>
+          <h1 class='hero-title'>Tu página web completa<br/>en un solo enlace</h1>
+          <p class='hero-description'>
+            Crea tu LinkBio profesional con tienda, blog, portafolio, formularios y más.
+            Todo administrado fácilmente desde Google Sheets. ¡Sin complicaciones técnicas!
+          </p>
+          <div class='hero-actions'>
+            <a href='#contacto' class='btn btn-primary'>🚀 Crear mi LinkBio</a>
+            <a href='#caracteristicas' class='btn btn-secondary'>Ver características</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    {{!-- Features Section --}}
+    <section class='features-section' id='caracteristicas'>
+      <div class='container'>
+        <div class='features-content'>
+          <h2 class='features-title'>Todo lo que necesitas<br/>sin complicaciones</h2>
+          <p class='features-description'>
+            LinkBio Kolectiva centraliza tu presencia digital desde Google Sheets.<br/>
+            Configuramos todo con ejemplos para que funcione al instante.
+          </p>
+        </div>
+        <div class="features-showcase">
+          <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+            <div class="feature-visual">
+              <div class="feature-icon" style="animation: 3s ease-in-out 0.5s infinite normal none running float;">⚙️</div>
+              <div class="feature-label">linkbio.xlsx</div>
+            </div>
+            <div class="feature-content">
+              <h3>Configuración LinkBio</h3>
+              <p>Controla imagen de fondo, logo, título, descripción, botones y formularios desde un archivo central.</p>
+            </div>
+          </div>
+          <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+            <div class="feature-visual">
+              <div class="feature-icon" style="animation: 3s ease-in-out 1s infinite normal none running float;">🛒</div>
+              <div class="feature-label">tienda.xlsx</div>
+            </div>
+            <div class="feature-content">
+              <h3>Tienda Completa</h3>
+              <p>Configura métodos de pago, moneda, opciones de envío y gestiona todo tu catálogo de productos.</p>
+            </div>
+          </div>
+          <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+            <div class="feature-visual">
+              <div class="feature-icon" style="animation: 3s ease-in-out 1.5s infinite normal none running float;">🎨</div>
+              <div class="feature-label">portafolio.xlsx</div>
+            </div>
+            <div class="feature-content">
+              <h3>Portafolio y Reseñas</h3>
+              <p>Logos de clientes, videos de proyectos y testimonios para destacar tu credibilidad.</p>
+            </div>
+          </div>
+          <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+            <div class="feature-visual">
+              <div class="feature-icon" style="animation: 3s ease-in-out 2s infinite normal none running float;">🗃️</div>
+              <div class="feature-label">basededatos.xlsx</div>
+            </div>
+            <div class="feature-content">
+              <h3>Base de Datos Central</h3>
+              <p>Almacena compradores y usuarios registrados. Autocompleta formularios cuando están logueados para una experiencia de navegación y compra más ágil.</p>
+            </div>
+          </div>
+        </div>
+        <div class="guarantee-badge">
+          <div class="badge-icon">✨</div>
+          <div class="badge-text">
+            <strong>Configuración completa incluida</strong><br/>
+            <span>Recibe los 4 archivos Excel pre-configurados con datos de ejemplo, fórmulas funcionales y documentación paso a paso. Cada archivo incluye instrucciones detalladas para personalizar tu contenido, desde la configuración básica hasta funciones avanzadas. Todo listo para usar desde el primer día.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    {{!-- How It Works Section --}}
+    <section class='how-it-works-section'>
+      <div class='container'>
+        <div class='how-it-works-header'>
+          <h2 class='how-it-works-title'>¿Cómo funciona? Es súper fácil</h2>
+          <p class='how-it-works-subtitle'>En solo 3 pasos simples tendrás tu LinkBio profesional funcionando</p>
+        </div>
+        <div class='steps-container'>
+          <div class='step-item step-full-width'>
+            <div class='step-number'>1</div>
+            <div class='step-content'>
+              <h3>Crea tu carpeta en Drive</h3>
+              <p>Crea una carpeta llamada "Linkbio" en tu Google Drive y otórganos permisos de editor al correo linkbio.kolectiva@gmail.com para que podamos configurar tus archivos.</p>
+            </div>
+          </div>
+          <div class='steps-grid'>
+            <div class='step-item'>
+              <div class='step-number'>2</div>
+              <div class='step-content'>
+                <h3>Nosotros configuramos todo</h3>
+                <p>Creamos y colocamos los archivos de Excel necesarios en tu carpeta. Los configuramos con tu dominio personalizado o te regalamos un subdominio miempresa.kolectiva.co</p>
+              </div>
+            </div>
+            <div class='step-item'>
+              <div class='step-number'>3</div>
+              <div class='step-content'>
+                <h3>¡Tu LinkBio está listo!</h3>
+                <p>Solo completa la información en los Excel que preparamos para ti. Tu LinkBio estará funcionando automáticamente.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    {{!-- Pricing Section --}}
+    <section class="pricing" id="precios">
+      <div class="container">
+        <div class="section-title">
+          <h2>Precios transparentes, resultados garantizados</h2>
+          <p>Elige el plan que mejor se adapte a tus necesidades y empieza a monetizar tu presencia digital</p>
+        </div>
+        <div class="pricing-cards">
+          <!-- Planes de pago (arriba) -->
+          <div class="pricing-paid-plans">
+            <div class="pricing-card animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+              <div class="plan-name">Plan Anual</div>
+              <div class="plan-price">$360K</div>
+              <div class="plan-period">Pago anual</div>
+              <ul class="plan-features">
+                <li>✅ LinkBio completo con todas las funciones</li>
+                <li>✅ Tienda con carrito de compras</li>
+                <li>✅ Blog profesional</li>
+                <li>✅ Portafolio digital</li>
+                <li>✅ Formularios adaptables</li>
+                <li>✅ Sistema de reseñas</li>
+                <li>✅ Soporte durante todo el año</li>
+                <li>✅ Actualizaciones incluidas</li>
+              </ul>
+              <a class="btn-primary" href="#contacto">Seleccionar Plan</a>
+            </div>
+            <div class="pricing-card featured animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+              <div class="plan-name">Plan Vitalicio</div>
+              <div class="plan-price">$3M</div>
+              <div class="plan-period">Pago único</div>
+              <ul class="plan-features">
+                <li>✅ Todas las funciones del plan anual</li>
+                <li>✅ Acceso de por vida</li>
+                <li>✅ Sin renovaciones</li>
+                <li>✅ Soporte vitalicio</li>
+                <li>✅ Futuras actualizaciones gratis</li>
+                <li>✅ Prioridad en nuevas funciones</li>
+                <li>✅ Ahorro del 150% a largo plazo</li>
+                <li>✅ Tranquilidad total</li>
+              </ul>
+              <a class="btn-primary" href="#contacto">¡Mejor Oferta!</a>
+            </div>
+          </div>
+          <!-- Plan gratuito (abajo, ancho completo) -->
+          <div class="pricing-free-plan">
+            <div class="pricing-card free-card animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+              <div class="free-plan-content">
+                <div class="free-plan-info">
+                  <div class="plan-name">Plan Gratuito</div>
+                  <div class="plan-price">$0</div>
+                  <div class="plan-period">Para siempre</div>
+                </div>
+                <div class="free-plan-features">
+                  <div class="features-column">
+                    <h4>✅ Incluye:</h4>
+                    <ul>
+                      <li>LinkBio básico</li>
+                      <li>Solo botones de enlaces</li>
+                      <li>Subdominio incluido</li>
+                      <li>Fácil de configurar</li>
+                    </ul>
+                  </div>
+                  <div class="features-column">
+                    <h4>❌ No incluye:</h4>
+                    <ul>
+                      <li>Tienda online</li>
+                      <li>Blog profesional</li>
+                      <li>Formularios avanzados</li>
+                      <li>Soporte técnico</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="free-plan-cta">
+                  <a class="btn-secondary" href="#contacto">Empezar Gratis</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    {{!-- Demo Section --}}
+    <section class='demo-section'>
+      <div class='container'>
+        <div class='demo-header'>
+          <h2 class='demo-title'>¡Mira cómo funciona en acción!</h2>
+          <p class='demo-description'>
+            Aquí tienes una demostración real de cómo se ve tu blog integrado.
+            Estos tutoriales te enseñan a sacar el máximo provecho de tu LinkBio Kolectiva.
+          </p>
+        </div>
+      </div>
+    </section>
+    </b:if>
     {{!-- Content --}}
     <div class='template'>
       <div class='container'>
         <main class='main'>
           {{> partial-main}}
         </main>
+        <section class="contact" id="contacto">
+          <div class="container">
+            <div class="section-title">
+              <h2>¿Listo para empezar?</h2>
+              <p>Completa el formulario y nosotros nos encargamos de todo. Solo necesitas crear una carpeta "Linkbio" en tu Drive y compartirla con nosotros.</p>
+            </div>
+            <div class="form-container">
+              <form id="contactForm" action="https://formsubmit.co/hola@kolectiva.co" method="POST" target="hidden_iframe">
+                <!-- FormSubmit.co configuration -->
+                <input type="hidden" name="_subject" value="Nueva solicitud de LinkBio"/>
+                <input type="hidden" name="_captcha" value="false"/>
+                <input type="hidden" name="_template" value="table"/>
+                <input type="hidden" name="_next" value="https://formsubmit.co/thanks"/>
+
+                <!-- Hidden iframe to prevent redirect -->
+                <iframe name="hidden_iframe" style="display:none;"></iframe>
+
+                <div class="form-group">
+                  <label for="instagram">Usuario de Instagram</label>
+                  <input id="instagram" name="instagram" placeholder="@tunombre" required="required" type="text"/>
+                </div>
+                <div class="form-group">
+                  <label for="whatsapp">Número de WhatsApp</label>
+                  <input id="whatsapp" name="whatsapp" placeholder="+57 3001234567" required="required" type="tel"/>
+                </div>
+                <div class="form-group">
+                  <label for="email">Correo electrónico</label>
+                  <input id="email" name="email" placeholder="tu@email.com" required="required" type="email"/>
+                </div>
+                <div class="form-group">
+                  <label for="driveLink">Enlace de tu carpeta "Linkbio" en Google Drive</label>
+                  <input id="driveLink" name="driveLink" placeholder="https://drive.google.com/drive/folders/..." required="required" type="url"/>
+                  <small style="color: #666; font-size: 0.8rem; margin-top: 0.5rem; display: block;">
+                    <strong>Instrucciones:</strong><br/>
+                    1. Crea una carpeta llamada "Linkbio" en tu Google Drive<br/>
+                    2. Comparte la carpeta con acceso de <strong>Editor</strong> a: <strong>linkbio.kolectiva@gmail.com</strong><br/>
+                    3. Copia y pega aquí el enlace de la carpeta<br/>
+                    4. Una vez configurado todo, podrás retirar el acceso si lo deseas
+                  </small>
+                </div>
+                <div class="form-group">
+                  <label for="domain">Dominio personalizado (opcional)</label>
+                  <input id="domain" name="domain" placeholder="miempresa.com (si no tienes, te regalamos un subdominio)" type="text"/>
+                  <small style="color: #666; font-size: 0.8rem; margin-top: 0.5rem; display: block;">Si no tienes dominio propio, te proporcionamos un subdominio gratuito como: <strong>miempresa.kolectiva.co</strong></small>
+                </div>
+                <div class="form-group">
+                  <label for="plan">Plan seleccionado</label>
+                  <select id="plan" name="plan" required="required" style="width: 100%; padding: 1rem; border: 2px solid #e5e7eb; border-radius: 10px; font-size: 1rem;">
+                    <option value="">Selecciona un plan</option>
+                    <option value="gratuito">Plan Gratuito - $0 COP</option>
+                    <option value="anual">Plan Anual - $360.000 COP</option>
+                    <option value="vitalicio">Plan Vitalicio - $3.000.000 COP</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="comments">Comentarios o dudas (opcional)</label>
+                  <textarea id="comments" name="comments" placeholder="Escribe aquí cualquier pregunta o requerimiento especial..."></textarea>
+                </div>
+                <button class="form-submit" type="submit">
+                  🚀 Enviar solicitud y empezar
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
         <footer class='footer'>
           {{> partial-footer}}
         </footer>

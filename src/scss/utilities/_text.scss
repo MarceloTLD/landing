@@ -17,3 +17,15 @@
     font-size: $value;
   }
 }
+
+// Animation utilities
+.animate-fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s, transform 0.8s;
+
+  &.animate-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

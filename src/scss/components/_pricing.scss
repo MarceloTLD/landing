@@ -1,0 +1,362 @@
+// Pricing Section
+// Component for pricing plans and cards
+
+.pricing {
+  padding: 4rem 0;
+  background: var(--bg-body);
+
+  @media (max-width: 768px) {
+    padding: 3rem 0;
+  }
+
+  @media (max-width: 480px) {
+    padding: 2rem 0;
+  }
+}
+
+.section-title {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  padding: 0 1rem;
+
+  @media (max-width: 768px) {
+    margin: 0 auto 2rem;
+    padding: 0 1.5rem;
+  }
+
+  @media (max-width: 480px) {
+    margin: 0 auto 1.5rem;
+    padding: 0 1rem;
+  }
+
+  h2 {
+    font-size: 2.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+    line-height: 1.3;
+
+    @media (max-width: 768px) {
+      font-size: 1.875rem;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.625rem;
+    }
+  }
+
+  p {
+    font-size: 1.125rem;
+    color: var(--color-text-secondary, var(--color-text));
+    line-height: 1.6;
+    margin: 0;
+    opacity: 0.8;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+}
+
+.pricing-cards {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+
+  @media (max-width: 768px) {
+    padding: 0 1.5rem;
+  }
+
+  @media (max-width: 480px) {
+    padding: 0 1rem;
+  }
+}
+
+// Planes de pago (arriba, en grid)
+.pricing-paid-plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+// Plan gratuito (abajo, ancho completo)
+.pricing-free-plan {
+  margin-top: 2rem;
+}
+
+.pricing-card {
+  background: var(--bg-body);
+  border: 2px solid var(--color-border);
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  transition: var(--transition-config);
+  position: relative;
+
+  &:hover {
+    border-color: var(--primary);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+  }
+
+  @media (max-width: 768px) {
+    padding: 1.5rem;
+    border-radius: 12px;
+  }
+
+  @media (max-width: 480px) {
+    padding: 1.25rem;
+    border-radius: 8px;
+  }
+
+  &.featured {
+    border-color: var(--primary);
+    background: linear-gradient(135deg, var(--bg-body) 0%, var(--bg-secondary, #f8f9fa) 100%);
+
+    &::before {
+      content: "MÁS POPULAR";
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--primary);
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    padding: 1.5rem;
+  }
+}
+
+.plan-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+}
+
+.plan-price {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.25rem;
+  line-height: 1;
+
+  @media (max-width: 480px) {
+    font-size: 2.5rem;
+  }
+}
+
+.plan-period {
+  font-size: 1rem;
+  color: var(--color-text-secondary, var(--color-text));
+  margin-bottom: 2rem;
+  opacity: 0.8;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  text-align: left;
+
+  li {
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
+    color: var(--color-text);
+    line-height: 1.5;
+    border-bottom: 1px solid var(--color-border);
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+}
+
+.btn-primary, .btn-secondary {
+  display: inline-block;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: var(--transition-config);
+  border: 2px solid transparent;
+  width: 100%;
+  text-align: center;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+
+  &:hover {
+    background: var(--primary-dark, var(--primary));
+    border-color: var(--primary-dark, var(--primary));
+    transform: translateY(-2px);
+  }
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+
+  &:hover {
+    background: var(--bg-secondary, var(--bg-body));
+    border-color: var(--primary);
+  }
+}
+
+// Plan gratuito especial
+.free-card {
+  text-align: left;
+
+  .free-plan-content {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 2rem;
+    align-items: center;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      text-align: center;
+    }
+  }
+}
+
+.free-plan-info {
+  @media (max-width: 768px) {
+    text-align: center;
+  }
+
+  .plan-name {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .plan-price {
+    font-size: 2rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .plan-period {
+    margin-bottom: 0;
+    font-size: 0.875rem;
+  }
+}
+
+.free-plan-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .features-column {
+    h4 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      color: var(--color-text);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        padding: 0.25rem 0;
+        font-size: 0.875rem;
+        color: var(--color-text-secondary, var(--color-text));
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+.free-plan-cta {
+  @media (max-width: 768px) {
+    text-align: center;
+  }
+
+  .btn-secondary {
+    width: auto;
+    min-width: 200px;
+
+    @media (max-width: 768px) {
+      width: 100%;
+    }
+  }
+}
+
+// Demo Section
+// Component for demonstration and tutorial introduction
+
+.demo-section {
+  padding: 4rem 0;
+  background: var(--bg-secondary, #f8f9fa);
+  text-align: center;
+}
+
+.demo-header {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.demo-title {
+  font-size: 2.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+  line-height: 1.3;
+
+  @media (max-width: 768px) {
+    font-size: 1.875rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 1.625rem;
+  }
+}
+
+.demo-description {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary, var(--color-text));
+  line-height: 1.6;
+  margin: 0;
+  opacity: 0.8;
+
+  @media (max-width: 768px) {
+    font-size: 1rem;
+  }
+}
