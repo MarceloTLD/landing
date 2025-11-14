@@ -1178,10 +1178,10 @@
           </div>
         </div>
         <div class='how-it-works-extra' style='margin-top:2.5em; text-align:center; max-width:700px; margin-left:auto; margin-right:auto; color:#333;'>
-          <strong>¿Por qué es gratis y tan potente?</strong><br />
-          Toda tu información se almacena en tu propio Google Drive, donde tendrás 4 archivos de Excel preconfigurados que funcionan como el "hosting" de tus datos. El frontend (lo que ven tus clientes) se sirve desde Cloudflare, una red global de alta velocidad.<br />
-          <b>Cloudflare incluye SSL gratis para que tu web siempre sea segura.</b><br />
-          <b>¿Hay límites de visitas?</b> El plan gratis de Cloudflare permite hasta 100.000 visitas al día, suficiente para casi cualquier negocio. Más detalles en la <a href="https://developers.cloudflare.com/workers/platform/limits/" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">documentación oficial</a>.
+          <strong>¿Por qué no pagas hosting ni base de datos?</strong><br />
+          El sistema utiliza tu propio Google Drive y la red gratuita de Cloudflare para alojar y mostrar tus datos. No hay costos ocultos: solo necesitas tus cuentas personales y respetar los límites gratuitos de cada servicio.<br />
+          <b>Cloudflare incluye SSL sin costo para que tu web siempre sea segura.</b><br />
+          <b>¿Hay límites de visitas?</b> El plan gratuito de Cloudflare permite hasta 100.000 visitas al día, suficiente para casi cualquier negocio. Más detalles en la <a href="https://developers.cloudflare.com/workers/platform/limits/" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">documentación oficial</a>.
         </div>
       </div>
     </section>
@@ -1195,19 +1195,19 @@
         <div class="pricing-vs-table" style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
           <div class="vs-card" style="background:#fff; border-radius:12px; box-shadow:0 2px 12px #0001; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px;">
             <h3>Shopify Basic</h3>
-            <div><a href="https://www.shopify.com/co/precios" target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas</a></div>
+            <div><a href="https://www.shopify.com/co/precios" target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas oficiales</a></div>
             <div class="vs-price">$912.000/año*</div>
             <div class="vs-note">(19 USD/mes, facturado anual)</div>
           </div>
           <div class="vs-card" style="background:#fff; border-radius:12px; box-shadow:0 2px 12px #0001; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px;">
             <h3>WordPress Commerce</h3>
-            <div><a href="https://wordpress.com/es/pricing/" target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas</a></div>
+            <div><a href="https://wordpress.com/es/pricing/" target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas oficiales</a></div>
             <div class="vs-price">$1.650.000/año*</div>
             <div class="vs-note">(34 USD/mes, facturado anual)</div>
           </div>
           <div class="vs-card" style="background:#fff; border-radius:12px; box-shadow:0 2px 12px #0001; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px;">
             <h3>Linktree Premium</h3>
-            <div><a href="https://linktr.ee/s/pricing" target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas</a></div>
+            <div><a href="https://linktr.ee/s/pricing" target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas oficiales</a></div>
             <div class="vs-price">$600.000/año*</div>
             <div class="vs-note">(50.000 COP/mes, facturado anual)</div>
           </div>
@@ -1417,6 +1417,13 @@
                   </select>
                 </div>
                 <div class="form-group">
+                  <label for="vendedor">Vendedor asignado</label>
+                  <select id="vendedor" name="vendedor" required="required" style="width: 100%; padding: 1rem; border: 2px solid #e5e7eb; border-radius: 10px; font-size: 1rem;">
+                    <option value="">Selecciona un vendedor</option>
+                  </select>
+                  <small style="color: #666; font-size: 0.8rem; margin-top: 0.5rem; display: block;">Elige el vendedor que te está asesorando o que te contactó.</small>
+                </div>
+                <div class="form-group">
                   <label for="comments">Comentarios o dudas (opcional)</label>
                   <textarea id="comments" name="comments" placeholder="Escribe aquí cualquier pregunta o requerimiento especial..."></textarea>
                 </div>
@@ -1428,6 +1435,30 @@
                   🚀 Enviar solicitud y empezar
                 </button>
                 <script>
+                  // Llenar el selector de vendedores solo con el campo 'Nombre' desde el AppScript
+                  fetch('https://script.google.com/macros/s/AKfycbxY3_KL6WIXPXMvTQxa-8b9OUe8EDplEQkeqrE8XYIr0bwCZu2nuh5MHoJijuz3SL1AUg/exec')
+                    .then(response => response.json())
+                    .then(data => {
+                      var vendedorSelect = document.getElementById('vendedor');
+                      if (Array.isArray(data)) {
+                        data.forEach(function(vendedor) {
+                          if (vendedor.Nombre) {
+                            var option = document.createElement('option');
+                            option.value = vendedor.Nombre;
+                            option.textContent = vendedor.Nombre;
+                            vendedorSelect.appendChild(option);
+                          }
+                        });
+                      }
+                    })
+                    .catch(() => {
+                      var vendedorSelect = document.getElementById('vendedor');
+                      var option = document.createElement('option');
+                      option.value = '';
+                      option.textContent = 'No disponible';
+                      vendedorSelect.appendChild(option);
+                    });
+
                   document.getElementById('contactForm').addEventListener('submit', function(e) {
                     e.preventDefault();
                     var form = e.target;
@@ -1438,6 +1469,7 @@
                       'Drive: ' + form.driveLink.value,
                       'Dominio: ' + form.domain.value,
                       'Plan: ' + form.plan.value,
+                      'Vendedor: ' + form.vendedor.value,
                       'Comentarios: ' + (form.comments.value || '-')
                     ];
                     var data = dataArr.filter(Boolean).join('\n');
