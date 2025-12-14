@@ -8,11 +8,15 @@ Default markups for all widgets
   {{!-- Clean all inclusions of all widgets automatically  --}}
   {{> super.defaultmarkups}}
   <b:defaultmarkup type='Common'>
+    {{!-- Meteor icons --}}
     {{!-- Hamlet functions --}}
     {{> super.functions}}
     {{!-- Components and widgets --}}
     {{> folder.components}}
     {{> folder.widgets}}
+    {{!-- Pricing inclusions --}}
+    {{> pricing-header }}
+    {{> pricing-features }}
   </b:defaultmarkup>
   {{!-- Add default markups for all widgets --}}
   <b:defaultmarkup type='All'>

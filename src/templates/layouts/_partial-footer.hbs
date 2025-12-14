@@ -2,7 +2,50 @@
 Partial: Footer content
 @author zkreations
 --}}
-<div class="footer-content">
+<b:section id='footer-legal' maxwidgets='1'>
+  <b:widget id='PageList10' type='PageList' title='Legal' locked='true'>
+    <b:includable id='main'>
+      <div class="footer-legal" style="text-align:center;margin:1em 0;font-size:0.97em;color:#666;display: flex;justify-content: center;gap: 1em;flex-wrap: wrap;">
+        <b:loop var='link' values='data:links'>
+          <a expr:href='data:link.href' style='color:#059669; text-decoration:underline;'><data:link.title /></a>
+        </b:loop>
+      </div>
+    </b:includable>
+  </b:widget>
+</b:section>
+
+<b:section id="footer" class="footer-content" maxwidgets='3'>
+  {{!-- Sobre la web --}}
+  <b:widget id='Text9' type='Text' title='Sobre la web' locked='true'>
+      <b:includable id='main'>
+        <h3>🔗 <data:title/></h3>
+        <p style="margin-top:0;margin-bottom:2rem;font-size:1rem;opacity:0.8;"><data:content/></p>
+      </b:includable>
+  </b:widget>
+
+  {{!-- Redes sociales --}}
+  <b:widget id='LinkList9' type='LinkList' title='Redes sociales' locked='true'>
+    <b:includable id='main'>
+      <ul class='social-links'>
+        <b:loop var='link' values='data:links'>
+          <a expr:href='data:link.target'><b:include name='@meteor' data='{ icon: data:link.name }' /></a>
+        </b:loop>
+      </ul>
+    </b:includable>
+  </b:widget>
+  
+  {{!-- Derechos de author --}}
+  <b:widget id='Text10' type='Text' title='Derechos de autor' locked='true' visible='true'>
+      <b:includable id='main'>
+        <b:if cond='data:content'>
+            <p><data:content/></p>
+          <b:else/>
+            <p>© 2025 LinkBio Kolectiva. Todos los derechos reservados.</p>
+        </b:if>
+      </b:includable>
+  </b:widget>
+</b:section>
+{{!-- <div class="footer-content">
   <h3>🔗 LinkBio Kolectiva</h3>
   <p>Transformamos tu presencia digital en una herramienta de ventas poderosa</p>
   <div class="social-links">
@@ -32,4 +75,4 @@ Partial: Footer content
     </a>
   </div>
   <p>© 2025 LinkBio Kolectiva. Todos los derechos reservados.</p>
-</div>
+</div> --}}

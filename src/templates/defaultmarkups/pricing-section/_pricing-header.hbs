@@ -1,0 +1,11 @@
+<b:includable id='pricing:plan-card.header'>
+    <b:if cond='contains(data:content, "{") and contains(data:content, "}")'>
+        <b:with var='obj' expr:value='data:content'>
+            <div class="plan-name" bis_skin_checked="1"><data:obj.name/></div>
+            <div class="plan-price" bis_skin_checked="1"><data:obj.price/> <br/> <span style="font-size:0.85em; color:#666;">(≈ <data:obj.priceDollar/>)</span></div>
+            <div class="plan-period" bis_skin_checked="1"><data:obj.period/></div>
+        </b:with>
+    <b:else/>
+        <data:item/>
+    </b:if>
+</b:includable>

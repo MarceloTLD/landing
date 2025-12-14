@@ -1,0 +1,18 @@
+<b:includable id='main'>
+    <b:if cond='contains(data:content, "{") and contains(data:content, "}")'>
+        <b:with var='obj' expr:value='data:content'>
+            <section class='hero-section'>
+                <div class='container'>
+                <div class='hero-content'>
+                    <h1 class='hero-title'><data:obj.title /></h1>
+                    <p class='hero-description'><data:obj.description /></p>
+                    <div class='hero-actions'>
+                    <a href='#contacto' class='btn btn-primary'>🚀 Crear mi LinkBio</a>
+                    <a href='#caracteristicas' class='btn btn-secondary'>Ver características</a>
+                    </div>
+                </div>
+                </div>
+            </section>
+        </b:with>
+    </b:if>
+</b:includable>

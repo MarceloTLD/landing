@@ -99,7 +99,7 @@
       /*
       All styles
       =====================*/
-      :root{--transition-config:.5s cubic-bezier(.54,0,.1,1);--sidebar-gap:2rem;--form-padding:.75rem 1rem;--form-gap:.75rem;--comment-gap:2rem;--sidebar-width:320px;--container:1100px;--typo-border-color:var(--color-border);--font-open-sans:"Open Sans",sans-serif;--font-system:-apple-system,BlinkMacSystemFont,"Segoe UI","Roboto","Oxygen","Ubuntu","Cantarell","Fira Sans","Droid Sans","Helvetica Neue",sans-serif}html{-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;line-height:1.5}*,:before,:after{box-sizing:border-box}html,body{height:100%}*{margin:0}fieldset,legend{padding:0}iframe,fieldset{border-width:0}a{color:inherit;text-decoration:none}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit;overflow-wrap:break-word}address{font-style:normal;line-height:inherit}abbr[title]{text-decoration:underline dotted}b,strong{font-weight:bolder}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;line-height:inherit;color:inherit;border-width:0;padding:0}textarea:focus,input:focus{outline:none}textarea{resize:vertical}button,select{text-transform:none}button,[type=button],[type=reset],[type=submit]{-webkit-appearance:button;vertical-align:middle;background-color:#0000;display:inline-block}button:not(:disabled),[type=button]:not(:disabled),[type=reset]:not(:disabled),[type=submit]:not(:disabled){cursor:pointer}progress{vertical-align:baseline}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}[hidden]{display:none}ol,ul,dl,dd{padding:0;list-style:none}table{border-collapse:collapse;max-width:100%}tbody,td,th,thead,tr{text-align:inherit;border-width:0}tr>*{word-break:normal;padding:.75rem}img,svg,video,canvas{height:auto}source{display:none}img,svg,video,canvas,iframe,embed,object{max-width:100%;display:block}audio,video{width:100%}:where(.item-control,.blog-admin),:where(.section.no-items){display:none}ins.adsbygoogle[data-ad-status=unfilled]{display:none!important}body{font-family:var(--font-system);background-color:var(--bg-body);color:var(--color-text)}a{color:var(--primary)}.container{max-width:var(--container);margin-left:auto;margin-right:auto;padding-left:2rem;padding-right:2rem}@media (width<=768px){.container{padding-left:1.5rem;padding-right:1.5rem}}@media (width<=480px){.container{padding-left:1rem;padding-right:1rem}}.template{padding-top:4rem}.btn{padding:var(--form-padding);align-items:center;gap:var(--form-gap);border:1px solid var(--color-border);transition:var(--transition-config);cursor:pointer;text-align:center;border-radius:4px;justify-content:center;font-size:1rem;text-decoration:none;display:inline-flex}@media (width<=768px){.btn{padding:.75rem 1rem;font-size:.95rem}}@media (width<=480px){.btn{padding:.7rem .9rem;font-size:.9rem}}.btn-primary,.btn.btn-primary{background:var(--primary);color:#fff;border-color:var(--primary)}.btn-primary:hover,.btn.btn-primary:hover{background:var(--primary-dark,var(--primary));border-color:var(--primary-dark,var(--primary))}.btn-secondary,.btn.btn-secondary{color:var(--color-text);border-color:var(--color-border);background:0 0}.btn-secondary:hover,.btn.btn-secondary:hover{background:var(--bg-secondary,var(--bg-body));border-color:var(--primary)}.cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:1rem;display:grid}.card{background-color:var(--bg-post)}.card-content{display:block;position:relative}.card-content.has-image{--card-body-bg:linear-gradient(to bottom,transparent 25%,#000000bf 100%);--color-title:#fff;--color-text:#fff}.card-image{-o-object-fit:cover;object-fit:cover;width:100%;height:100%;position:absolute;inset:0}.card-meta{background:var(--card-body-bg,transparent);aspect-ratio:9/10;flex-direction:column;justify-content:flex-end;padding:3rem;display:flex;position:relative}.card-title{font-family:var(--font-title-family);color:var(--color-title);font-size:1.45rem;font-weight:800}.card-snippet{color:var(--color-text);opacity:.75;margin-top:1rem}.comments>*+*,.comments-content>*+*{margin-top:var(--comment-gap)}.comments-title{margin-bottom:2rem;font-size:1.25rem}.comments-replies{margin-top:var(--comment-gap);border-left:2px solid var(--color-border);padding-left:1.5rem}.comments-replies>*+*{margin-top:2rem}.comments-replies:not(:where(.has-reply-form,.has-replies)){display:none}.comment-header{align-items:center;gap:1rem;margin-bottom:1rem;display:flex}.comment-iframe{background-color:var(--bg-post);padding:1rem}.comment-iframe iframe{width:100%}.comment-author{align-items:center;gap:.5rem;display:flex}.comment-badge{--i-size:18px}.comment-time{display:block}.comment-footer{margin-top:1rem}.comment-restore-button{border:1px solid var(--color-border);width:100%;padding:1rem}.comment-restore-button:not(.is-replying){display:none}.comment-reply-button{border:1px solid var(--color-border);margin-right:.5rem;padding:.25rem .75rem}.contact{background:var(--bg-secondary,#f8f9fa);padding:4rem 0}@media (width<=768px){.contact{padding:3rem 0}}@media (width<=480px){.contact{padding:2rem 0}}@media (width<=768px){.section-title{margin:0 auto 2rem;padding:0 1.5rem}}@media (width<=480px){.section-title{margin:0 auto 1.5rem;padding:0 1rem}}@media (width<=768px){.section-title h2{font-size:1.875rem}}@media (width<=480px){.section-title h2{font-size:1.625rem}}@media (width<=768px){.section-title p{font-size:1rem}}.form-container{background:var(--bg-body);border:1px solid var(--color-border);border-radius:16px;max-width:600px;margin:0 auto;padding:2.5rem;box-shadow:0 4px 20px #0000000d}@media (width<=768px){.form-container{border-radius:12px;padding:2rem}}@media (width<=480px){.form-container{border-radius:8px;padding:1.5rem}}.form-group{margin-bottom:1.5rem}.form-group:last-of-type{margin-bottom:2rem}label{color:var(--color-text);margin-bottom:.5rem;font-size:1rem;font-weight:600;display:block}input,textarea,select{border:2px solid var(--color-border);width:100%;font-size:1rem;font-family:var(--font-system);background:var(--bg-body);color:var(--color-text);transition:var(--transition-config);border-radius:10px;padding:1rem}input:focus,textarea:focus,select:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(var(--primary-rgb,59,130,246),.1);outline:none}input::-moz-placeholder,textarea::-moz-placeholder,select::-moz-placeholder{color:var(--color-text-secondary,var(--color-text));opacity:.6}input::placeholder,textarea::placeholder,select::placeholder{color:var(--color-text-secondary,var(--color-text));opacity:.6}textarea{resize:vertical;min-height:120px}select{cursor:pointer}select option{background:var(--bg-body);color:var(--color-text)}.form-submit{background:var(--primary);color:#fff;cursor:pointer;width:100%;transition:var(--transition-config);border:none;border:2px solid var(--primary);border-radius:12px;padding:1.25rem 2rem;font-size:1.125rem;font-weight:600}.form-submit:hover{background:var(--primary-dark,var(--primary));border-color:var(--primary-dark,var(--primary));box-shadow:0 6px 20px rgba(var(--primary-rgb,59,130,246),.3);transform:translateY(-2px)}.form-submit:active{transform:translateY(0)}.form-submit:focus{box-shadow:0 0 0 3px rgba(var(--primary-rgb,59,130,246),.2);outline:none}small{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin-top:.5rem;font-size:.875rem;line-height:1.4;display:block}small strong{color:var(--primary);font-weight:600}input:invalid:not(:placeholder-shown),textarea:invalid:not(:placeholder-shown),select:invalid:not(:placeholder-shown){border-color:#ef4444}input:invalid:not(:placeholder-shown),textarea:invalid:not(:placeholder-shown),select:invalid:not(:placeholder-shown){border-color:#ef4444}input:valid,textarea:valid,select:valid{border-color:var(--color-border)}.form-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}input:focus-visible,textarea:focus-visible,select:focus-visible,.form-submit:focus-visible{outline:2px solid var(--primary);outline-offset:2px}.footer{text-align:center;background:var(--bg-secondary,#f8f9fa);border-top:1px solid var(--color-border);margin-top:2.5rem;padding:3rem 0 2rem}@media (width<=768px){.footer{margin-top:2rem;padding:2rem 0 1.5rem}}@media (width<=480px){.footer{margin-top:1.5rem;padding:1.5rem 0 1rem}}.footer-content{max-width:600px;margin:0 auto;padding:0 1rem}@media (width<=768px){.footer-content{padding:0 1.5rem}}@media (width<=480px){.footer-content{padding:0 1rem}}.footer-content h3{color:var(--color-text);margin-bottom:1rem;font-size:1.5rem;font-weight:600;line-height:1.3}@media (width<=768px){.footer-content h3{font-size:1.375rem}}.footer-content p{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin-bottom:2rem;font-size:1rem;line-height:1.6}.footer-content p:last-child{opacity:.6;margin-top:2rem;margin-bottom:0;font-size:.875rem}@media (width<=768px){.footer-content p{font-size:.95rem}}.social-links{justify-content:center;gap:1rem;margin-bottom:2rem;display:flex}.social-links a{background:var(--bg-body);border:2px solid var(--color-border);width:3rem;height:3rem;color:var(--color-text);transition:var(--transition-config);border-radius:50%;justify-content:center;align-items:center;font-size:1.25rem;text-decoration:none;display:flex}.social-links a svg{stroke:currentColor;width:1.25rem;height:1.25rem}.social-links a:hover{background:var(--primary);border-color:var(--primary);color:#fff;transform:translateY(-2px)}.social-links a:focus{box-shadow:0 0 0 3px rgba(var(--primary-rgb,59,130,246),.2);outline:none}@media (width<=480px){.social-links a{width:2.75rem;height:2.75rem;font-size:1.125rem}.social-links a svg{width:1.125rem;height:1.125rem}}.form-label{margin-bottom:var(--form-gap);display:block}.form-section:not(:first-child){margin-top:1.5rem}.form-control{padding:var(--form-padding);border:1px solid var(--color-border);width:100%}.form-control:focus{border-color:var(--primary);outline:none}.header{text-align:center;background:var(--body-background);background-size:cover;background-color:var(--body-background-color);padding:1.5rem 0}@media (width<=768px){.header{padding:1rem 0}}@media (width<=480px){.header{padding:1.75rem 0}}.header-logo{justify-content:center;padding:0 1rem;display:flex}@media (width<=768px){.header-logo{padding:0 1.5rem}}@media (width<=480px){.header-logo{padding:0 1rem}}.header-title{font-size:1.75rem}@media (width<=768px){.header-title{font-size:1.5rem}}@media (width<=480px){.header-title{font-size:1.25rem}}.header-title a{color:var(--color-header-title)}.header-subtitle{color:var(--color-header-subtitle);font-size:1.25rem}@media (width<=768px){.header-subtitle{font-size:1.125rem}}@media (width<=480px){.header-subtitle{font-size:1rem}}.header-bars{left:2rem}.header-bars:before{pointer-events:var(--switch-bars,none);opacity:var(--switch-bars,0)}.header-search{right:2rem}.header-search:before{pointer-events:var(--switch-search,none);opacity:var(--switch-search,0)}.header .google-auto-placed{display:none!important}.hero-section{text-align:center;background:var(--bg-body);border-bottom:1px solid var(--color-border);padding:3rem 0}@media (width<=768px){.hero-section{padding:2rem 0}}@media (width<=480px){.hero-section{padding:1.5rem 0}}.hero-content{max-width:700px;margin:0 auto;padding:0 1rem}@media (width<=768px){.hero-content{max-width:100%;padding:0 1.5rem}}@media (width<=480px){.hero-content{padding:0 1rem}}.hero-title{color:var(--color-text);margin-bottom:1rem;font-size:2.5rem;font-weight:600;line-height:1.3}@media (width<=768px){.hero-title{font-size:2rem}}@media (width<=480px){.hero-title{font-size:1.75rem}}.hero-description{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin-bottom:2rem;font-size:1.125rem;line-height:1.6}@media (width<=768px){.hero-description{font-size:1rem}}.hero-actions{justify-content:center;align-items:center;gap:1rem;max-width:760px;margin:0 auto;display:flex}.hero-actions .btn{white-space:nowrap;text-align:center;flex:0 0 calc(50% - .5rem);justify-content:center;align-items:center;gap:.5rem;max-width:calc(50% - .5rem);display:inline-flex}@media (width<=768px){.hero-actions .btn{flex:0 0 calc(50% - .5rem);max-width:calc(50% - .5rem)}}@media (width<=420px){.hero-actions{flex-direction:column;gap:.75rem}.hero-actions .btn{flex:1 0 100%;width:100%;max-width:100%}}.features-section{text-align:center;background:var(--bg-body);padding:3rem 0}@media (width<=768px){.features-section{padding:2rem 0}}@media (width<=480px){.features-section{padding:1.5rem 0}}.features-content{max-width:700px;margin:0 auto;padding:0 1rem}@media (width<=768px){.features-content{padding:0 1.5rem}}@media (width<=480px){.features-content{padding:0 1rem}}.features-title{color:var(--color-text);margin-bottom:1rem;font-size:2rem;font-weight:600;line-height:1.3}@media (width<=768px){.features-title{font-size:1.75rem}}@media (width<=480px){.features-title{font-size:1.5rem}}.features-description{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin:0 0 3rem;font-size:1.125rem;line-height:1.6}@media (width<=768px){.features-description{font-size:1rem}}.features-showcase{grid-template-columns:repeat(2,1fr);gap:2rem;max-width:1000px;margin:0 auto;padding:0 1rem;display:grid}@media (width<=768px){.features-showcase{grid-template-columns:repeat(2,1fr);gap:1.5rem;padding:0 1.5rem}}@media (width<=640px){.features-showcase{grid-template-columns:1fr;gap:1.5rem;padding:0 1rem}}@media (width<=480px){.features-showcase{grid-template-columns:1fr;gap:1.5rem;padding:0 1rem}}.feature-item{background:var(--bg-body);border:1px solid var(--color-border);text-align:center;transition:var(--transition-config);border-radius:8px;padding:1.5rem}.feature-item:hover{border-color:var(--primary);box-shadow:0 4px 12px #0000001a}@media (width<=768px){.feature-item{padding:1.25rem}}@media (width<=480px){.feature-item{padding:1rem}}.feature-visual{margin-bottom:1rem}.feature-icon{margin-bottom:.5rem;font-size:2.5rem;display:block}.feature-label{color:var(--color-text-secondary,var(--color-text));background:var(--bg-secondary,#f8f9fa);opacity:.8;border-radius:4px;padding:.25rem .5rem;font-family:monospace;font-size:.875rem;display:inline-block}.feature-content h3{color:var(--color-text);margin-bottom:.75rem;font-size:1.25rem;font-weight:600}@media (width<=768px){.feature-content h3{font-size:1.125rem}}.feature-content p{color:var(--color-text-secondary,var(--color-text));opacity:.9;margin:0;font-size:.95rem;line-height:1.5}@media (width<=768px){.feature-content p{font-size:.875rem}}@keyframes float{0%,to{transform:translateY(0)}50%{transform:translateY(-8px)}}.guarantee-badge{background:var(--bg-body);border:2px solid var(--primary);text-align:left;border-radius:12px;justify-content:center;align-items:center;gap:1rem;width:100%;margin:3rem 0 0;padding:1.5rem;display:flex}@media (width<=768px){.guarantee-badge{text-align:center;flex-direction:column;gap:.75rem;margin:2rem 0 0;padding:1.25rem}}@media (width<=480px){.guarantee-badge{border-radius:8px;margin:1.5rem 0 0;padding:1rem}}.badge-icon{flex-shrink:0;font-size:2rem}@media (width<=768px){.badge-icon{font-size:1.75rem}}.badge-text{color:var(--color-text);flex:1}.badge-text strong{color:var(--primary);margin-bottom:.5rem;font-size:1.25rem;font-weight:600;display:block}.badge-text span{color:var(--color-text-secondary,var(--color-text));opacity:.9;font-size:1rem;line-height:1.5;display:block}@media (width<=768px){.badge-text strong{font-size:1.125rem}.badge-text span{font-size:.95rem}}.how-it-works-section{background:var(--bg-secondary,#f8f9fa);padding:4rem 0}@media (width<=768px){.how-it-works-section{padding:3rem 0}}@media (width<=480px){.how-it-works-section{padding:2rem 0}}.how-it-works-header{text-align:center;max-width:600px;margin:0 auto 3rem;padding:0 1rem}@media (width<=768px){.how-it-works-header{margin:0 auto 2rem;padding:0 1.5rem}}@media (width<=480px){.how-it-works-header{margin:0 auto 1.5rem;padding:0 1rem}}.how-it-works-title{color:var(--color-text);margin-bottom:1rem;font-size:2.25rem;font-weight:600;line-height:1.3}@media (width<=768px){.how-it-works-title{font-size:1.875rem}}@media (width<=480px){.how-it-works-title{font-size:1.625rem}}.how-it-works-subtitle{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin:0;font-size:1.125rem;line-height:1.6}@media (width<=768px){.how-it-works-subtitle{font-size:1rem}}.steps-container{max-width:1000px;margin:0 auto;padding:0 1rem}@media (width<=768px){.steps-container{padding:0 1.5rem}}@media (width<=480px){.steps-container{padding:0 1rem}}.step-full-width{margin-bottom:2rem}@media (width<=768px){.step-full-width{margin-bottom:1.5rem}}@media (width<=480px){.step-full-width{margin-bottom:1rem}}.steps-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;display:grid}@media (width<=768px){.steps-grid{grid-template-columns:1fr;gap:1.5rem}}@media (width<=640px){.steps-grid{grid-template-columns:1fr;gap:1.5rem}}@media (width<=480px){.steps-grid{grid-template-columns:1fr;gap:1rem}}.step-item{background:var(--bg-body);border:1px solid var(--color-border);transition:var(--transition-config);border-radius:12px;align-items:flex-start;gap:1.5rem;padding:2rem;display:flex}.step-item:hover{border-color:var(--primary);box-shadow:0 6px 20px #0000001a}@media (width<=480px){.step-item{text-align:center;flex-direction:column;gap:1rem;padding:1.5rem}}.step-number{background:var(--primary);color:#fff;border-radius:50%;flex-shrink:0;justify-content:center;align-items:center;width:3rem;height:3rem;font-size:1.5rem;font-weight:700;display:flex}@media (width<=480px){.step-number{width:2.5rem;height:2.5rem;font-size:1.25rem}}.step-content{flex:1}.step-content h3{color:var(--color-text);margin-bottom:.75rem;font-size:1.375rem;font-weight:600;line-height:1.3}@media (width<=768px){.step-content h3{font-size:1.25rem}}.step-content p{color:var(--color-text-secondary,var(--color-text));opacity:.9;margin:0;font-size:1rem;line-height:1.6}@media (width<=768px){.step-content p{font-size:.95rem}}.i{stroke-width:var(--i-stroke,2);width:var(--i-size,24px);height:var(--i-size,24px);stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;fill:none}.message{text-align:center;font-size:1.25rem}.blog-pager{justify-content:center;gap:1rem;margin-top:2.5rem;display:flex}.pager-button{color:var(--color-text);border:1px solid var(--color-border);align-items:center;gap:.5rem;padding:.75rem;display:flex}.pager-button:hover{color:var(--primary)}.post{max-width:720px;margin-left:auto;margin-right:auto}.post-header{text-align:center;padding-bottom:2rem}.post-date{text-transform:capitalize;margin-top:.5rem;display:block}.post-title{color:var(--color-title);font-size:1.7rem;font-family:var(--font-title-family);font-weight:800}.post-body{font-size:1.125rem;line-height:1.75}.post-body :where(h1,h2,h3,h4,h5,h6){font-family:var(--font-title-family);color:var(--color-title)}.post-comment{margin-top:2rem}.pricing{background:var(--bg-body);padding:4rem 0}@media (width<=768px){.pricing{padding:3rem 0}}@media (width<=480px){.pricing{padding:2rem 0}}.section-title{text-align:center;max-width:700px;margin:0 auto 3rem;padding:0 1rem}@media (width<=768px){.section-title{margin:0 auto 2rem;padding:0 1.5rem}}@media (width<=480px){.section-title{margin:0 auto 1.5rem;padding:0 1rem}}.section-title h2{color:var(--color-text);margin-bottom:1rem;font-size:2.25rem;font-weight:600;line-height:1.3}@media (width<=768px){.section-title h2{font-size:1.875rem}}@media (width<=480px){.section-title h2{font-size:1.625rem}}.section-title p{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin:0;font-size:1.125rem;line-height:1.6}@media (width<=768px){.section-title p{font-size:1rem}}.pricing-cards{max-width:1000px;margin:0 auto;padding:0 1rem}@media (width<=768px){.pricing-cards{padding:0 1.5rem}}@media (width<=480px){.pricing-cards{padding:0 1rem}}.pricing-paid-plans{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2rem;margin-bottom:2rem;display:grid}@media (width<=768px){.pricing-paid-plans{grid-template-columns:1fr;gap:1.5rem}}@media (width<=640px){.pricing-paid-plans{grid-template-columns:1fr;gap:1.5rem}}@media (width<=480px){.pricing-paid-plans{grid-template-columns:1fr;gap:1rem}}.pricing-free-plan{margin-top:2rem}.pricing-card{background:var(--bg-body);border:2px solid var(--color-border);text-align:center;transition:var(--transition-config);border-radius:16px;padding:2rem;position:relative}.pricing-card:hover{border-color:var(--primary);transform:translateY(-4px);box-shadow:0 8px 25px #0000001a}@media (width<=768px){.pricing-card{border-radius:12px;padding:1.5rem}}@media (width<=480px){.pricing-card{border-radius:8px;padding:1.25rem}}.pricing-card.featured{border-color:var(--primary);background:linear-gradient(135deg,var(--bg-body)0%,var(--bg-secondary,#f8f9fa)100%)}.pricing-card.featured:before{content:"MÁS POPULAR";background:var(--primary);color:#fff;letter-spacing:.5px;border-radius:20px;padding:.5rem 1.5rem;font-size:.75rem;font-weight:700;position:absolute;top:-12px;left:50%;transform:translate(-50%)}@media (width<=480px){.pricing-card{padding:1.5rem}}.plan-name{color:var(--color-text);margin-bottom:.5rem;font-size:1.5rem;font-weight:600}.plan-price{color:var(--primary);margin-bottom:.25rem;font-size:3rem;font-weight:700;line-height:1}@media (width<=480px){.plan-price{font-size:2.5rem}}.plan-period{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin-bottom:2rem;font-size:1rem}.plan-features{text-align:left;margin:0 0 2rem;padding:0;list-style:none}.plan-features li{color:var(--color-text);border-bottom:1px solid var(--color-border);padding:.5rem 0;font-size:.95rem;line-height:1.5}.plan-features li:last-child{border-bottom:none}.btn-primary,.btn-secondary{transition:var(--transition-config);text-align:center;border:2px solid #0000;border-radius:8px;width:100%;padding:1rem 2rem;font-size:1rem;font-weight:600;text-decoration:none;display:inline-block}.btn-primary{background:var(--primary);color:#fff;border-color:var(--primary)}.btn-primary:hover{background:var(--primary-dark,var(--primary));border-color:var(--primary-dark,var(--primary));transform:translateY(-2px)}.btn-secondary{color:var(--color-text);border-color:var(--color-border);background:0 0}.btn-secondary:hover{background:var(--bg-secondary,var(--bg-body));border-color:var(--primary)}.free-card{text-align:left}.free-card .free-plan-content{grid-template-columns:auto 1fr auto;align-items:center;gap:2rem;display:grid}@media (width<=768px){.free-card .free-plan-content{text-align:center;grid-template-columns:1fr;gap:1.5rem}.free-plan-info{text-align:center}}.free-plan-info .plan-name{margin-bottom:.25rem;font-size:1.25rem}.free-plan-info .plan-price{margin-bottom:.25rem;font-size:2rem}.free-plan-info .plan-period{margin-bottom:0;font-size:.875rem}.free-plan-features{grid-template-columns:1fr 1fr;gap:2rem;display:grid}@media (width<=480px){.free-plan-features{grid-template-columns:1fr;gap:1rem}}.free-plan-features .features-column h4{color:var(--color-text);margin-bottom:.75rem;font-size:1rem;font-weight:600}.free-plan-features .features-column ul{margin:0;padding:0;list-style:none}.free-plan-features .features-column ul li{color:var(--color-text-secondary,var(--color-text));border-bottom:none;padding:.25rem 0;font-size:.875rem}@media (width<=768px){.free-plan-cta{text-align:center}}.free-plan-cta .btn-secondary{width:auto;min-width:200px}@media (width<=768px){.free-plan-cta .btn-secondary{width:100%}}.demo-section{background:var(--bg-secondary,#f8f9fa);text-align:center;padding:4rem 0}.demo-header{max-width:700px;margin:0 auto}.demo-title{color:var(--color-text);margin-bottom:1rem;font-size:2.25rem;font-weight:600;line-height:1.3}@media (width<=768px){.demo-title{font-size:1.875rem}}@media (width<=480px){.demo-title{font-size:1.625rem}}.demo-description{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin:0;font-size:1.125rem;line-height:1.6}@media (width<=768px){.demo-description{font-size:1rem}}.searchbox{pointer-events:var(--switch-search,none);opacity:var(--switch-search,0);transform:translate(-50%,var(--switch-search-position,0%));transition:opacity var(--transition-config),transform var(--transition-config);z-index:10;width:100%;max-width:500px;padding-left:2rem;padding-right:2rem;position:fixed;top:50%;left:50%}.searchbox-input{color:#fff;width:100%;transition:border-color var(--transition-config);background-color:#0000;border-bottom:2px solid;padding:1rem 0;font-size:1.25rem}.searchbox-input::-moz-placeholder{color:#fff}.searchbox-input::placeholder{color:#fff}.searchbox-input:focus{border-color:var(--primary);outline:none}.sidebar{transform:translateX(var(--switch-sidebar-position,-100%));transition:transform var(--transition-config);width:var(--sidebar-width);background-color:var(--bg-sidebar);z-index:10;padding:var(--sidebar-gap);position:fixed;inset:0;overflow-y:auto}.sidebar>*+*{border-top:1px solid var(--color-border);padding-top:var(--sidebar-gap);margin-top:var(--sidebar-gap)}.switch{color:#fff;cursor:pointer;position:absolute;top:2rem}.switch:before{transition:opacity var(--transition-config);cursor:default;content:"";z-index:5;background-color:#00000080;position:fixed;inset:0}.switch-control{display:none}.switch-sidebar:checked~:where(.offcanvas,.header){--switch-sidebar-position:0;--switch-bars:1}.switch-search:checked~:where(.offcanvas,.header){--switch-search-position:-50%;--switch-search:1}.widget-title{margin-bottom:1rem;font-weight:500}.pages{gap:.5rem;display:flex}.pages:not(.pages-header){flex-direction:column}.pages-header{justify-content:center;padding-top:.5rem;padding-bottom:.5rem}.pages-link{color:var(--color-text);font-size:1.125rem}.pages-link:hover,.pages-link.is-here{color:var(--primary)}.labels{flex-wrap:wrap;gap:.25rem;display:flex}.labels-link{color:var(--color-text);text-transform:capitalize;border:1px solid var(--color-border);padding:.5rem}.labels-link:hover,.labels-link.is-here{border-color:var(--primary);color:var(--primary)}.profile-image{float:left;margin-right:1rem}.profile-image img{border-radius:50rem}.hierarchy-list{border-inline-start:2px solid var(--color-border);padding-inline-start:1rem}.hierarchy-date{margin-bottom:.5rem;display:block}.hierarchy-name{color:var(--color-title);text-transform:capitalize;font-weight:500}.hierarchy-content{margin-bottom:.5rem}.hierarchy-post-link{color:var(--color-text)}.hierarchy-post-link:hover{color:var(--primary)}.media-caption{color:var(--color-text);margin-top:.5rem}.contact-form{flex-direction:column;gap:1rem;display:flex}.text-left{text-align:left}.text-right{text-align:right}.text-center{text-align:center}.text-justify{text-align:justify}.capitalize{text-transform:capitalize}.uppercase{text-transform:uppercase}.lowercase{text-transform:lowercase}.fs-1{font-size:2.5rem}.fs-2{font-size:2rem}.fs-3{font-size:1.5rem}.fs-4{font-size:1.25rem}.fs-5{font-size:1.125rem}.fs-6{font-size:1rem}.fs-7{font-size:.875rem}.fs-8{font-size:.75rem}.animate-fade-in{opacity:0;transition:opacity .8s,transform .8s;transform:translateY(20px)}.animate-fade-in.animate-in{opacity:1;transform:translateY(0)}
+      :root{--transition-config:.5s cubic-bezier(.54,0,.1,1);--sidebar-gap:2rem;--form-padding:.75rem 1rem;--form-gap:.75rem;--comment-gap:2rem;--sidebar-width:320px;--container:1100px;--typo-border-color:var(--color-border);--font-open-sans:"Open Sans",sans-serif;--font-system:-apple-system,BlinkMacSystemFont,"Segoe UI","Roboto","Oxygen","Ubuntu","Cantarell","Fira Sans","Droid Sans","Helvetica Neue",sans-serif}html{-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;line-height:1.5}*,:before,:after{box-sizing:border-box}html,body{height:100%}*{margin:0}fieldset,legend{padding:0}iframe,fieldset{border-width:0}a{color:inherit;text-decoration:none}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit;overflow-wrap:break-word}address{font-style:normal;line-height:inherit}abbr[title]{text-decoration:underline dotted}b,strong{font-weight:bolder}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;line-height:inherit;color:inherit;border-width:0;padding:0}textarea:focus,input:focus{outline:none}textarea{resize:vertical}button,select{text-transform:none}button,[type=button],[type=reset],[type=submit]{-webkit-appearance:button;vertical-align:middle;background-color:#0000;display:inline-block}button:not(:disabled),[type=button]:not(:disabled),[type=reset]:not(:disabled),[type=submit]:not(:disabled){cursor:pointer}progress{vertical-align:baseline}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}[hidden]{display:none}ol,ul,dl,dd{padding:0;list-style:none}table{border-collapse:collapse;max-width:100%}tbody,td,th,thead,tr{text-align:inherit;border-width:0}tr>*{word-break:normal;padding:.75rem}img,svg,video,canvas{height:auto}source{display:none}img,svg,video,canvas,iframe,embed,object{max-width:100%;display:block}audio,video{width:100%}:where(.item-control,.blog-admin),:where(.section.no-items){display:none}ins.adsbygoogle[data-ad-status=unfilled]{display:none!important}body{font-family:var(--font-system);background-color:var(--bg-body);color:var(--color-text)}a{color:var(--primary)}.container{max-width:var(--container);margin-left:auto;margin-right:auto;padding-left:2rem;padding-right:2rem}@media (width<=768px){.container{padding-left:1.5rem;padding-right:1.5rem}}@media (width<=480px){.container{padding-left:1rem;padding-right:1rem}}.template{padding-top:4rem}.btn{padding:var(--form-padding);align-items:center;gap:var(--form-gap);border:1px solid var(--color-border);transition:var(--transition-config);cursor:pointer;text-align:center;border-radius:4px;justify-content:center;font-size:1rem;text-decoration:none;display:inline-flex}@media (width<=768px){.btn{padding:.75rem 1rem;font-size:.95rem}}@media (width<=480px){.btn{padding:.7rem .9rem;font-size:.9rem}}.btn-primary,.btn.btn-primary{background:var(--primary);color:#fff;border-color:var(--primary)}.btn-primary:hover,.btn.btn-primary:hover{background:var(--primary-dark,var(--primary));border-color:var(--primary-dark,var(--primary))}.btn-secondary,.btn.btn-secondary{color:var(--color-text);border-color:var(--color-border);background:0 0}.btn-secondary:hover,.btn.btn-secondary:hover{background:var(--bg-secondary,var(--bg-body));border-color:var(--primary)}.cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:1rem;display:grid}.card{background-color:var(--bg-post)}.card-content{display:block;position:relative}.card-content.has-image{--card-body-bg:linear-gradient(to bottom,transparent 25%,#000000bf 100%);--color-title:#fff;--color-text:#fff}.card-image{-o-object-fit:cover;object-fit:cover;width:100%;height:100%;position:absolute;inset:0}.card-meta{background:var(--card-body-bg,transparent);aspect-ratio:9/10;flex-direction:column;justify-content:flex-end;padding:3rem;display:flex;position:relative}.card-title{font-family:var(--font-title-family);color:var(--color-title);font-size:1.45rem;font-weight:800}.card-snippet{color:var(--color-text);opacity:.75;margin-top:1rem}.comments>*+*,.comments-content>*+*{margin-top:var(--comment-gap)}.comments-title{margin-bottom:2rem;font-size:1.25rem}.comments-replies{margin-top:var(--comment-gap);border-left:2px solid var(--color-border);padding-left:1.5rem}.comments-replies>*+*{margin-top:2rem}.comments-replies:not(:where(.has-reply-form,.has-replies)){display:none}.comment-header{align-items:center;gap:1rem;margin-bottom:1rem;display:flex}.comment-iframe{background-color:var(--bg-post);padding:1rem}.comment-iframe iframe{width:100%}.comment-author{align-items:center;gap:.5rem;display:flex}.comment-badge{--i-size:18px}.comment-time{display:block}.comment-footer{margin-top:1rem}.comment-restore-button{border:1px solid var(--color-border);width:100%;padding:1rem}.comment-restore-button:not(.is-replying){display:none}.comment-reply-button{border:1px solid var(--color-border);margin-right:.5rem;padding:.25rem .75rem}.contact{background:var(--bg-secondary,#f8f9fa);padding:4rem 0}@media (width<=768px){.contact{padding:3rem 0}}@media (width<=480px){.contact{padding:2rem 0}}@media (width<=768px){.section-title{margin:0 auto 2rem;padding:0 1.5rem}}@media (width<=480px){.section-title{margin:0 auto 1.5rem;padding:0 1rem}}@media (width<=768px){.section-title h2{font-size:1.875rem}}@media (width<=480px){.section-title h2{font-size:1.625rem}}@media (width<=768px){.section-title p{font-size:1rem}}.form-container{background:var(--bg-body);border:1px solid var(--color-border);border-radius:16px;max-width:600px;margin:0 auto;padding:2.5rem;box-shadow:0 4px 20px #0000000d}@media (width<=768px){.form-container{border-radius:12px;padding:2rem}}@media (width<=480px){.form-container{border-radius:8px;padding:1.5rem}}.form-group{margin-bottom:1.5rem}.form-group:last-of-type{margin-bottom:2rem}label{color:var(--color-text);margin-bottom:.5rem;font-size:1rem;font-weight:600;display:block}input,textarea,select{border:2px solid var(--color-border);width:100%;font-size:1rem;font-family:var(--font-system);background:var(--bg-body);color:var(--color-text);transition:var(--transition-config);border-radius:10px;padding:1rem}input:focus,textarea:focus,select:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(var(--primary-rgb,59,130,246),.1);outline:none}input::-moz-placeholder,textarea::-moz-placeholder,select::-moz-placeholder{color:var(--color-text-secondary,var(--color-text));opacity:.6}input::placeholder,textarea::placeholder,select::placeholder{color:var(--color-text-secondary,var(--color-text));opacity:.6}textarea{resize:vertical;min-height:120px}select{cursor:pointer}select option{background:var(--bg-body);color:var(--color-text)}.form-submit{background:var(--primary);color:#fff;cursor:pointer;width:100%;transition:var(--transition-config);border:none;border:2px solid var(--primary);border-radius:12px;padding:1.25rem 2rem;font-size:1.125rem;font-weight:600}.form-submit:hover{background:var(--primary-dark,var(--primary));border-color:var(--primary-dark,var(--primary));box-shadow:0 6px 20px rgba(var(--primary-rgb,59,130,246),.3);transform:translateY(-2px)}.form-submit:active{transform:translateY(0)}.form-submit:focus{box-shadow:0 0 0 3px rgba(var(--primary-rgb,59,130,246),.2);outline:none}small{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin-top:.5rem;font-size:.875rem;line-height:1.4;display:block}small strong{color:var(--primary);font-weight:600}input:invalid:not(:placeholder-shown),textarea:invalid:not(:placeholder-shown),select:invalid:not(:placeholder-shown){border-color:#ef4444}input:invalid:not(:placeholder-shown),textarea:invalid:not(:placeholder-shown),select:invalid:not(:placeholder-shown){border-color:#ef4444}input:valid,textarea:valid,select:valid{border-color:var(--color-border)}.form-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}input:focus-visible,textarea:focus-visible,select:focus-visible,.form-submit:focus-visible{outline:2px solid var(--primary);outline-offset:2px}.footer{text-align:center;background:var(--bg-secondary,#f8f9fa);border-top:1px solid var(--color-border);margin-top:2.5rem;padding:3rem 0 2rem}@media (width<=768px){.footer{margin-top:2rem;padding:2rem 0 1.5rem}}@media (width<=480px){.footer{margin-top:1.5rem;padding:1.5rem 0 1rem}}.footer-content{max-width:600px;margin:0 auto;padding:0 1rem}@media (width<=768px){.footer-content{padding:0 1.5rem}}@media (width<=480px){.footer-content{padding:0 1rem}}.footer-content h3{color:var(--color-text);margin-bottom:1rem;font-size:1.5rem;font-weight:600;line-height:1.3}@media (width<=768px){.footer-content h3{font-size:1.375rem}}.footer-content p{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin-bottom:2rem;font-size:1rem;line-height:1.6}.footer-content p:last-child{opacity:.6;margin-top:2rem;margin-bottom:0;font-size:.875rem}@media (width<=768px){.footer-content p{font-size:.95rem}}.social-links{justify-content:center;gap:1rem;margin-bottom:2rem;display:flex}.social-links a{background:var(--bg-body);border:2px solid var(--color-border);width:3rem;height:3rem;color:var(--color-text);transition:var(--transition-config);border-radius:50%;justify-content:center;align-items:center;font-size:1.25rem;text-decoration:none;display:flex}.social-links a svg{stroke:currentColor;width:1.25rem;height:1.25rem}.social-links a:hover{background:var(--primary);border-color:var(--primary);color:#fff;transform:translateY(-2px)}.social-links a:focus{box-shadow:0 0 0 3px rgba(var(--primary-rgb,59,130,246),.2);outline:none}@media (width<=480px){.social-links a{width:2.75rem;height:2.75rem;font-size:1.125rem}.social-links a svg{width:1.125rem;height:1.125rem}}.form-label{margin-bottom:var(--form-gap);display:block}.form-section:not(:first-child){margin-top:1.5rem}.form-control{padding:var(--form-padding);border:1px solid var(--color-border);width:100%}.form-control:focus{border-color:var(--primary);outline:none}.header{text-align:center;background:var(--body-background);background-size:cover;background-color:var(--body-background-color);padding:1.5rem 0}@media (width<=768px){.header{padding:1rem 0}}@media (width<=480px){.header{padding:1.75rem 0}}.header-logo{justify-content:center;padding:0 1rem;display:flex}@media (width<=768px){.header-logo{padding:0 1.5rem}}@media (width<=480px){.header-logo{padding:0 1rem}}.header-title{font-size:1.75rem}@media (width<=768px){.header-title{font-size:1.5rem}}@media (width<=480px){.header-title{font-size:1.25rem}}.header-title a{color:var(--color-header-title)}.header-subtitle{color:var(--color-header-subtitle);font-size:1.25rem}@media (width<=768px){.header-subtitle{font-size:1.125rem}}@media (width<=480px){.header-subtitle{font-size:1rem}}.header-bars{left:2rem}.header-bars:before{pointer-events:var(--switch-bars,none);opacity:var(--switch-bars,0)}.header-search{right:2rem}.header-search:before{pointer-events:var(--switch-search,none);opacity:var(--switch-search,0)}.header .google-auto-placed{display:none!important}.hero-section{text-align:center;background:var(--bg-body);border-bottom:1px solid var(--color-border);padding:3rem 0}@media (width<=768px){.hero-section{padding:2rem 0}}@media (width<=480px){.hero-section{padding:1.5rem 0}}.hero-content{max-width:700px;margin:0 auto;padding:0 1rem}@media (width<=768px){.hero-content{max-width:100%;padding:0 1.5rem}}@media (width<=480px){.hero-content{padding:0 1rem}}.hero-title{color:var(--color-text);margin-bottom:1rem;font-size:2.5rem;font-weight:600;line-height:1.3}@media (width<=768px){.hero-title{font-size:2rem}}@media (width<=480px){.hero-title{font-size:1.75rem}}.hero-description{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin-bottom:2rem;font-size:1.125rem;line-height:1.6}@media (width<=768px){.hero-description{font-size:1rem}}.hero-actions{justify-content:center;align-items:center;gap:1rem;max-width:760px;margin:0 auto;display:flex}.hero-actions .btn{white-space:nowrap;text-align:center;flex:0 0 calc(50% - .5rem);justify-content:center;align-items:center;gap:.5rem;max-width:calc(50% - .5rem);display:inline-flex}@media (width<=768px){.hero-actions .btn{flex:0 0 calc(50% - .5rem);max-width:calc(50% - .5rem)}}@media (width<=420px){.hero-actions{flex-direction:column;gap:.75rem}.hero-actions .btn{flex:1 0 100%;width:100%;max-width:100%}}.features-section{text-align:center;background:var(--bg-body);padding:3rem 0}@media (width<=768px){.features-section{padding:2rem 0}}@media (width<=480px){.features-section{padding:1.5rem 0}}.features-content{max-width:700px;margin:0 auto;padding:0 1rem}@media (width<=768px){.features-content{padding:0 1.5rem}}@media (width<=480px){.features-content{padding:0 1rem}}.features-title{color:var(--color-text);margin-bottom:1rem;font-size:2rem;font-weight:600;line-height:1.3}@media (width<=768px){.features-title{font-size:1.75rem}}@media (width<=480px){.features-title{font-size:1.5rem}}.features-description{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin:0 0 3rem;font-size:1.125rem;line-height:1.6}@media (width<=768px){.features-description{font-size:1rem}}.features-showcase{grid-template-columns:repeat(2,1fr);gap:2rem;max-width:1000px;margin:0 auto;padding:0 1rem;display:grid}@media (width<=768px){.features-showcase{grid-template-columns:repeat(2,1fr);gap:1.5rem;padding:0 1.5rem}}@media (width<=640px){.features-showcase{grid-template-columns:1fr;gap:1.5rem;padding:0 1rem}}@media (width<=480px){.features-showcase{grid-template-columns:1fr;gap:1.5rem;padding:0 1rem}}.feature-item{background:var(--bg-body);border:1px solid var(--color-border);text-align:center;transition:var(--transition-config);border-radius:8px;padding:1.5rem}.feature-item:hover{border-color:var(--primary);box-shadow:0 4px 12px #0000001a}@media (width<=768px){.feature-item{padding:1.25rem}}@media (width<=480px){.feature-item{padding:1rem}}.feature-visual{margin-bottom:1rem}.feature-icon{margin-bottom:.5rem;font-size:2.5rem;display:block}.feature-label{color:var(--color-text-secondary,var(--color-text));background:var(--bg-secondary,#f8f9fa);opacity:.8;border-radius:4px;padding:.25rem .5rem;font-family:monospace;font-size:.875rem;display:inline-block}.feature-content h3{color:var(--color-text);margin-bottom:.75rem;font-size:1.25rem;font-weight:600}@media (width<=768px){.feature-content h3{font-size:1.125rem}}.feature-content p{color:var(--color-text-secondary,var(--color-text));opacity:.9;margin:0;font-size:.95rem;line-height:1.5}@media (width<=768px){.feature-content p{font-size:.875rem}}@keyframes float{0%,to{transform:translateY(0)}50%{transform:translateY(-8px)}}.guarantee-badge{background:var(--bg-body);border:2px solid var(--primary);text-align:left;border-radius:12px;justify-content:center;align-items:center;gap:1rem;width:100%;margin:3rem 0 0;padding:1.5rem;display:flex}@media (width<=768px){.guarantee-badge{text-align:center;flex-direction:column;gap:.75rem;margin:2rem 0 0;padding:1.25rem}}@media (width<=480px){.guarantee-badge{border-radius:8px;margin:1.5rem 0 0;padding:1rem}}.badge-icon{flex-shrink:0;font-size:2rem}@media (width<=768px){.badge-icon{font-size:1.75rem}}.badge-text{color:var(--color-text);flex:1}.badge-text strong{color:var(--primary);margin-bottom:.5rem;font-size:1.25rem;font-weight:600;display:block}.badge-text span{color:var(--color-text-secondary,var(--color-text));opacity:.9;font-size:1rem;line-height:1.5;display:block}@media (width<=768px){.badge-text strong{font-size:1.125rem}.badge-text span{font-size:.95rem}}.how-it-works-section{background:var(--bg-secondary,#f8f9fa);padding:4rem 0}@media (width<=768px){.how-it-works-section{padding:3rem 0}}@media (width<=480px){.how-it-works-section{padding:2rem 0}}.how-it-works-header{text-align:center;max-width:600px;margin:0 auto 3rem;padding:0 1rem}@media (width<=768px){.how-it-works-header{margin:0 auto 2rem;padding:0 1.5rem}}@media (width<=480px){.how-it-works-header{margin:0 auto 1.5rem;padding:0 1rem}}.how-it-works-title{color:var(--color-text);margin-bottom:1rem;font-size:2.25rem;font-weight:600;line-height:1.3}@media (width<=768px){.how-it-works-title{font-size:1.875rem}}@media (width<=480px){.how-it-works-title{font-size:1.625rem}}.how-it-works-subtitle{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin:0;font-size:1.125rem;line-height:1.6}@media (width<=768px){.how-it-works-subtitle{font-size:1rem}}.steps-container{max-width:1000px;margin:0 auto;padding:0 1rem}@media (width<=768px){.steps-container{padding:0 1.5rem}}@media (width<=480px){.steps-container{padding:0 1rem}}.step-full-width{margin-bottom:2rem}@media (width<=768px){.step-full-width{margin-bottom:1.5rem}}@media (width<=480px){.step-full-width{margin-bottom:1rem}}.steps-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;display:grid}@media (width<=768px){.steps-grid{grid-template-columns:1fr;gap:1.5rem}}@media (width<=640px){.steps-grid{grid-template-columns:1fr;gap:1.5rem}}@media (width<=480px){.steps-grid{grid-template-columns:1fr;gap:1rem}}.step-item{background:var(--bg-body);border:1px solid var(--color-border);transition:var(--transition-config);border-radius:12px;align-items:flex-start;gap:1.5rem;padding:2rem;display:flex}.step-item:hover{border-color:var(--primary);box-shadow:0 6px 20px #0000001a}@media (width<=480px){.step-item{text-align:center;flex-direction:column;gap:1rem;padding:1.5rem}}.widget .step-item{height:100%}.step-number{background:var(--primary);color:#fff;border-radius:50%;flex-shrink:0;justify-content:center;align-items:center;width:3rem;height:3rem;font-size:1.5rem;font-weight:700;display:flex}@media (width<=480px){.step-number{width:2.5rem;height:2.5rem;font-size:1.25rem}}.step-content{flex:1}.step-content h3{color:var(--color-text);margin-bottom:.75rem;font-size:1.375rem;font-weight:600;line-height:1.3}@media (width<=768px){.step-content h3{font-size:1.25rem}}.step-content p{color:var(--color-text-secondary,var(--color-text));opacity:.9;margin:0;font-size:1rem;line-height:1.6}@media (width<=768px){.step-content p{font-size:.95rem}}.i{stroke-width:var(--i-stroke,2);width:var(--i-size,24px);height:var(--i-size,24px);stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;fill:none}.message{text-align:center;font-size:1.25rem}.blog-pager{justify-content:center;gap:1rem;margin-top:2.5rem;display:flex}.pager-button{color:var(--color-text);border:1px solid var(--color-border);align-items:center;gap:.5rem;padding:.75rem;display:flex}.pager-button:hover{color:var(--primary)}.post{max-width:720px;margin-left:auto;margin-right:auto}.post-header{text-align:center;padding-bottom:2rem}.post-date{text-transform:capitalize;margin-top:.5rem;display:block}.post-title{color:var(--color-title);font-size:1.7rem;font-family:var(--font-title-family);font-weight:800}.post-body{font-size:1.125rem;line-height:1.75}.post-body :where(h1,h2,h3,h4,h5,h6){font-family:var(--font-title-family);color:var(--color-title)}.post-comment{margin-top:2rem}.pricing{background:var(--bg-body);padding:4rem 0}@media (width<=768px){.pricing{padding:3rem 0}}@media (width<=480px){.pricing{padding:2rem 0}}.section-title{text-align:center;max-width:700px;margin:0 auto 3rem;padding:0 1rem}@media (width<=768px){.section-title{margin:0 auto 2rem;padding:0 1.5rem}}@media (width<=480px){.section-title{margin:0 auto 1.5rem;padding:0 1rem}}.section-title h2{color:var(--color-text);margin-bottom:1rem;font-size:2.25rem;font-weight:600;line-height:1.3}@media (width<=768px){.section-title h2{font-size:1.875rem}}@media (width<=480px){.section-title h2{font-size:1.625rem}}.section-title p{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin:0;font-size:1.125rem;line-height:1.6}@media (width<=768px){.section-title p{font-size:1rem}}.pricing-cards{max-width:1000px;margin:0 auto;padding:0 1rem}@media (width<=768px){.pricing-cards{padding:0 1.5rem}}@media (width<=480px){.pricing-cards{padding:0 1rem}}.pricing-paid-plans{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2rem;margin-bottom:2rem;display:grid}@media (width<=768px){.pricing-paid-plans{grid-template-columns:1fr;gap:1.5rem}}@media (width<=640px){.pricing-paid-plans{grid-template-columns:1fr;gap:1.5rem}}@media (width<=480px){.pricing-paid-plans{grid-template-columns:1fr;gap:1rem}}.pricing-free-plan{margin-top:2rem}.pricing-card{background:var(--bg-body);border:2px solid var(--color-border);text-align:center;transition:var(--transition-config);border-radius:16px;padding:2rem;position:relative}.pricing-card:hover{border-color:var(--primary);transform:translateY(-4px);box-shadow:0 8px 25px #0000001a}@media (width<=768px){.pricing-card{border-radius:12px;padding:1.5rem}}@media (width<=480px){.pricing-card{border-radius:8px;padding:1.25rem}}.pricing-card.featured{border-color:var(--primary);background:linear-gradient(135deg,var(--bg-body)0%,var(--bg-secondary,#f8f9fa)100%)}.pricing-card.featured:before{content:"MÁS POPULAR";background:var(--primary);color:#fff;letter-spacing:.5px;border-radius:20px;padding:.5rem 1.5rem;font-size:.75rem;font-weight:700;position:absolute;top:-12px;left:50%;transform:translate(-50%)}@media (width<=480px){.pricing-card{padding:1.5rem}}.plan-name{color:var(--color-text);margin-bottom:.5rem;font-size:1.5rem;font-weight:600}.plan-price{color:var(--primary);margin-bottom:.25rem;font-size:3rem;font-weight:700;line-height:1}@media (width<=480px){.plan-price{font-size:2.5rem}}.plan-period{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin-bottom:2rem;font-size:1rem}.plan-features{text-align:left;margin:0 0 2rem;padding:0;list-style:none}.plan-features li{color:var(--color-text);border-bottom:1px solid var(--color-border);padding:.5rem 0;font-size:.95rem;line-height:1.5}.plan-features li:last-child{border-bottom:none}.btn-primary,.btn-secondary{transition:var(--transition-config);text-align:center;border:2px solid #0000;border-radius:8px;width:100%;padding:1rem 2rem;font-size:1rem;font-weight:600;text-decoration:none;display:inline-block}.btn-primary{background:var(--primary);color:#fff;border-color:var(--primary)}.btn-primary:hover{background:var(--primary-dark,var(--primary));border-color:var(--primary-dark,var(--primary));transform:translateY(-2px)}.btn-secondary{color:var(--color-text);border-color:var(--color-border);background:0 0}.btn-secondary:hover{background:var(--bg-secondary,var(--bg-body));border-color:var(--primary)}.free-card{text-align:left}.free-card .free-plan-content{grid-template-columns:auto 1fr auto;align-items:center;gap:2rem;display:grid}@media (width<=768px){.free-card .free-plan-content{text-align:center;grid-template-columns:1fr;gap:1.5rem}.free-plan-info{text-align:center}}.free-plan-info .plan-name{margin-bottom:.25rem;font-size:1.25rem}.free-plan-info .plan-price{margin-bottom:.25rem;font-size:2rem}.free-plan-info .plan-period{margin-bottom:0;font-size:.875rem}.free-plan-features{grid-template-columns:1fr 1fr;gap:2rem;display:grid}@media (width<=480px){.free-plan-features{grid-template-columns:1fr;gap:1rem}}.free-plan-features .features-column h4{color:var(--color-text);margin-bottom:.75rem;font-size:1rem;font-weight:600}.free-plan-features .features-column ul{margin:0;padding:0;list-style:none}.free-plan-features .features-column ul li{color:var(--color-text-secondary,var(--color-text));border-bottom:none;padding:.25rem 0;font-size:.875rem}@media (width<=768px){.free-plan-cta{text-align:center}}.free-plan-cta .btn-secondary{width:auto;min-width:200px}@media (width<=768px){.free-plan-cta .btn-secondary{width:100%}}.demo-section{background:var(--bg-secondary,#f8f9fa);text-align:center;padding:4rem 0}.demo-header{max-width:700px;margin:0 auto}.demo-title{color:var(--color-text);margin-bottom:1rem;font-size:2.25rem;font-weight:600;line-height:1.3}@media (width<=768px){.demo-title{font-size:1.875rem}}@media (width<=480px){.demo-title{font-size:1.625rem}}.demo-description{color:var(--color-text-secondary,var(--color-text));opacity:.8;margin:0;font-size:1.125rem;line-height:1.6}@media (width<=768px){.demo-description{font-size:1rem}}.searchbox{pointer-events:var(--switch-search,none);opacity:var(--switch-search,0);transform:translate(-50%,var(--switch-search-position,0%));transition:opacity var(--transition-config),transform var(--transition-config);z-index:10;width:100%;max-width:500px;padding-left:2rem;padding-right:2rem;position:fixed;top:50%;left:50%}.searchbox-input{color:#fff;width:100%;transition:border-color var(--transition-config);background-color:#0000;border-bottom:2px solid;padding:1rem 0;font-size:1.25rem}.searchbox-input::-moz-placeholder{color:#fff}.searchbox-input::placeholder{color:#fff}.searchbox-input:focus{border-color:var(--primary);outline:none}.sidebar{transform:translateX(var(--switch-sidebar-position,-100%));transition:transform var(--transition-config);width:var(--sidebar-width);background-color:var(--bg-sidebar);z-index:10;padding:var(--sidebar-gap);position:fixed;inset:0;overflow-y:auto}.sidebar>*+*{border-top:1px solid var(--color-border);padding-top:var(--sidebar-gap);margin-top:var(--sidebar-gap)}.switch{color:#fff;cursor:pointer;position:absolute;top:2rem}.switch:before{transition:opacity var(--transition-config);cursor:default;content:"";z-index:5;background-color:#00000080;position:fixed;inset:0}.switch-control{display:none}.switch-sidebar:checked~:where(.offcanvas,.header){--switch-sidebar-position:0;--switch-bars:1}.switch-search:checked~:where(.offcanvas,.header){--switch-search-position:-50%;--switch-search:1}.widget-title{margin-bottom:1rem;font-weight:500}.pages{gap:.5rem;display:flex}.pages:not(.pages-header){flex-direction:column}.pages-header{justify-content:center;padding-top:.5rem;padding-bottom:.5rem}.pages-link{color:var(--color-text);font-size:1.125rem}.pages-link:hover,.pages-link.is-here{color:var(--primary)}.labels{flex-wrap:wrap;gap:.25rem;display:flex}.labels-link{color:var(--color-text);text-transform:capitalize;border:1px solid var(--color-border);padding:.5rem}.labels-link:hover,.labels-link.is-here{border-color:var(--primary);color:var(--primary)}.profile-image{float:left;margin-right:1rem}.profile-image img{border-radius:50rem}.hierarchy-list{border-inline-start:2px solid var(--color-border);padding-inline-start:1rem}.hierarchy-date{margin-bottom:.5rem;display:block}.hierarchy-name{color:var(--color-title);text-transform:capitalize;font-weight:500}.hierarchy-content{margin-bottom:.5rem}.hierarchy-post-link{color:var(--color-text)}.hierarchy-post-link:hover{color:var(--primary)}.media-caption{color:var(--color-text);margin-top:.5rem}.contact-form{flex-direction:column;gap:1rem;display:flex}.text-left{text-align:left}.text-right{text-align:right}.text-center{text-align:center}.text-justify{text-align:justify}.capitalize{text-transform:capitalize}.uppercase{text-transform:uppercase}.lowercase{text-transform:lowercase}.fs-1{font-size:2.5rem}.fs-2{font-size:2rem}.fs-3{font-size:1.5rem}.fs-4{font-size:1.25rem}.fs-5{font-size:1.125rem}.fs-6{font-size:1rem}.fs-7{font-size:.875rem}.fs-8{font-size:.75rem}.animate-fade-in{opacity:0;transition:opacity .8s,transform .8s;transform:translateY(20px)}.animate-fade-in.animate-in{opacity:1;transform:translateY(0)}
       @layer typography{:root{--typo-border-color:#d4d4d4;--typo-caption-size:.875rem;--typo-caption-spacing:.75rem;--typo-code-background:#f5f5f5;--typo-code-padding:1rem;--typo-column-min:200px;--typo-gallery-caption-background:linear-gradient(#0000,#0006);--typo-gallery-caption-color:white;--typo-gallery-caption-padding:.75rem;--typo-gallery-min:200px;--typo-gallery-spacing:2px;--typo-heading-spacing:1rem;--typo-initial-letter:3;--typo-spacing:1.5rem;--typo-spoiler-collapse-text:"Collapse";--typo-spoiler-expand-text:"Expand";--typo-spoiler-padding:1rem;--typo-table-cell-padding:.5rem}}.typography *{box-sizing:border-box;margin:0}.typography :where(hr){border-width:0;border-top:1px solid var(--typo-border-color);height:0;margin-top:var(--typo-spacing)}.typography :where(br:not(p>br)){display:none}.typography>:not(:where(:last-child)),.typography :where(p,hr,figure,img,blockquote,ul,ol,pre,table,video,audio,iframe,details,div[class*=typo-]):not(:where(video[class],audio[class],:last-child,:where(figure,blockquote) :last-of-type)){margin-bottom:var(--typo-spacing)}.typography :where(pre:has(>code)){border-inline-start:3px solid var(--typo-border-color);background-color:var(--typo-code-background);padding:var(--typo-code-padding);font-size:1rem;overflow-x:auto}.typography :where(code){background:var(--typo-code-background)}.typography :where(h1,h2,h3,h4,h5,h6){margin-bottom:var(--typo-heading-spacing);font-weight:500;line-height:1.5}.typography :where(h1){font-size:clamp(1.75rem,5vw,2.25rem)}.typography :where(h2){font-size:clamp(1.5rem,4.25vw,1.875rem)}.typography :where(h3){font-size:clamp(1.25rem,3.75vw,1.625rem)}.typography :where(h4){font-size:clamp(1.125rem,3.25vw,1.375rem)}.typography :where(h5){font-size:clamp(1rem,2.75vw,1.25rem)}.typography :where(h6){font-size:clamp(.875rem,2.5vw,1.125rem)}.typography :where(table){border-collapse:collapse}.typography :where(tr>*){padding:var(--typo-table-cell-padding);border:1px solid var(--typo-border-color);word-break:normal}.typography :where(blockquote){border-inline-start:3px solid var(--typo-border-color);padding-inline-start:var(--typo-spacing)}.typography :where(ul,ol){padding-inline-start:var(--typo-spacing)}.typography :where(ul){list-style-type:square}.typography :where(ol){list-style-type:decimal}.typography :where(figure){width:max-content}.typography :where(figcaption){text-align:center;margin-top:var(--typo-caption-spacing);font-size:var(--typo-caption-size)}.typography :where(img,video,iframe,figure){max-width:100%;height:auto;display:block}.typography :where(audio){width:100%}.typography :where(iframe[src*=vimeo i],iframe[src*=youtube i],video){aspect-ratio:16/9;width:100%;height:auto}.typo-align-left{float:inline-start;clear:inline-start;margin-inline-end:var(--typo-spacing)}.typo-align-right{float:inline-end;clear:inline-end;margin-inline-start:var(--typo-spacing)}.typo-align-center{place-content:center;margin-left:auto;margin-right:auto;display:grid}.typo-align-full{width:100%}.typo-columns{align-items:flex-start;gap:var(--typo-spacing);flex-wrap:wrap;display:flex}.typo-columns>*{flex:1 1 var(--typo-column-min);margin-bottom:0}.typo-gallery{gap:var(--typo-gallery-spacing);flex-wrap:wrap;display:flex}.typo-gallery>*{flex:1 1 var(--typo-gallery-min);margin-bottom:0}.typo-gallery :where(img){object-fit:cover;width:100%;height:100%}.typo-gallery :where(figure){position:relative}.typo-gallery :where(figcaption){background:var(--typo-gallery-caption-background);color:var(--typo-gallery-caption-color);padding:var(--typo-gallery-caption-padding);position:absolute;inset:auto 0 0}.typo-drop-cap:first-letter{initial-letter:var(--typo-initial-letter);margin-inline-end:1em}.typo-spoiler{padding:var(--typo-spoiler-padding);border-top:1px solid var(--typo-border-color);border-bottom:1px solid var(--typo-border-color)}.typo-spoiler :where(summary){cursor:pointer;justify-content:space-between;align-items:center;display:flex}.typo-spoiler :where(summary):after{content:var(--typo-spoiler-expand-text)}.typo-spoiler:where([open])>:where(summary){margin-bottom:var(--typo-spacing)}.typo-spoiler:where([open])>:where(summary):after{content:var(--typo-spoiler-collapse-text)}.typo-spoiler:where([name]):where(:has(+.typo-spoiler)){border-bottom:0;margin-bottom:0}.typo-table{overflow-x:auto}.typo-table-fixed{table-layout:fixed;width:100%}
     
       /*
@@ -435,6 +435,339 @@
           <link rel='preload' expr:href='data:fonts' as='style'/>
           <link expr:href='data:fonts' rel='stylesheet' />
         </b:with>
+      </b:includable>
+      <b:includable id='@meteor'>
+        <svg expr:class='"i i-" + data:icon' viewBox='0 0 24 24'>
+          <b:class cond='data:class' expr:name='data:class'/>
+          <b:attr cond='data:viewbox' expr:value='data:viewbox' name='viewBox'/>
+          <b:attr expr:value='data:fill' name='fill'/>
+          <b:attr expr:value='data:width' name='width'/>
+          <b:attr expr:value='data:height' name='height'/>
+          <b:switch var='data:icon'>
+            <b:case value='adobe'/><path d="M2 18a2 2 0 0 0 1.7 3h9.7l-2.7-4.5h-2L12 11l6 10h2.3a2 2 0 0 0 1.7-3L13.8 4a2 2 0 0 0-3.6 0Z"/>
+            <b:case value='airplay'/><path d="m12 14 5 6H7Zm-7 3H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-1"/>
+            <b:case value='alarm-clock'/><circle cx="12" cy="12" r="10"/><path d="M12 7v5l3 3M1 4l3-3m16 0 3 3"/>
+            <b:case value='alarm-exclamation'/><circle cx="12" cy="12" r="10"/><path d="m1 4 3-3m16 0 3 3M12 8v4m0 4h0"/>
+            <b:case value='alarm-minus'/><circle cx="12" cy="12" r="10"/><path d="m1 4 3-3m16 0 3 3M9 12h6"/>
+            <b:case value='alarm-plus'/><circle cx="12" cy="12" r="10"/><path d="m1 4 3-3m16 0 3 3M9 12h6m-3-3v6"/>
+            <b:case value='alarm-snooze'/><circle cx="12" cy="12" r="10"/><path d="m1 4 3-3m16 0 3 3M9 9h6l-6 6h6"/>
+            <b:case value='album'/><rect width="20" height="20" x="2" y="2" rx="3"/><circle cx="12" cy="12" r="6"/><path d="M12 12h0"/>
+            <b:case value='algolia'/><path d="M16.1 11A4.25 4.25 0 0 0 9 9a4 4 0 0 0 6 6l6 6V2h-9a1 1 0 0 0 0 20q2 0 3-.5"/>
+            <b:case value='alien'/><path d="M20 14C24-2 0-2 4 14q2 6 8 8 6-2 8-8ZM8 11l2 2m6-2-2 2"/>
+            <b:case value='align-center'/><path d="M8 6h8M3 12h18M8 18h8"/>
+            <b:case value='align-left'/><path d="M3 6h9m-9 6h18M3 18h9"/>
+            <b:case value='align-right'/><path d="M12 6h9M3 12h18m-9 6h9"/>
+            <b:case value='amazon'/><path d="M17 9q8-2 3 7M2 11q8 5 16 1.5"/>
+            <b:case value='anchor'/><circle cx="12" cy="5" r="3"/><path d="M12 22V8m-9 5v4a5 5 0 0 0 5 5h8a5 5 0 0 0 5-5v-4M1 15l2-2 2 2m14 0 2-2 2 2"/>
+            <b:case value='android'/><path d="M23 19a1 1 0 0 0-22 0ZM6.5 9.5 4 5m13.5 4.5L20 5M7 14.5h0m10 0h0"/>
+            <b:case value='angle-down'/><path d="m6 9 6 6 6-6"/>
+            <b:case value='angle-left'/><path d="m15 18-6-6 6-6"/>
+            <b:case value='angle-right'/><path d="m9 18 6-6-6-6"/>
+            <b:case value='angle-up'/><path d="m6 15 6-6 6 6"/>
+            <b:case value='angles-down'/><path d="m6 13 6 6 6-6M6 5l6 6 6-6"/>
+            <b:case value='angles-left'/><path d="m11 18-6-6 6-6m8 12-6-6 6-6"/>
+            <b:case value='angles-right'/><path d="m5 18 6-6-6-6m8 12 6-6-6-6"/>
+            <b:case value='angles-up'/><path d="m6 19 6-6 6 6M6 11l6-6 6 6"/>
+            <b:case value='app-gallery'/><rect width="20" height="20" x="2" y="2" rx="6"/><path d="M8 7a1 1 0 0 0 8 0"/>
+            <b:case value='app-store'/><circle cx="12" cy="12" r="11"/><path d="M5.5 14h7m.8-8.5L8.6 14M7 17l.3-.5m6.2-5.9L17 17m-1.6-3h3.1m-7.8-8.5L12 7.8"/>
+            <b:case value='apple'/><path d="M12 3q2 0 2-2-2 0-2 2M8 6C0 6 3 22 8 22q2 0 3-.5t2 0q1 .5 3 .5 3 0 4.5-6a1 1 0 0 1-.5-7.5Q19 6 16 6q-1 0-2.5.5t-3 0Q9 6 8 6"/>
+            <b:case value='arrow-down-left'/><path d="M17 7 7 17m10 0H7V7"/>
+            <b:case value='arrow-down-long'/><path d="m9 18 3 3 3-3M12 3v18"/>
+            <b:case value='arrow-down-right'/><path d="m7 7 10 10m0-10v10H7"/>
+            <b:case value='arrow-down'/><path d="M12 5v14m7-7-7 7-7-7"/>
+            <b:case value='arrow-left-long'/><path d="m6 9-3 3 3 3m15-3H3"/>
+            <b:case value='arrow-left'/><path d="M5 12h14m-7-7-7 7 7 7"/>
+            <b:case value='arrow-right-long'/><path d="m18 9 3 3-3 3M3 12h18"/>
+            <b:case value='arrow-right'/><path d="M5 12h14m-7-7 7 7-7 7"/>
+            <b:case value='arrow-rotate'/><path d="M20 18a10 10 0 1 1 1.17-10M22 4v4h-4"/>
+            <b:case value='arrow-trend-down'/><path d="M23 18 13 8l-5 5-7-7m15 12h7v-7"/>
+            <b:case value='arrow-trend-up'/><path d="M23 6 13 16l-5-5-7 7M16 6h7v7"/>
+            <b:case value='arrow-up-left'/><path d="M17 17 7 7m0 10V7h10"/>
+            <b:case value='arrow-up-long'/><path d="m9 6 3-3 3 3m-3 15V3"/>
+            <b:case value='arrow-up-right'/><path d="M7 17 17 7M7 7h10v10"/>
+            <b:case value='arrow-up'/><path d="M12 5v14m7-7-7-7-7 7"/>
+            <b:case value='arrows-rotate'/><path d="M21.5 9a10 10 0 0 0-19 0M2 5v4h4m12 6h4v4M2.5 15a10 10 0 0 0 19 0"/>
+            <b:case value='at'/><circle cx="12" cy="12" r="4"/><path d="M16 12v1a1 1 0 0 0 6 0v-1a10 10 0 1 0-4 8"/>
+            <b:case value='atom'/><circle cx="12" cy="12" r="2"/><path d="M8 16C-4 4 4-4 16 8s4 20-8 8m8 0C4 28-4 20 8 8s20-4 8 8"/>
+            <b:case value='backward-step'/><path d="M6 5v14M18 4v16L8 12Z"/>
+            <b:case value='backward'/><path d="M22 5v14l-9-7ZM11 5v14l-9-7Z"/>
+            <b:case value='badge-check'/><path d="m8.5 12.5 2 2 5-5m4.3 5.7a1 1 0 0 0 0-6.4 1 1 0 0 0-4.6-4.6 1 1 0 0 0-6.4 0 1 1 0 0 0-4.6 4.6 1 1 0 0 0 0 6.4 1 1 0 0 0 4.6 4.6 1 1 0 0 0 6.4 0 1 1 0 0 0 4.6-4.6Z"/>
+            <b:case value='bag-shopping'/><path d="M3 7v11a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4V7Zm13 3V6a4 4 0 0 0-8 0v4"/>
+            <b:case value='bars-filter'/><path d="M3 6h18M6 12h12m-9 6h6"/>
+            <b:case value='bars-sort'/><path d="M3 6h18M3 12h12M3 18h6"/>
+            <b:case value='bars'/><path d="M3 6h18M3 12h18M3 18h18"/>
+            <b:case value='bilibili'/><rect width="20" height="16" x="2" y="5" rx="4"/><path d="m7 2 3 3m7-3-3 3m-5 9v-2m6 0v2"/>
+            <b:case value='binance'/><path d="m12 7 5 5-5 5-5-5Zm-9 3-2 2 2 2m18-4 2 2-2 2M6 7l6-6 6 6m0 10-6 6-6-6"/>
+            <b:case value='blogger'/><path d="M8 15h8M8 9h4m7 0q-1 0-1-1a6 6 0 0 0-6-6H8a6 6 0 0 0-6 6v8a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6v-5a2 2 0 0 0-2-2Z"/>
+            <b:case value='bluesky'/><path d="M12 10Q2-2 2 6t5 8q-5 3-1 6t6-3q2 6 6 3t-1-6q5 0 5-8t-10 4"/>
+            <b:case value='bolt'/><path d="M13 2v8h7l-9 12v-8H4Z"/>
+            <b:case value='book-open'/><path d="M12 5q5-3 10 0v15q-5-3-10 0Zm0 15q-5-3-10 0V5q5-3 10 0Z"/>
+            <b:case value='book'/><path d="M20 22H7a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3h13zM4 19a3 3 0 0 1 3-3h13"/>
+            <b:case value='bookmark-alt'/><path d="M20 22H7a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3h13zM4 19a3 3 0 0 1 3-3h13M10 2v10l3-2 3 2V2z"/>
+            <b:case value='bookmark'/><path d="m12 17-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16Z"/>
+            <b:case value='boolean'/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1m5 17a2 2 0 0 0 2-2m0-3.5v-2m0-3.5a2 2 0 0 0-2-2m-3.5 0h-2M11 9a2 2 0 0 0-2 2m0 3.5v2M9 20a2 2 0 0 0 2 2m3.5 0h2"/>
+            <b:case value='box-archive'/><path d="M21 8v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8M1 8V5a2 2 0 0 1 2-2h18a2 2 0 0 1 2 2v3Zm9 4h4"/>
+            <b:case value='brackets-angled'/><path d="m8 20-5-8 5-8m8 16 5-8-5-8"/>
+            <b:case value='brackets-curly'/><path d="M9 20H7a3 3 0 0 1-3-3 4 5 0 0 0-3-5 4 5 0 0 0 3-5 3 3 0 0 1 3-3h2m6 16h2a3 3 0 0 0 3-3 4 5 0 0 1 3-5 4 5 0 0 1-3-5 3 3 0 0 0-3-3h-2"/>
+            <b:case value='brackets-round'/><path d="M8 4a9 9 0 0 0 0 16m8 0a9 9 0 0 0 0-16"/>
+            <b:case value='brackets'/><path d="M9 20H4V4h5m6 16h5V4h-5"/>
+            <b:case value='broom'/><path d="m23 1-6 6M9 6q4-3 8 1t1 8l-6 8-6-6 1-3-3 1-3-3Zm0 0 9 9"/>
+            <b:case value='bullhorn'/><path d="M3 12a2 2 0 0 0 2 2h5q6 0 11 4V3q-5 4-11 4H5a2 2 0 0 0-2 2Zm7-5v12a2 2 0 0 1-4 0v-5"/>
+            <b:case value='calendar'/><rect width="18" height="17" x="3" y="5" rx="2"/><path d="M7 2v3m10-3v3M3 10h18"/>
+            <b:case value='carrot'/><path d="M1 23q10-2 14-6a1 1 0 0 0-8-8q-4 4-6 14m3-9 2 2m9 1-3-3m3-13a1 1 0 0 0 8 8q-4-4-8 0 4-4 0-8"/>
+            <b:case value='cart-shopping'/><path d="M1 2h4l3 12.4a2 2 0 0 0 2 1.6h9a2 2 0 0 0 2-1.6L23 6H6"/><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <b:case value='cassette-tape'/><rect width="22" height="16" x="1" y="4" rx="3"/><circle cx="7" cy="10" r="1"/><circle cx="17" cy="10" r="1"/><path d="m5 20 3-4h8l3 4"/>
+            <b:case value='chain'/><path d="M14 7h3a1 1 0 0 1 0 10h-3m-4 0H7A1 1 0 0 1 7 7h3m-2 5h8"/>
+            <b:case value='check-double'/><path d="m7 17-5-5m5 0 5 5L22 7m-10 5 5-5"/>
+            <b:case value='check'/><path d="M20 7 10 17l-5-5"/>
+            <b:case value='chevron-down'/><path d="m4 8 8 8 8-8"/>
+            <b:case value='chevron-left'/><path d="m16 20-8-8 8-8"/>
+            <b:case value='chevron-right'/><path d="m8 20 8-8-8-8"/>
+            <b:case value='chevron-up'/><path d="m4 16 8-8 8 8"/>
+            <b:case value='chevrons-down'/><path d="m4 3 8 8 8-8M4 13l8 8 8-8"/>
+            <b:case value='chevrons-left'/><path d="m21 20-8-8 8-8M11 20l-8-8 8-8"/>
+            <b:case value='chevrons-right'/><path d="m3 20 8-8-8-8m10 16 8-8-8-8"/>
+            <b:case value='chevrons-up'/><path d="m4 11 8-8 8 8M4 21l8-8 8 8"/>
+            <b:case value='chrome'/><circle cx="12" cy="12" r="11"/><circle cx="12" cy="12" r="4"/><path d="m15.5 14-5.2 8.8M8.5 14 3.4 5.2M12 8h10.2"/>
+            <b:case value='circle-check'/><circle cx="12" cy="12" r="10"/><path d="m8.5 12.5 2 2 5-5"/>
+            <b:case value='circle-exclamation'/><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h0"/>
+            <b:case value='circle-xmark'/><circle cx="12" cy="12" r="10"/><path d="m9.5 9.5 5 5m0-5-5 5"/>
+            <b:case value='circle'/><circle cx="12" cy="12" r="10"/>
+            <b:case value='clock-rotate'/><path d="M4 18A10 10 0 1 0 2.9 7.9M2 4v4h4m6-1v5l3 3"/>
+            <b:case value='clock'/><circle cx="12" cy="12" r="10"/><path d="M12 7v5l3 3"/>
+            <b:case value='cloud'/><path d="M18 20a1 1 0 1 0 0-10 1 1 0 1 0-13 2 1 1 0 0 0 0 8z"/>
+            <b:case value='clover'/><path d="M17 7a1 1 0 0 0-5-5 1 1 0 0 0-5 5l10 10a1 1 0 0 1-5 5 1 1 0 0 1-5-5ZM7 17a1 1 0 0 1-5-5 1 1 0 0 1 5-5l10 10a1 1 0 0 0 5-5 1 1 0 0 0-5-5Z"/>
+            <b:case value='code'/><path d="m16 19 7-7-7-7M8 5l-7 7 7 7"/>
+            <b:case value='codepen'/><path d="m12 2 10 6.5v7L12 22 2 15.5v-7Zm0 20v-6.5M12 2v6.5"/><path d="m22 8.5-10 7-10-7"/><path d="m2 15.5 10-7 10 7"/>
+            <b:case value='codesandbox'/><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M3 11.7l5 2.8v5.3m13-8.1-5 2.8v5.3m-9-15 5 2.7 5-2.7"/>
+            <b:case value='coffee'/><path d="M6 2v3m4-3v3m4-3v3m4 4v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V9h17a1 1 0 0 1 0 8h-1"/>
+            <b:case value='coinbase'/><path d="M22 10a10 10 0 1 0 0 4h-6a4 4 0 1 1 0-4Z"/>
+            <b:case value='columns-3'/><rect width="22" height="18" x="1" y="3" rx="2"/><path d="M8 3v18m8-18v18"/>
+            <b:case value='columns'/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/>
+            <b:case value='command'/><path d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3Z"/>
+            <b:case value='comment-dots'/><path d="M4.3 16.7a9 9 0 1 1 3 3L3 21zM8 12h0m4 0h0m4 0h0"/>
+            <b:case value='comment'/><path d="M4.3 16.7a9 9 0 1 1 3 3L3 21z"/>
+            <b:case value='compact-disc'/><path d="M6 12a6 6 0 0 1 6-6"/><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/>
+            <b:case value='compress'/><path d="M3 8h5V3m8 0v5h5m-5 13v-5h5M3 16h5v5"/>
+            <b:case value='cookie'/><path d="M18 4a10 10 0 1 0 4 8 4 4 0 0 1-4-8ZM7 11v0m8 5v0m-5 1v0m2-5v0m-2-5v0"/>
+            <b:case value='copy'/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/><rect width="13" height="13" x="9" y="9" rx="2"/>
+            <b:case value='copyright'/><circle cx="12" cy="12" r="9"/><path d="M14.6 9a4 4 0 1 0 0 6"/>
+            <b:case value='credit-card'/><rect width="22" height="16" x="1" y="4" rx="2"/><path d="M1 9h22M5 16h2m3 0h5"/>
+            <b:case value='cross'/><path d="M15 2H9v7H2v6h7v7h6v-7h7V9h-7Z"/>
+            <b:case value='cube'/><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/>
+            <b:case value='desktop'/><rect width="22" height="15" x="1" y="3" rx="3"/><path d="M8 21h8M1 13h22"/>
+            <b:case value='deviantart'/><path d="M9.4 11H5V6h7.5L15 2h4v4l-4.4 7H19v5h-7.5L9 22H5v-4Z"/>
+            <b:case value='devices'/><path d="M1 19h12m0-3H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3"/><rect width="6" height="10" x="17" y="12" rx="2"/>
+            <b:case value='dice'/><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="15.5" cy="8.5" r=".5"/><circle cx="12" cy="12" r=".5"/><circle cx="8.5" cy="15.5" r=".5"/>
+            <b:case value='disc'/><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/>
+            <b:case value='discord'/><path d="M9 3q-2.5.5-5 2-3 5-3 12 2 2.5 6 4 1-1.5 1.5-3.5M7 17q5 2 10 0m-1.5.5q.5 2 1.5 3.5 4-1.5 6-4 0-7-3-12-2.5-1.5-5-2l-1 2q-2-.5-4 0L9 3"/><circle cx="8" cy="12" r="1"/><circle cx="16" cy="12" r="1"/>
+            <b:case value='disqus'/><path d="M9 8v8h3a1 1 0 0 0 0-8ZM7 21a10.5 10.5 0 1 0-4-4l-1 5Z"/>
+            <b:case value='dollar'/><path d="M12 2v20m4-17h-6a3.5 3.5 0 0 0 0 7h4.5a3.5 3.5 0 0 1 0 7H6"/>
+            <b:case value='download-cloud'/><path d="M18 17a5 5 0 1 0 0-10A1 1 0 1 0 5 9a1 1 0 0 0 0 8h1m3 3 3 3 3-3m-3 3V11"/>
+            <b:case value='download'/><path d="m7 10 5 5 5-5m-5 5V3m10 12v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4"/>
+            <b:case value='dribbble'/><circle cx="12" cy="12" r="10"/><path d="M8.5 2.7a38 38 0 0 1 8.1 18.1m2.6-15.7a18 10 0 0 1-17.1 5.8m3.2 8.5A14 15 0 0 1 21.9 13"/>
+            <b:case value='droplet'/><path d="m12 1 6 6A9 9 0 1 1 6 7Z"/>
+            <b:case value='ellipsis-vertical'/><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/>
+            <b:case value='ellipsis'/><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>
+            <b:case value='envelope'/><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 8-10 5L2 8"/>
+            <b:case value='equals'/><path d="M5 15h14M5 9h14"/>
+            <b:case value='eraser'/><path d="M22 21H7l-4-4a3 3 0 0 1 0-4l9-9a3 3 0 0 1 4 0l5 5a3 3 0 0 1 0 4l-8 8M7.5 8.5l9 9"/>
+            <b:case value='euro'/><path d="M4 14h10M4 10h10m4-5a8 8 0 1 0 0 14"/>
+            <b:case value='expand'/><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5"/>
+            <b:case value='eye'/><circle cx="12" cy="12" r="3"/><path d="M1 12q11 16 22 0Q12-4 1 12"/>
+            <b:case value='face-angry'/><path d="m14 9 2.5-1M10 9 7.5 8M9 10h0m6 0h0m-7 6q4-4 8 0"/><circle cx="12" cy="12" r="10"/>
+            <b:case value='face-frown'/><path d="M9 9h.01M15 9h.01M8 16q4-4 8 0"/><circle cx="12" cy="12" r="10"/>
+            <b:case value='face-laugh'/><path d="M9 9h.01M15 9h.01M6 13a6.1 6.1 0 0 0 12 0Z"/><circle cx="12" cy="12" r="10"/>
+            <b:case value='face-meh-blank'/><path d="M9 9h.01M15 9h.01"/><circle cx="12" cy="12" r="10"/>
+            <b:case value='face-meh'/><path d="M8 15h8M9 9h.01M15 9h.01"/><circle cx="12" cy="12" r="10"/>
+            <b:case value='face-smile'/><path d="M9 9h.01M15 9h.01M8 14q4 4 8 0"/><circle cx="12" cy="12" r="10"/>
+            <b:case value='facebook-alt'/><circle cx="12" cy="12" r="11"/><path d="M12 23V9.5A2.5 2.5 0 0 1 15 7m-5 6h4.5"/>
+            <b:case value='facebook'/><path d="M17 14h-3v8h-4v-8H7v-4h3V7a5 5 0 0 1 5-5h3v4h-3q-1 0-1 1v3h4Z"/>
+            <b:case value='feather'/><path d="M20.25 12.24a1 1 0 0 0-8.51-8.49L5 10.5V19h8.5ZM2 22 16 8m-7 7h8.5"/>
+            <b:case value='figma'/><path d="M8.5 9a1 1 0 0 1 0-7h7a1 1 0 0 1 0 7h-7a1 1 0 0 0 0 7H12 8.5a1 1 0 0 0 0 7 3.5 3.5 0 0 0 3.5-3.5V2"/><circle cx="15.5" cy="12.5" r="3.5"/>
+            <b:case value='file-lines'/><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm2 11H8m8 4H8m4-8H8"/>
+            <b:case value='file-minus'/><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8ZM9 15h6"/>
+            <b:case value='file-plus'/><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm-2 16v-6m-3 3h6"/>
+            <b:case value='file-search'/><circle cx="11.5" cy="14.5" r="3.5"/><path d="m4 22 5-5m-5-2V4a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2h-7"/>
+            <b:case value='file'/><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/>
+            <b:case value='film'/><rect width="20" height="20" x="2" y="2" rx="3" ry="3"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5m15 0h-5M2 17h5m15 0h-5"/>
+            <b:case value='filter'/><path d="M22 3H2l8 10v4l4 4v-8l8-10Z"/>
+            <b:case value='fingerprint'/><path d="M6 18a10 10 0 0 0 2-6 4 4 0 0 1 8 0 16 16 0 0 1-1 6m-3-5a14 14 0 0 1-3 8m-6-6a9 9 0 0 0 1-4 8 8 0 0 1 13-6.2M19.5 8a8 8 0 0 1 .5 5"/>
+            <b:case value='fire'/><path d="M6 9.7a8 8 0 1 0 10.4-1.4Q16 12 12 13q3-6-2-12 0 5-4 8.7"/>
+            <b:case value='flipboard'/><path d="M3 21h6v-6h6V9h6V3H3Z"/>
+            <b:case value='floppy-disk'/><path d="M17 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7Zm0 18v-8H7v8M7 3v5h8"/>
+            <b:case value='folder-minus'/><path d="M9 14h6M9 3H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-9Z"/>
+            <b:case value='folder-plus'/><path d="M12 17v-6m-3 3h6M9 3H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-9Z"/>
+            <b:case value='folder-search'/><circle cx="15.5" cy="14.5" r="3.5"/><path d="m18 17 5 5m-1-8V8a2 2 0 0 0-2-2h-9L9 3H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11"/>
+            <b:case value='folder'/><path d="M9 3H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-9Z"/>
+            <b:case value='forward-step'/><path d="M18 5v14M6 4v16l10-8Z"/>
+            <b:case value='forward'/><path d="M2 5v14l9-7Zm11 0v14l9-7Z"/>
+            <b:case value='gamepad-modern'/><path d="M9 16h6a1 1 0 0 0 0-12H9a6 6 0 0 0-5.9 5l-1.9 6.9A3 3 0 0 0 6 19.2Zm6 0 3 3.3a3 3 0 0 0 4.8-3.4L20.9 9M8 8v4m-2-2h4m5 0h2"/>
+            <b:case value='gamepad'/><rect width="22" height="14" x="1" y="5" rx="3"/><path d="M7 10v4m-2-2h4m6 1h0m3-2h0"/>
+            <b:case value='gear'/><circle cx="12" cy="12" r="3"/><path d="M10 21a1 1 0 0 0 4 0 1.8 1.8 0 0 1 3-1.3 1 1 0 0 0 2.8-2.7 1.8 1.8 0 0 1 1.2-3 1 1 0 0 0 0-4 1.8 1.8 0 0 1-1.2-3A1 1 0 0 0 17 4.4 1.8 1.8 0 0 1 14 3a1 1 0 0 0-4 0 1.8 1.8 0 0 1-3 1.4A1 1 0 0 0 4.2 7 1.8 1.8 0 0 1 3 10a1 1 0 0 0 0 4 1.8 1.8 0 0 1 1.2 3A1 1 0 0 0 7 19.7a1.8 1.8 0 0 1 3 1.3Z"/>
+            <b:case value='get-pocket'/><path d="M21 3a2 2 0 0 1 2 2v6a9 9 0 0 1-22 0V5a2 2 0 0 1 2-2ZM7 10l5 4 5-4"/>
+            <b:case value='ghost'/><path d="M15 9v1m6 0a1 1 0 0 0-18 0v13c5-6 6 0 9 0s4-6 9 0ZM9 9v1"/>
+            <b:case value='gift'/><path d="M12 22V7q-2-5-5-5a1 1 0 0 0 0 5m5 0q2-5 5-5a1 1 0 0 1 0 5m5 0v5H2V7ZM4 12v10h16V12"/>
+            <b:case value='git-branch'/><circle cx="6" cy="5" r="3"/><circle cx="18" cy="12" r="3"/><circle cx="6" cy="19" r="3"/><path d="M6 8v8m11-1s-2 4-8 4"/>
+            <b:case value='git-commit'/><circle cx="12" cy="12" r="4"/><path d="M1.1 12H7m10 0h6"/>
+            <b:case value='git-fork'/><circle cx="6" cy="5" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="12" cy="19" r="3"/><path d="M6 8v1a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V8m-6 4v4"/>
+            <b:case value='git-merge'/><circle cx="6" cy="5" r="3"/><circle cx="18" cy="12" r="3"/><circle cx="6" cy="19" r="3"/><path d="M15 12s-6 1-9-4v8"/>
+            <b:case value='git-pull'/><circle cx="6" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="6" cy="19" r="3"/><path d="M6 8v8m7-10h3a2 2 0 0 1 2 2v7"/>
+            <b:case value='github'/><path d="M9 22v-3q0-2 1-3A7 6.5 0 0 1 5 5Q4 3 5 1q3 0 4 2 3.5-1 7 0 1-2 4-2 1 2 0 4a7 6.5 0 0 1-5 11q1 1 1 3v3m-7-3c-4 1-4-2-7-3"/>
+            <b:case value='gitlab'/><path d="M1 14 5 2l3 8h8l3-8 4 12-11 8Z"/>
+            <b:case value='globe'/><path d="M2 12h20M12 2a15 15 0 0 0 0 20 15 15 0 0 0 0-20"/><circle cx="12" cy="12" r="10"/>
+            <b:case value='gohugo'/><path d="m12 1 9.5 5.5v11L12 23l-9.5-5.5v-11ZM9 8v8m0-4h6m0-4v8"/>
+            <b:case value='google-drive'/><path d="m1.5 15 7-12h7l7 12-3.5 6H5ZM5 21l7-12m-3.5 6h14m-6.9 0L8.5 3"/>
+            <b:case value='google-play'/><path d="M6.8 2.2a2.5 2.5 0 0 0-3.8 2v15.6a2.5 2.5 0 0 0 3.8 2L21 13.7a2 2 0 0 0 0-3.4ZM3.2 3.5l12.8 13m-12.8 4L16 7.5"/>
+            <b:case value='google'/><path d="M16.5 6.6a7 7 0 1 0 2.2 7.4H12v-4h10.8a11 11 0 1 1-3.3-6Z"/>
+            <b:case value='grid-plus'/><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><path d="M14 17.5h7M17.5 14v7"/>
+            <b:case value='grid'/><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/>
+            <b:case value='grip-dots-vertical'/><circle cx="9" cy="5" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="9" cy="19" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="15" cy="19" r="1"/>
+            <b:case value='grip-dots'/><circle cx="5" cy="9" r="1"/><circle cx="12" cy="9" r="1"/><circle cx="19" cy="9" r="1"/><circle cx="5" cy="15" r="1"/><circle cx="12" cy="15" r="1"/><circle cx="19" cy="15" r="1"/>
+            <b:case value='gumroad'/><circle cx="20" cy="4" r="2"/><circle cx="15" cy="16" r="2"/><path d="M18 4H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2"/>
+            <b:case value='headphones'/><path d="M2 14h4q2 0 2 2v4q0 2-2 2H4q-2 0-2-2v-8a1 1 0 0 1 20 0v8q0 2-2 2h-2q-2 0-2-2v-4q0-2 2-2h4"/>
+            <b:case value='heart'/><path d="m12 21-8.8-8.3A5.6 5.6 0 1 1 12 6a5.6 5.6 0 1 1 8.9 6.6z"/>
+            <b:case value='hexagon'/><path d="m12 1 9.5 5.5v11L12 23l-9.5-5.5v-11Z"/>
+            <b:case value='home'/><path d="M1 12 12 1l11 11m-2-2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V10m6 12v-8h6v8"/>
+            <b:case value='image'/><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="15" cy="9" r="2"/><path d="m3 18 6-6 9 9"/>
+            <b:case value='images'/><rect width="18" height="18" x="5" y="1" rx="2"/><circle cx="17" cy="7" r="2"/><path d="m5 16 6-6 9 9M1 5v13a5 5 0 0 0 5 5h13"/>
+            <b:case value='indent'/><path d="M9 6h12m-8 6h8M9 18h12M3 8l4 4-4 4"/>
+            <b:case value='instagram'/><circle cx="12" cy="12" r="4"/><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M17.5 6.5h0"/>
+            <b:case value='key-skeleton'/><path d="m11 12 9-9 3 3m-6 0 3 3"/><circle cx="7" cy="16" r="5.5"/>
+            <b:case value='key'/><circle cx="8" cy="16" r=".5"/><path d="M18 2h4v5h-3v3h-3v2l-2.3 2.3a6 6 0 1 1-4-4Z"/>
+            <b:case value='language'/><path d="M2 5h14M9 2v3m4 0q-2 8-9 11m2-7q2 4 6 6m1 7 5-11 5 11m-1.4-3h-7.2"/>
+            <b:case value='laptop'/><rect width="18" height="13" x="3" y="4" rx="2"/><path d="M1 20h22"/>
+            <b:case value='laravel'/><path d="m14 10.8 4.5 2.5M5.5 1 1 3.5V18l9 5 8.5-4.7v-10L23 5.8v5L10 18l-4.5-2.5V6L10 3.5ZM1 3.5 5.5 6m0 9.5 8.5-4.7v-5l4.5-2.5L23 5.8M10 3.5V13m4-7.2 4.5 2.5M10 18v5"/>
+            <b:case value='layout'/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M9 21V9"/>
+            <b:case value='leaf'/><path d="M2 21q1-6 6-7t6-3m5-9q-2 4-8 4a1 1 0 0 0 0 14 10 11 0 0 0 8-18"/>
+            <b:case value='link'/><path d="M9 13a5 5 0 0 0 8 1l4-4a1 1 0 0 0-7-7l-2 2m3 6a5 5 0 0 0-8-1l-4 4a1 1 0 0 0 7 7l2-2"/>
+            <b:case value='linkedin'/><circle cx="4" cy="4" r="2"/><path d="M2 9h4v12H2Zm20 12h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 12 0Z"/>
+            <b:case value='list-music'/><path d="M16 8h6V3h-6v15M2 3h9M2 8h9m-9 5h3"/><circle cx="12" cy="18" r="4"/>
+            <b:case value='list'/><path d="M7 6h14M7 12h14M7 18h14M3 6h0m0 6h0m0 6h0"/>
+            <b:case value='location-crosshairs'/><path d="M23 12h-3M4 12H1m11-8V1m0 22v-3"/><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>
+            <b:case value='location-dot'/><circle cx="12" cy="10" r="3"/><path d="m12 23-6-6a9 9 0 1 1 12 0z"/>
+            <b:case value='location'/><path d="m12 23-6-6a9 9 0 1 1 12 0z"/>
+            <b:case value='lock'/><path d="M16 10V6a4 4 0 0 0-8 0v4"/><rect width="18" height="12" x="3" y="10" rx="2"/>
+            <b:case value='map-pin'/><circle cx="12" cy="7" r="6"/><path d="M12 13v10"/>
+            <b:case value='map'/><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4zm7-4v16m8-12v16"/>
+            <b:case value='mega'/><circle cx="12" cy="12" r="11"/><path d="M7 15V9l5 5 5-5v6"/>
+            <b:case value='message-dots'/><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM8 10h0m4 0h0m4 0h0"/>
+            <b:case value='message'/><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            <b:case value='meta'/><path d="M2 9c2-5 7-6 10 0s5 10 8 10 4-5 2-10-7-6-10 0-5 10-8 10-4-5-2-10Z"/>
+            <b:case value='meteor'/><circle cx="9.5" cy="14.5" r="3.5"/><path d="M8 5 4 9a1 1 0 0 0 11 11l7-7m-6-2 6-6m-6-1 2-2m-5 5h0"/>
+            <b:case value='microchip'/><rect width="16" height="16" x="4" y="4" rx="2"/><path d="M9 9h6v6H9zm0-8v3m6-3v3M9 20v3m6-3v3m5-14h3m-3 5h3M1 9h3m-3 5h3"/>
+            <b:case value='microphone'/><path d="M5 12a1 1 0 0 0 14 0m-7 7v4m-4 0h8M9 12a1 1 0 0 0 6 0V4a1 1 0 0 0-6 0Z"/>
+            <b:case value='minus'/><path d="M5 12h14"/>
+            <b:case value='mobile'/><rect width="16" height="22" x="4" y="1" rx="3"/><path d="M10 19h4"/>
+            <b:case value='moon'/><path d="M21 14a9 9 0 1 1-9-11 7 7 0 0 0 9 11z"/>
+            <b:case value='music-note'/><path d="M12 8h6V3h-6v15"/><circle cx="8" cy="18" r="4"/>
+            <b:case value='music'/><path d="M22 16V2L9 5v13"/><circle cx="5" cy="18" r="4"/><circle cx="18" cy="16" r="4"/>
+            <b:case value='newspaper'/><path d="M2 6v13a2 2 0 0 0 4 0V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13a3 3 0 0 1-3 3H4m7-13h6m-6 4h6m-6 4h6"/>
+            <b:case value='objects-column'/><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/>
+            <b:case value='open-source'/><path d="M16 21.2a10 10 0 1 0-8 0l2.4-6.1a3.5 3.5 0 1 1 3.2 0Z"/>
+            <b:case value='openai'/><path d="M14.1 13.3 8 16.8l-4.2-2.6A4 4 0 0 1 6 6.7m6 7.8L6 11V6a4 4 0 0 1 7.6-2m-3.7 9.3V6.2l4.4-2.6a4 4 0 0 1 5.3 5.8m-9.7 1.3L16 7.2l4.2 2.6a4 4 0 0 1-2.2 7.5m-6-7.8 6 3.5v5a4 4 0 0 1-7.6 2m3.7-9.3v7.1l-4.4 2.6a4 4 0 0 1-5.3-5.8"/>
+            <b:case value='outdent'/><path d="M15 6h6m-10 6h10m-6 6h6M7 8l-4 4 4 4"/>
+            <b:case value='paint-roller'/><rect width="4" height="6" x="10" y="16" rx="2"/><rect width="16" height="6" x="3" y="2" rx="2"/><path d="M19 5h1q2 0 2 2 0 6-7 6-3 0-3 3"/>
+            <b:case value='palette'/><circle cx="14" cy="7" r=".5"/><circle cx="9" cy="8" r=".5"/><circle cx="7" cy="13" r=".5"/><path d="M12 22a10 10 0 1 1 10-10q0 4-5 4t-4 3-1 3Z"/>
+            <b:case value='paper-plane'/><path d="m22 2-7 20-4-9-9-4zm0 0L11 13"/>
+            <b:case value='paperclip'/><path d="m15 7-7 7a1 1 0 0 0 3 3l7.5-7.5a1 1 0 0 0-6-6L5 11a1 1 0 0 0 9 9l7-7"/>
+            <b:case value='patreon'/><path d="M2 2h3v20H2Z"/><circle cx="15" cy="9" r="7"/>
+            <b:case value='pause'/><path d="M5 4h4v16H5Zm10 0h4v16h-4Z"/>
+            <b:case value='paw'/><circle cx="4" cy="8" r="3"/><circle cx="12" cy="4" r="3"/><circle cx="20" cy="8" r="3"/><path d="M5 16a1 1 0 0 0 5 6q2-1 4 0a1 1 0 0 0 5-6l-3-3q-4-4-8 0Z"/>
+            <b:case value='paypal'/><path d="m6 22 4-16h7a1 1 0 0 1 0 11h-4.7L11 22Zm1-4H2L6 2h7a1 1 0 0 1 0 11H8.3"/>
+            <b:case value='pencil'/><path d="M16 4a1 1 0 0 1 3 3L7 19l-4 1 1-4zm-4 16h9"/>
+            <b:case value='pexels'/><path d="M4 2v20h8v-6h1a1 1 0 0 0 0-14Z"/>
+            <b:case value='pin'/><path d="M12 17v5M9 2l-1 9q-4 2-4 6h16q0-4-4-6l-1-9m2 0H7"/>
+            <b:case value='pinterest'/><circle cx="12" cy="12" r="11"/><path d="m8 22 3-11a1 1 0 0 0 5 5.5A6 6 0 1 0 6 12"/>
+            <b:case value='play'/><path d="m7 3 14 9-14 9z"/>
+            <b:case value='plug'/><path d="M8 2v5m8-5v5M5 7v3a1 1 0 0 0 14 0V7zm7 10v5"/>
+            <b:case value='plus'/><path d="M12 5v14m-7-7h14"/>
+            <b:case value='power'/><path d="M12 2v10M6 4a10 10 0 1 0 12 0"/>
+            <b:case value='quote-left'/><path d="M5 13h5v5H5v-7a4 5 0 0 1 4-5m5 7h5v5h-5v-7a4 5 0 0 1 4-5"/>
+            <b:case value='quote-right'/><path d="M10 11H5V6h5v7a4 5 0 0 1-4 5m13-7h-5V6h5v7a4 5 0 0 1-4 5"/>
+            <b:case value='radio'/><circle cx="12" cy="12" r="2"/><path d="M5 4.9a10 10 0 0 0 0 14.2M7.8 7.7a6 6 0 0 0 0 8.6m8.4 0a6 6 0 0 0 0-8.6M19 19.1a10 10 0 0 0 0-14.2"/>
+            <b:case value='reddit'/><circle cx="20" cy="5" r="2"/><path d="M5 10.5a14 14 0 0 1 14 0 2.4 2.4 0 1 1 2.5 4 9.6 6.6 0 1 1-19 0 2.4 2.4 0 1 1 2.5-4Zm7-1.9 1.5-6.1 4.6 1.7M10 18q2 1 4 0m-5-4h0m6 0h0"/>
+            <b:case value='rhombus'/><path d="M10.4 2.4a2 2 0 0 1 3.2 0l7 8.2a2 2 0 0 1 0 2.8l-7 8.2a2 2 0 0 1-3.2 0l-7-8.2a2 2 0 0 1 0-2.8Z"/>
+            <b:case value='robot'/><rect width="20" height="14" x="2" y="9" rx="4"/><circle cx="12" cy="3" r="2"/><path d="M12 5v4m-3 8v-2m6 0v2"/>
+            <b:case value='rows-3'/><rect width="18" height="22" x="3" y="1" rx="2"/><path d="M3 8h18M3 16h18"/>
+            <b:case value='rows'/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 12h18"/>
+            <b:case value='rss'/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/>
+            <b:case value='search'/><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+            <b:case value='share'/><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.5 13.5 7 4m0-11-7 4"/>
+            <b:case value='shield'/><path d="M12 2 4 5v7q0 6 8 10 8-4 8-10V5Z"/>
+            <b:case value='shuffle'/><path d="m19 3 3 3-3 3m0 12 3-3-3-3M2 6h4l10 12h6M2 18h4l2-2.4m6-7.2L16 6h6"/>
+            <b:case value='sidebar'/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/>
+            <b:case value='skull'/><circle cx="8" cy="11" r="1"/><circle cx="16" cy="11" r="1"/><path d="M18 18a10 8.9 0 1 0-12 0v4h12Zm-8 1v3m4-3v3"/>
+            <b:case value='soundcloud'/><path d="M11 7v11m-3 0v-7m-6 6v-3m3-4v8m9 0h6a1 1 0 0 0 0-6 6 6 0 0 0-6-6Z"/>
+            <b:case value='sparkle'/><path d="M2 12q9 1 10 10 1-9 10-10-9-1-10-10-1 9-10 10Z"/>
+            <b:case value='sparkles'/><path d="M7 12q7 1 8 8 1-7 8-8-7-1-8-8-1 7-8 8zM4 2v6M1 5h6M4 16v6m-3-3h6"/>
+            <b:case value='spotify'/><circle cx="12" cy="12" r="11"/><path d="M6 8q7-2 12 1M7 12q5.5-1.5 10 1m-9 3q4.5-1.5 8 1"/>
+            <b:case value='square-exclamation'/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 8v4m0 4h0"/>
+            <b:case value='square'/><rect width="18" height="18" x="3" y="3" rx="2"/>
+            <b:case value='star'/><path d="m12 1.5 3.1 6.3 6.9 1-5 4.8 1.2 6.9-6.2-3.2-6.2 3.2L7 13.6 2 8.8l6.9-1z"/>
+            <b:case value='sterling'/><path d="M16 7a1 1 90 1 0-6 0v9a4 4 90 0 1-4 4h12M8 13h7"/>
+            <b:case value='sun'/><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M4.2 4.2l1.4 1.4m12.8 12.8 1.4 1.4M1 12h2m18 0h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/>
+            <b:case value='table-cells'/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 12h18m-9 9V3"/>
+            <b:case value='table-layout'/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18M3 9h18"/>
+            <b:case value='table-list'/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18M3 9h18M3 15h18"/>
+            <b:case value='tag'/><path d="M12 2H2v10l8.5 8.5q1.5 1.4 3 0l7-7q1.4-1.5 0-3ZM7 7h0"/>
+            <b:case value='telegram'/><path d="M12.5 16 9 19.5 7 13l-5.5-2 21-8-4 18-7.5-7 4-3"/>
+            <b:case value='terminal'/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="m8 9 3 3-3 3m5 1h3"/>
+            <b:case value='text'/><path d="M4 7V4h16v3m-8-3v16m-3 0h6"/>
+            <b:case value='threads'/><path d="M20 8C18 0 6 0 4 8s1.5 14 8 14 10-7.6 4-10-9 2-7 4 7 1 7-4-5-6-7-4"/>
+            <b:case value='thumbs-down'/><path d="M10 15v4a3 3 0 0 0 3 3l4-9V3l-4-1H7a3 3 0 0 0-3 2l-2 8a2 2.3 0 0 0 2 3zm7-12h4a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-4"/>
+            <b:case value='thumbs-up'/><path d="M7 21H3a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1h4l4-9a3 3 0 0 1 3 3v4h6a2 2.3 0 0 1 2 3l-2 8a3 3 0 0 1-3 2h-6l-4-1V11"/>
+            <b:case value='tiktok'/><path d="M22 6v5q-4 0-6-2v7a7 7 0 1 1-5-6.7m0 6.7a2 2 0 1 0-2 2 2 2 0 0 0 2-2V1h5q2 5 6 5"/>
+            <b:case value='trash-can'/><path d="M3 6h18m-2 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m2 0 2-4h6l2 4m-7 5v6m4-6v6"/>
+            <b:case value='trash'/><path d="M3 6h18m-2 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m2 0 2-4h6l2 4"/>
+            <b:case value='tree-deciduous'/><path d="M12 14v9m6-3a4 4 0 0 0 1.34-7.77 4 4 0 0 0-3.88-6.19 3.5 3.5 0 1 0-6.92 0 4 4 0 0 0-3.84 6.18A4 4 0 0 0 6 20Z"/>
+            <b:case value='tree'/><path d="M22 20H2l5-6H4l5-6H7l5-6 5 6h-2l5 6h-3Zm-10-6v9"/>
+            <b:case value='trello'/><rect width="22" height="22" x="1" y="1" rx="3"/><path d="M6 6h4v10H6zm8 0h4v6h-4z"/>
+            <b:case value='triangle-exclamation'/><path d="M2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.8 4a2 2 0 0 0-3.6 0Zm10-9v4m0 4h0"/>
+            <b:case value='triangle'/><path d="M2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.8 4a2 2 0 0 0-3.6 0Z"/>
+            <b:case value='tumblr'/><path d="M18 17.5V22h-4a5 5 0 0 1-5-5v-7H7V6.5q3.3-.9 3.5-4.5H14v4h4v4h-4v6.5q0 1 1 1Z"/>
+            <b:case value='turn-down-left'/><path d="m9 10-5 5 5 5M20 4v7a4 4 0 0 1-4 4H4"/>
+            <b:case value='turn-down-right'/><path d="m15 10 5 5-5 5M4 4v7a4 4 0 0 0 4 4h12"/>
+            <b:case value='turn-left-down'/><path d="m14 15-5 5-5-5M20 4h-7a4 4 0 0 0-4 4v12"/>
+            <b:case value='turn-left-up'/><path d="M14 9 9 4 4 9m16 11h-7a4 4 0 0 1-4-4V4"/>
+            <b:case value='turn-right-down'/><path d="m10 15 5 5 5-5M4 4h7a4 4 0 0 1 4 4v12"/>
+            <b:case value='turn-right-up'/><path d="m10 9 5-5 5 5M4 20h7a4 4 0 0 0 4-4V4"/>
+            <b:case value='turn-up-left'/><path d="M9 14 4 9l5-5m11 16v-7a4 4 0 0 0-4-4H4"/>
+            <b:case value='turn-up-right'/><path d="m15 14 5-5-5-5M4 20v-7a4 4 0 0 1 4-4h12"/>
+            <b:case value='tv-retro'/><rect width="20" height="15" x="2" y="7" rx="3"/><path d="m7 2 5 5 5-5"/>
+            <b:case value='tv'/><rect width="22" height="15" x="1" y="3" rx="3"/><path d="M7 21h10"/>
+            <b:case value='twitch'/><path d="M8 22v-4H3V6l4-4h14v12l-4 4h-5Zm3-15v4m5-4v4"/>
+            <b:case value='twitter'/><path d="M12 7.5a4.5 4.5 0 0 1 8-3Q22 4 23 3q0 2-2 4A13 13 0 0 1 1 19q5 0 7-2-8-4-5-13 4 5 9 5Z"/>
+            <b:case value='unlink'/><path d="m18 13 3-3a1 1 0 0 0-7-7l-3 3m-5 5-3 3a1 1 0 0 0 7 7l3-3M5 5l14 14"/>
+            <b:case value='upload-cloud'/><path d="M18 17a5 5 0 1 0 0-10A1 1 0 1 0 5 9a1 1 0 0 0 0 8h1m3-3 3-3 3 3m-3 9V11"/>
+            <b:case value='upload'/><path d="m7 8 5-5 5 5m-5 7V3m10 12v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4"/>
+            <b:case value='usdt'/><path d="M5 4h14m-7 0v6m0 10v-6M8 9a8 2.7 0 1 0 8 0"/>
+            <b:case value='user'/><circle cx="12" cy="6" r="4"/><path d="M21 22a1 1 0 0 0-18 0Z"/>
+            <b:case value='vimeo'/><path d="M1 7.5q9-10 10 1t5 2q1.8-4.1-2.5-3 1.5-5 6.5-5t2 7-8 10.6-6.8-3.6-2.6-8-2.6.6Z"/>
+            <b:case value='vinyl-disc'/><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M12 12h0"/>
+            <b:case value='visual-studio-code'/><path d="m12 12 5 3.5v-7Zm-8 6-3-3 3.4-3L1 9l3-3 4 2.9L17 1l6 3v16l-6 3-9-7.9Z"/>
+            <b:case value='vk'/><rect width="22" height="22" x="1" y="1" rx="5"/><path d="M7 8.5a7 8 0 0 0 5 7v-7m5 0Q16 11 13 12q3 1 4 3.5M12 12h1"/>
+            <b:case value='volume-high'/><path d="M6 9H2v6h4l5 4V5Zm9 7a5 5 0 0 0 0-8m3 12a10 10 0 0 0 0-16"/>
+            <b:case value='volume-low'/><path d="M6 9H2v6h4l5 4V5Zm9 7a5 5 0 0 0 0-8"/>
+            <b:case value='volume-off'/><path d="M6 9H2v6h4l5 4V5Z"/>
+            <b:case value='volume-xmark'/><path d="m16 9 6 6M6 9H2v6h4l5 4V5Zm10 6 6-6"/>
+            <b:case value='wave-lines'/><path d="M3 12v0m3-2v4m3-7v10m3-14v18m3-11v4m3-7v10m3-5v0"/>
+            <b:case value='wave-pulse'/><path d="M2 12h4l3 9 6-18 3 9h4"/>
+            <b:case value='wave-square'/><path d="M2 12h4v8h6V4h6v8h4"/>
+            <b:case value='wave-triangle'/><path d="m2 12 5 7L17 5l5 7"/>
+            <b:case value='wave'/><path d="M2 12c2 9 8 9 10 0s8-9 10 0"/>
+            <b:case value='whatsapp'/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="15" r="1"/><path d="M8 9a7 7 0 0 0 7 7m-9 5.2A11 11 0 1 0 2.8 18L2 22Z"/>
+            <b:case value='wikipedia'/><path d="M1 5h3m3.5 0h3m3 0h3M20 5h3M2.5 5l6 15 6-15m-5 0 6 15 6-15"/>
+            <b:case value='wind'/><path d="M12 4a3 3 0 1 1 3 4H2m3 12a3 3 0 1 0 3-4H2m15 0a3 3 0 1 0 3-4H2"/>
+            <b:case value='windows'/><path d="M2 12h20m-11.3 8.3V3.7M2 5l20-3v20L2 19Z"/>
+            <b:case value='wordpress'/><path d="M1 8h5M2.8 8 8 21l4-10M9 8h5m-3.2 0L16 21l3.2-7.5C25 0 14 2 17 7s2.2 6.5 2.2 6.5M8 21l4-10"/>
+            <b:case value='x-alt'/><path d="M4.5 2a7 7 0 0 0 0 10L7 14.5 1.5 20a7 7 0 0 0 10 0L22 9.5 19.5 7a3.5 3.5 0 0 0-5 0L12 9.5ZM12 19.5l.5.5a7 7 0 0 0 10 0L17 14.5"/>
+            <b:case value='x'/><path d="m3 21 7.5-7.5m3-3L21 3M8 3H3l13 18h5Z"/>
+            <b:case value='xmark'/><path d="M18 6 6 18M6 6l12 12"/>
+            <b:case value='youtube'/><path d="M1.5 17q-1-5.5 0-10Q1.9 4.8 4 4.5q8-1 16 0 2.1.3 2.5 2.5 1 4.5 0 10-.4 2.2-2.5 2.5-8 1-16 0-2.1-.3-2.5-2.5Zm8-8.5v7l6-3.5Z"/>
+            <b:default/><b:attr expr:value='data:icon' name='data-i'/><circle cx="12" cy="12" r="10"/>
+          </b:switch>
+        </svg>
       </b:includable>
       <b:includable id='widget-title'>
         <b:include name='@attr' data='{["id"],["data-version"]}'/>
@@ -1017,6 +1350,39 @@
       </b:includable>
       <b:includable id='widget:Translate'/>
       <b:includable id='widget:Wikipedia'/>
+      <b:includable id='pricing:plan-card.header'>
+          <b:if cond='contains(data:content, "{") and contains(data:content, "}")'>
+              <b:with var='obj' expr:value='data:content'>
+                  <div class="plan-name" bis_skin_checked="1"><data:obj.name/></div>
+                  <div class="plan-price" bis_skin_checked="1"><data:obj.price/> <br/> <span style="font-size:0.85em; color:#666;">(≈ <data:obj.priceDollar/>)</span></div>
+                  <div class="plan-period" bis_skin_checked="1"><data:obj.period/></div>
+              </b:with>
+          <b:else/>
+              <data:item/>
+          </b:if>
+      </b:includable>
+      <b:includable id='pricing:plan-card.features'>
+          <ul class='plan-features'>
+              <b:loop values='data:items' var='item'>
+                  <li><data:item /></li>
+              </b:loop>
+          </ul>
+          <b:if cond='data:title == "Características: anual"'>
+              <a class="btn-primary" href="#contacto">Seleccionar Plan</a>
+              <div class="plan-support-info" style="margin-top:1em; color:#059669; font-size:0.98em; background:#f9fafb; border-radius:8px; padding:0.7em;">
+                  <strong>¿Qué incluye el soporte?</strong><br/>
+                  <span style="display:block; text-align:left;">Ayuda personalizada para la configuración inicial, solución de problemas técnicos, asesoría sobre el uso de la plataforma y resolución de dudas sobre tu LinkBio. Puedes contactarnos por email, WhatsApp o solicitar una videollamada por Meet.</span>
+              </div>
+              <b:elseif cond='data:title == "Características: vitalicio"' />
+              <div class="plan-change-note" style="background:#f9fafb; border-left:4px solid #059669; padding:1em; margin:1em 0;" bis_skin_checked="1">
+                  <strong>¿Quieres cambiar de plan?</strong> Si adquieres el Plan Anual y luego deseas cambiar al Plan Vitalicio, podrás hacerlo dentro de los primeros 30 días posteriores a tu compra.<br/>
+                          Se te descontará del valor del Plan Vitalicio los $360.000 COP ya pagados por el Plan Anual.<br/>
+                  <span style="color:#059669;">Ejemplo: Pagarías $3.000.000 – $360.000 = $2.640.000 COP por el cambio.</span><br/>
+                  <span style="color:#b91c1c;">Luego de los 30 días, si en algún momento deseas cambiar al Plan Vitalicio, deberás pagar el precio completo sin descuento.</span>
+              </div>
+              <a class="btn-primary" href="#contacto">¡Mejor Oferta!</a>
+          </b:if>
+      </b:includable>
     </b:defaultmarkup>
     <b:defaultmarkup type='All'>
       <b:includable id='main' var='this'>
@@ -1056,264 +1422,305 @@
       </b:section>
     </header>
     <b:if cond='data:view.isHomepage'>
-    <section class='hero-section'>
-      <div class='container'>
-        <div class='hero-content'>
-          <h1 class='hero-title'>Gestiona todo tu contenido con un solo link <br/>y una hoja de Excel.</h1>
-          <p class='hero-description'>
-            Crea tu LinkBio profesional con tienda, blog, portafolio, formularios y más.
-            Todo administrado fácilmente desde Google Sheets. ¡Sin complicaciones técnicas!
-          </p>
-          <div class='hero-actions'>
-            <a href='#contacto' class='btn btn-primary'>🚀 Crear mi LinkBio</a>
-            <a href='#caracteristicas' class='btn btn-secondary'>Ver características</a>
+      <b:section id='home-hero-section' maxwidgets='1'>
+          <b:widget id='Text1' type='Text' title='Hero' locked='true' version='2'>
+              <b:widget-settings>
+                <b:widget-setting name='content'>{title: "Gestiona todo tu contenido con un solo link &lt;br/>y una hoja de Excel.", description: "Crea tu LinkBio profesional con tienda, blog, portafolio, formularios y más. Todo administrado fácilmente desde Google Sheets. ¡Sin complicaciones técnicas!"}</b:widget-setting>
+              </b:widget-settings>
+              <b:includable id='main'>
+                  <b:if cond='contains(data:content, "{") and contains(data:content, "}")'>
+                      <b:with var='obj' expr:value='data:content'>
+                          <section class='hero-section'>
+                              <div class='container'>
+                              <div class='hero-content'>
+                                  <h1 class='hero-title'><data:obj.title /></h1>
+                                  <p class='hero-description'><data:obj.description /></p>
+                                  <div class='hero-actions'>
+                                  <a href='#contacto' class='btn btn-primary'>🚀 Crear mi LinkBio</a>
+                                  <a href='#caracteristicas' class='btn btn-secondary'>Ver características</a>
+                                  </div>
+                              </div>
+                              </div>
+                          </section>
+                      </b:with>
+                  </b:if>
+              </b:includable>
+          </b:widget>
+      </b:section>
+      
+      
+      <section class='features-section' id='caracteristicas'>
+          <b:section id='home-features-section' maxwidgets='3' class="container">
+              <b:widget id='Text2' type='Text' title='Todo lo que necesitas&lt;br/&gt;sin complicaciones' locked='true' version='2'>
+                  <b:widget-settings>
+                  <b:widget-setting name='content'>LinkBio Kolectiva centraliza tu presencia digital desde Google Sheets.&lt;br/&gt; Configuramos todo con ejemplos para que funcione al instante.</b:widget-setting>
+                  </b:widget-settings>
+                  <b:includable id='main'>
+                      <div class='features-content'>
+                          <h2 class='features-title'><data:title /></h2>
+                          <p class='features-description'><data:content /></p>
+                      </div>
+                  </b:includable>
+              </b:widget>
+      
+              <b:widget id="TextList1" type='TextList' title='Showcase' locked='true' version='2'>
+                  <b:includable id='main'>
+                      <div class="features-showcase">
+                          <b:loop values='data:items' var='item'>
+                              <b:if cond='contains(data:item, "{") and contains(data:item, "}")'>
+                                  <b:with var='obj' expr:value='data:item'>
+                                      <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+                                          <div class="feature-visual">
+                                              <div class="feature-icon" style="animation: 3s ease-in-out 0.5s infinite normal none running float;"><data:obj.icon/></div>
+                                              <div class="feature-label"><data:obj.label/></div>
+                                          </div>
+                                          <div class="feature-content">
+                                              <h3><data:obj.title/></h3>
+                                              <p><data:obj.description/></p>
+                                          </div>
+                                      </div>
+                                  </b:with>
+                              <b:else/>
+                                  <data:item/>
+                              </b:if>
+                          </b:loop>
+                      </div>
+                  </b:includable>
+              </b:widget>
+      
+              <b:widget id='Text3' type='Text' title='Configuración completa incluida' locked='true' version='2'>
+                  <b:widget-settings>
+                  <b:widget-setting name='content'>Recibe los 4 archivos Excel pre-configurados con datos de ejemplo, fórmulas funcionales y documentación paso a paso. Cada archivo incluye instrucciones detalladas para personalizar tu contenido, desde la configuración básica hasta funciones avanzadas. Todo list@ para usar desde el primer día.</b:widget-setting>
+                  </b:widget-settings>
+                  <b:includable id='main'>
+                      <div class="guarantee-badge">
+                          <div class="badge-icon">✨</div>
+                          <div class="badge-text">
+                          <strong><data:title/></strong><br/>
+                          <span><data:content/></span>
+                          </div>
+                      </div>
+                  </b:includable>
+              </b:widget>
+          </b:section>
+      </section>
+      
+      <section class='how-it-works-section'>
+          <div class='container'>
+              <b:section id="how-it-works-home-section" maxwidgets='1'>
+                  <b:widget id='Text4' type='Text' title='¿Cómo funciona? Es súper fácil' locked='true' version='2'>
+                      <b:widget-settings>
+                      <b:widget-setting name='content'>En solo 3 pasos simples tendrás tu LinkBio profesional funcionando</b:widget-setting>
+                      </b:widget-settings>
+                      <b:includable id='main'>
+                          <div class='how-it-works-header'>
+                              <h2 class='how-it-works-title'><data:title/></h2>
+                              <p class='how-it-works-subtitle'><data:content/></p>
+                          </div>
+                      </b:includable>
+                  </b:widget>
+              </b:section>
+              <div class='steps-container'>
+                  <b:section id='how-it-works-steps-first' maxwidgets='1'>
+                      <b:widget id='HTML1' type='HTML' title='Crea tu carpeta en Drive y tu cuenta en Cloudflare' locked='true' version='2'>
+                          <b:widget-settings>
+                          <b:widget-setting name='content'><![CDATA[<p>
+                          1. Crea una carpeta titulada <strong>Linkbio (nombre de marca)</strong> en tu Google Drive y otórganos permisos de editor al correo <strong>linkbio.kolectiva@gmail.com</strong> para que podamos configurar tus archivos.<br/>
+                          2. Crea una cuenta en <strong>Cloudflare</strong> usando tu correo y compártenos el acceso (correo o invitación) al mismo correo: <strong>linkbio.kolectiva@gmail.com</strong>.<br/>
+                          <a href="https://landing.kolectiva.co/2025/11/crea-una-cuenta-en-cloudflare-y.html" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">Ver tutorial para crear la cuenta en Cloudflare</a><br/>
+                          <span style="display:block; margin-top:0.7em; color:#059669;">Si lo deseas, podemos guiarte y ayudarte por medio de Meet. Solo solicítalo en el formulario.</span>
+                          <div style="margin-top:1em; font-size:0.98em; color:#333; background:#f9fafb; border-left:4px solid #059669; padding:1em;">
+                          <strong>¿Cómo compartir acceso a Cloudflare?</strong><br/>
+                          Una vez creada tu cuenta de Cloudflare, en la parte superior derecha haz clic en <strong>+ Add</strong> &gt; <strong>Account member (Invite teammates)</strong>.<br/>
+                          Coloca el correo <strong>linkbio.kolectiva@gmail.com</strong>.<br/>
+                          Selecciona <strong>Direct add</strong>.<br/>
+                          Luego haz clic en <strong>Create policy</strong> y habilítanos acceso de <strong>Administrador</strong> (tercera opción).<br/>
+                          Haz clic en el botón azul de la parte de abajo para crear la política.<br/>
+                          Finalmente, haz clic en <strong>Invite members</strong>.<br/>
+                          Con esto tendremos acceso temporal para configurar la parte visual de tu LinkBio. Cuando terminemos, puedes retirar los permisos sin problema.
+                          </div>
+                          </p>]]></b:widget-setting>
+                          </b:widget-settings>
+                          <b:includable id='main'>
+                              <div class='step-item step-full-width'>
+                              <div class='step-number'>1</div>
+                                  <div class='step-content'>
+                                      <h3><data:title/></h3>
+                                      <data:content/>
+                                  </div>
+                              </div>
+                          </b:includable>
+                      </b:widget>
+                  </b:section>
+                  <b:section id='how-it-works-steps-grid' class='steps-grid' maxwidgets='2'>
+                      <b:widget id='HTML2' type='HTML' title='Nosotros configuramos todo' locked='true' version='2'>
+                          <b:widget-settings>
+                          <b:widget-setting name='content'><![CDATA[<p>Creamos y colocamos los archivos de Excel necesarios en tu carpeta de Drive. Configuramos tu servicio en Cloudflare con tu dominio personalizado o te regalamos un subdominio miempresa.kolectiva.co.</p>]]></b:widget-setting>
+                          </b:widget-settings>
+                          <b:includable id='main'>
+                              <div class='step-item'>
+                              <div class='step-number'>2</div>
+                                  <div class='step-content'>
+                                      <h3><data:title/></h3>
+                                      <data:content/>
+                                  </div>
+                              </div>
+                          </b:includable>
+                      </b:widget>
+                      <b:widget id='HTML3' type='HTML' title='¡Tu LinkBio está list@!' locked='true' version='2'>
+                          <b:widget-settings>
+                          <b:widget-setting name='content'><![CDATA[<p>Solo completa la información en los Excel que preparamos para ti. Tu LinkBio estará funcionando automáticamente.</p>]]></b:widget-setting>
+                          </b:widget-settings>
+                          <b:includable id='main'>
+                              <div class='step-item'>
+                              <div class='step-number'>3</div>
+                                  <div class='step-content'>
+                                      <h3><data:title/></h3>
+                                      <data:content/>
+                                  </div>
+                              </div>
+                          </b:includable>
+                      </b:widget>
+                  </b:section>
+              </div>
+              <b:section id='how-it-works-extra' maxwidgets='1'>
+                  <b:widget id='HTML4' type='HTML' title='Extra' locked='true' version='2'>
+                      <b:widget-settings>
+                      <b:widget-setting name='content'><![CDATA[<strong>¿Por qué no pagas hosting ni base de datos?</strong><br />
+                          El sistema utiliza tu propio Google Drive y la red gratuita de Cloudflare para alojar y mostrar tus datos. No hay costos ocultos: solo necesitas tus cuentas personales y respetar los límites gratuitos de cada servicio.<br />
+                          <b>Cloudflare incluye SSL sin costo para que tu web siempre sea segura.</b><br />
+                          <b>¿Hay límites de visitas?</b> El plan gratuito de Cloudflare permite hasta 100.000 visitas al día, suficiente para casi cualquier negocio. Más detalles en la <a href="https://developers.cloudflare.com/workers/platform/limits/" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">documentación oficial</a>.]]></b:widget-setting>
+                      </b:widget-settings>
+                      <b:includable id='main'>
+                          <div class='how-it-works-extra' style='margin-top:2.5em; text-align:center; max-width:700px; margin-left:auto; margin-right:auto; color:#333;'>
+                              <data:content/>
+                          </div>
+                      </b:includable>
+                  </b:widget>
+              </b:section>
           </div>
-        </div>
+      </section>
+      
+      <div class='pricing-vs-section'>
+          <b:section id='pricing-vs-section-header' class='container' maxwidgets='1'>
+              <b:widget id='Text5' type='Text' title='¿Por qué LinkBio es la mejor inversión?' locked='true' version='2'>
+                  <b:widget-settings>
+                  <b:widget-setting name='content'>Paga menos, obtén más: LinkBio te da tienda, formularios, personalización y soporte real por una fracción del costo de otras plataformas. &lt;br /&gt;Compara y decide con los precios oficiales:</b:widget-setting>
+                  </b:widget-settings>
+                  <b:includable id='main'>
+                      <h2 style="text-align:center; font-size:2.1rem; margin-bottom:0.5em; color:#059669;"><data:title/></h2>
+                      <p style="text-align:center; max-width:600px; margin:0 auto 2em; font-size:1.15rem; color:#333;"><data:content/></p>
+                  </b:includable>
+              </b:widget>
+              
+              <b:widget id="TextList2" type='TextList' title='Comparativa de precios' locked='true' version='2'>
+                  <b:includable id='main'>
+                      <div class='pricing-vs-table' style='display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;'>
+                          <b:loop values='data:items' var='item'>
+                              <b:if cond='contains(data:item, "{") and contains(data:item, "}")'>
+                                  <b:with var='obj' expr:value='data:item'>
+                                  <div class="vs-card">
+                                      <b:attr cond='!data:obj.highlight' name='style' value='background:#fff; border-radius:12px; box-shadow:0 2px 12px #0001; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px;' />
+                                      <b:attr cond='data:obj.highlight' name='style' value='background:#10b981; color:#fff; border-radius:12px; box-shadow:0 2px 12px #0002; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px; border:2px solid #059669;' />
+                                      <h3><data:obj.title/></h3>
+                                      <b:if cond='data:obj.url'>
+                                          <div><a expr:href='data:obj.url' target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas oficiales</a></div>
+                                      </b:if>
+                                      <div class="vs-price"><data:obj.price/></div>
+                                      <div class="vs-note"><data:obj.note/></div>
+                                  </div>
+                                  </b:with>
+                              <b:else/>
+                                  <data:item/>
+                              </b:if>
+                          </b:loop>
+                      </div>
+                  </b:includable>
+              </b:widget>
+          </b:section>
+      
+          <div class="vs-global-note" style="text-align:center; font-size:0.97em; color:#888; margin:0.7em auto 1.5em; max-width:700px;">
+              *Precios aproximados en COP, consulta los enlaces oficiales para información actualizada.
+          </div>
       </div>
-    </section>
-    <section class='features-section' id='caracteristicas'>
+      
       <div class='container'>
-        <div class='features-content'>
-          <h2 class='features-title'>Todo lo que necesitas<br/>sin complicaciones</h2>
-          <p class='features-description'>
-            LinkBio Kolectiva centraliza tu presencia digital desde Google Sheets.<br/>
-            Configuramos todo con ejemplos para que funcione al instante.
-          </p>
-        </div>
-        <div class="features-showcase">
-          <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
-            <div class="feature-visual">
-              <div class="feature-icon" style="animation: 3s ease-in-out 0.5s infinite normal none running float;">⚙️</div>
-              <div class="feature-label">linkbio.xlsx</div>
-            </div>
-            <div class="feature-content">
-              <h3>Configuración LinkBio</h3>
-              <p>Controla imagen de fondo, logo, título, descripción, botones y formularios desde un archivo central.</p>
-            </div>
+          <div class="section-title">
+              <h2>Precios claros, resultados reales.</h2>
+              <p>Selecciona el plan ideal para ti y monetiza tu presencia digital</p>
           </div>
-          <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
-            <div class="feature-visual">
-              <div class="feature-icon" style="animation: 3s ease-in-out 1s infinite normal none running float;">🛒</div>
-              <div class="feature-label">tienda.xlsx</div>
-            </div>
-            <div class="feature-content">
-              <h3>Tienda Completa</h3>
-              <p>Configura métodos de pago, moneda, opciones de envío y gestiona todo tu catálogo de productos.</p>
-            </div>
-          </div>
-          <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
-            <div class="feature-visual">
-              <div class="feature-icon" style="animation: 3s ease-in-out 1.5s infinite normal none running float;">🎨</div>
-              <div class="feature-label">portafolio.xlsx</div>
-            </div>
-            <div class="feature-content">
-              <h3>Portafolio y Reseñas</h3>
-              <p>Logos de clientes, videos de proyectos y testimonios para destacar tu credibilidad.</p>
-            </div>
-          </div>
-          <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
-            <div class="feature-visual">
-              <div class="feature-icon" style="animation: 3s ease-in-out 2s infinite normal none running float;">🗃️</div>
-              <div class="feature-label">basededatos.xlsx</div>
-            </div>
-            <div class="feature-content">
-              <h3>Base de Datos Central</h3>
-              <p>Almacena compradores y usuari@s registrad@s. Autocompleta formularios cuando están loguead@s para una experiencia de navegación y compra más ágil.</p>
-            </div>
-          </div>
-        </div>
-        <div class="guarantee-badge">
-          <div class="badge-icon">✨</div>
-          <div class="badge-text">
-            <strong>Configuración completa incluida</strong><br/>
-            <span>Recibe los 4 archivos Excel pre-configurados con datos de ejemplo, fórmulas funcionales y documentación paso a paso. Cada archivo incluye instrucciones detalladas para personalizar tu contenido, desde la configuración básica hasta funciones avanzadas. Todo list@ para usar desde el primer día.</span>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class='how-it-works-section'>
-      <div class='container'>
-        <div class='how-it-works-header'>
-          <h2 class='how-it-works-title'>¿Cómo funciona? Es súper fácil</h2>
-          <p class='how-it-works-subtitle'>En solo 3 pasos simples tendrás tu LinkBio profesional funcionando</p>
-        </div>
-        <div class='steps-container'>
-          <div class='step-item step-full-width'>
-            <div class='step-number'>1</div>
-            <div class='step-content'>
-              <h3>Crea tu carpeta en Drive y tu cuenta en Cloudflare</h3>
-              <p>
-                1. Crea una carpeta titulada <strong>Linkbio (nombre de marca)</strong> en tu Google Drive y otórganos permisos de editor al correo <strong>linkbio.kolectiva@gmail.com</strong> para que podamos configurar tus archivos.<br/>
-                2. Crea una cuenta en <strong>Cloudflare</strong> usando tu correo y compártenos el acceso (correo o invitación) al mismo correo: <strong>linkbio.kolectiva@gmail.com</strong>.<br/>
-                <a href="https://landing.kolectiva.co/2025/11/crea-una-cuenta-en-cloudflare-y.html" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">Ver tutorial para crear la cuenta en Cloudflare</a><br/>
-                <span style="display:block; margin-top:0.7em; color:#059669;">Si lo deseas, podemos guiarte y ayudarte por medio de Meet. Solo solicítalo en el formulario.</span>
-              <div style="margin-top:1em; font-size:0.98em; color:#333; background:#f9fafb; border-left:4px solid #059669; padding:1em;">
-                <strong>¿Cómo compartir acceso a Cloudflare?</strong><br/>
-                Una vez creada tu cuenta de Cloudflare, en la parte superior derecha haz clic en <strong>+ Add</strong> &gt; <strong>Account member (Invite teammates)</strong>.<br/>
-                Coloca el correo <strong>linkbio.kolectiva@gmail.com</strong>.<br/>
-                Selecciona <strong>Direct add</strong>.<br/>
-                Luego haz clic en <strong>Create policy</strong> y habilítanos acceso de <strong>Administrador</strong> (tercera opción).<br/>
-                Haz clic en el botón azul de la parte de abajo para crear la política.<br/>
-                Finalmente, haz clic en <strong>Invite members</strong>.<br/>
-                Con esto tendremos acceso temporal para configurar la parte visual de tu LinkBio. Cuando terminemos, puedes retirar los permisos sin problema.
-              </div>
-              </p>
-            </div>
-          </div>
-          <div class='steps-grid'>
-            <div class='step-item'>
-              <div class='step-number'>2</div>
-              <div class='step-content'>
-                <h3>Nosotros configuramos todo</h3>
-                <p>Creamos y colocamos los archivos de Excel necesarios en tu carpeta de Drive. Configuramos tu servicio en Cloudflare con tu dominio personalizado o te regalamos un subdominio miempresa.kolectiva.co.</p>
-              </div>
-            </div>
-            <div class='step-item'>
-              <div class='step-number'>3</div>
-              <div class='step-content'>
-                <h3>¡Tu LinkBio está list@!</h3>
-                <p>Solo completa la información en los Excel que preparamos para ti. Tu LinkBio estará funcionando automáticamente.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class='how-it-works-extra' style='margin-top:2.5em; text-align:center; max-width:700px; margin-left:auto; margin-right:auto; color:#333;'>
-          <strong>¿Por qué no pagas hosting ni base de datos?</strong><br />
-          El sistema utiliza tu propio Google Drive y la red gratuita de Cloudflare para alojar y mostrar tus datos. No hay costos ocultos: solo necesitas tus cuentas personales y respetar los límites gratuitos de cada servicio.<br />
-          <b>Cloudflare incluye SSL sin costo para que tu web siempre sea segura.</b><br />
-          <b>¿Hay límites de visitas?</b> El plan gratuito de Cloudflare permite hasta 100.000 visitas al día, suficiente para casi cualquier negocio. Más detalles en la <a href="https://developers.cloudflare.com/workers/platform/limits/" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">documentación oficial</a>.
-        </div>
-      </div>
-    </section>
-    <!-- Comparativa de precios VS -->
-    <section class="pricing-vs-section">
-      <div class="container">
-        <h2 style="text-align:center; font-size:2.1rem; margin-bottom:0.5em; color:#059669;">¿Por qué LinkBio es la mejor inversión?</h2>
-        <p style="text-align:center; max-width:600px; margin:0 auto 2em; font-size:1.15rem; color:#333;">
-          Paga menos, obtén más: LinkBio te da tienda, formularios, personalización y soporte real por una fracción del costo de otras plataformas. <br />Compara y decide con los precios oficiales:
-        </p>
-        <div class="pricing-vs-table" style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
-          <div class="vs-card" style="background:#fff; border-radius:12px; box-shadow:0 2px 12px #0001; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px;">
-            <h3>Shopify Basic</h3>
-            <div><a href="https://www.shopify.com/co/precios" target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas oficiales</a></div>
-            <div class="vs-price">$912.000/año*</div>
-            <div class="vs-note">(19 USD/mes, facturado anual)</div>
-          </div>
-          <div class="vs-card" style="background:#fff; border-radius:12px; box-shadow:0 2px 12px #0001; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px;">
-            <h3>WordPress Commerce</h3>
-            <div><a href="https://wordpress.com/es/pricing/" target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas oficiales</a></div>
-            <div class="vs-price">$1.650.000/año*</div>
-            <div class="vs-note">(34 USD/mes, facturado anual)</div>
-          </div>
-          <div class="vs-card" style="background:#fff; border-radius:12px; box-shadow:0 2px 12px #0001; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px;">
-            <h3>Linktree Premium</h3>
-            <div><a href="https://linktr.ee/s/pricing" target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas oficiales</a></div>
-            <div class="vs-price">$600.000/año*</div>
-            <div class="vs-note">(50.000 COP/mes, facturado anual)</div>
-          </div>
-          <div class="vs-card vs-linkbio" style="background:#10b981; color:#fff; border-radius:12px; box-shadow:0 2px 12px #0002; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px; border:2px solid #059669;">
-            <h3>LinkBio Kolectiva</h3>
-            <div class="vs-price">$360.000/año</div>
-            <div class="vs-price" style="font-size:1.1rem; margin-top:0.5rem;">ó $3.000.000 <span style="font-size:0.9rem;">vitalicio</span></div>
-            <div class="vs-note">Incluye tienda, formularios, soporte y personalización</div>
-          </div>
-        </div>
-        <div class="vs-global-note" style="text-align:center; font-size:0.97em; color:#888; margin:0.7em auto 1.5em; max-width:700px;">
-          *Precios aproximados en COP, consulta los enlaces oficiales para información actualizada.
-        </div>
-        </div>
-
-    </section>
-      <div class="container">
-        <div class="section-title">
-          <h2>Precios claros, resultados reales.</h2>
-          <p>Selecciona el plan ideal para ti y monetiza tu presencia digital</p>
-        </div>
-        <div class="pricing-cards">
-          <!-- Planes de pago (arriba) -->
-          <div class="pricing-paid-plans">
-            <div class="pricing-card animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
-              <div class="plan-name">Plan Anual</div>
-              <div class="plan-price">$360.000 COP<br/><span style='font-size:0.85em; color:#666;'>(≈ $90 USD)</span></div>
-              <div class="plan-period">Pago anual</div>
-              <ul class="plan-features">
-                <li>✅ Login y Registro de usuari@s</li>
-                <li>✅ Panel de administración</li>
-                <li>✅ Editor de botones de enlace</li>
-                <li>✅ Tienda con carrito de compras</li>
-                <li>✅ Publicador de Blogs</li>
-                <li>✅ Portafolio digital</li>
-                <li>✅ Formularios Prediseñados</li>
-                <li>✅ Sistema de reseñas</li>
-                <li>✅ Soporte técnico durante el año</li>
-                <li>✅ Actualizaciones incluidas</li>
-              </ul>
-              <a class="btn-primary" href="#contacto">Seleccionar Plan</a>
-              <div class="plan-support-info" style="margin-top:1em; color:#059669; font-size:0.98em; background:#f9fafb; border-radius:8px; padding:0.7em;">
-                <strong>¿Qué incluye el soporte?</strong><br/>
-                <span style="display:block; text-align:left;">Ayuda personalizada para la configuración inicial, solución de problemas técnicos, asesoría sobre el uso de la plataforma y resolución de dudas sobre tu LinkBio. Puedes contactarnos por email, WhatsApp o solicitar una videollamada por Meet.</span>
-              </div>
-            </div>
-            <div class="pricing-card featured animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
-              <div class="plan-name">Plan Vitalicio</div>
-              <div class="plan-price">$3.000.000 COP<br/><span style='font-size:0.85em; color:#666;'>(≈ $750 USD)</span></div>
-              <div class="plan-period">Pago único</div>
-              <ul class="plan-features">
-                <li>✅ Todas las funciones del plan anual</li>
-                <li>✅ Acceso de por vida</li>
-                <li>✅ Sin renovaciones</li>
-                <li>❌ No incluye soporte, pero puedes solicitarlo opcionalmente por $100.000 COP mensuales (≈ $25 USD)</li>
-        <div class="plan-change-note" style="background:#f9fafb; border-left:4px solid #059669; padding:1em; margin:1em 0;">
-
-          <strong>¿Quieres cambiar de plan?</strong> Si adquieres el Plan Anual y luego deseas cambiar al Plan Vitalicio, podrás hacerlo dentro de los primeros 30 días posteriores a tu compra.<br/>
-          Se te descontará del valor del Plan Vitalicio los $360.000 COP ya pagados por el Plan Anual.<br/>
-          <span style="color:#059669;">Ejemplo: Pagarías $3.000.000 – $360.000 = $2.640.000 COP por el cambio.</span><br/>
-          <span style="color:#b91c1c;">Luego de los 30 días, si en algún momento deseas cambiar al Plan Vitalicio, deberás pagar el precio completo sin descuento.</span>
-        </div>
-              </ul>
-              <a class="btn-primary" href="#contacto">¡Mejor Oferta!</a>
-            </div>
-          </div>
-          <!-- Plan gratuito (abajo, ancho completo) -->
-          <div class="pricing-free-plan">
-            <div class="pricing-card free-card animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
-              <div class="free-plan-content">
-                <div class="free-plan-info">
-                  <div class="plan-name">Plan Gratuito</div>
-                  <div class="plan-price">$0</div>
-                  <div class="plan-period">Para siempre</div>
-                </div>
-                <div class="free-plan-features">
-                  <div class="features-column">
-                    <h4>✅ Incluye:</h4>
-                    <ul>
-                      <li>LinkBio básico</li>
-                      <li>Solo botones de enlaces</li>
-                      <li>Formularios avanzados</li>
-                      <li>Subdominio incluido</li>
-                      <li>Fácil de configurar</li>
-                    </ul>
+          <div class='pricing-cards'>
+              <div class="pricing-paid-plans">
+                  <div class="pricing-paid-plans">
+                      <b:section id='pricing-card-anual' class='pricing-card' maxwidgets='2'>
+                          <b:widget id='Text6' type='Text' title='encabezado' locked='true' visible='true' version='2'>
+                              <b:includable id='main'>
+                                  <b:include name='pricing:plan-card.header' data='{ content: data:content }' />
+                              </b:includable>
+                          </b:widget>
+                          <b:widget id="TextList7" type='TextList' title='Características: anual' locked='true' version='2'>
+                              <b:includable id='main'>
+                                  <b:include name='pricing:plan-card.features' data='{ items: data:items, title: data:title }' />
+                              </b:includable>
+                          </b:widget>
+                      </b:section>
+      
+                      <b:section id='pricing-card-vitalicio' class='pricing-card featured' maxwidgets='2'>
+                          <b:widget id='Text8' type='Text' title='encabezado' locked='true' visible='true' version='2'>
+                              <b:includable id='main'>
+                                  <b:include name='pricing:plan-card.header' data='{ content: data:content }' />
+                              </b:includable>
+                          </b:widget>
+                          <b:widget id="TextList9" type='TextList' title='Características: vitalicio' locked='true' version='2'>
+                              <b:includable id='main'>
+                                  <b:include name='pricing:plan-card.features' data='{ items: data:items, title: data:title }' />
+                              </b:includable>
+                          </b:widget>
+                      </b:section>
                   </div>
-                  <div class="features-column">
-                    <h4>❌ No incluye:</h4>
-                    <ul>
-                      <li>Tienda online</li>
-                      <li>Blog post profesional</li>
-                      <li>Portafolio digital</li>
-                      <li>Reseñas</li>
-                      <li>Soporte técnico</li>
-                    </ul>
-                  </div>
-                </div>
-                <div class="free-plan-cta">
-                  <a class="btn-secondary" href="#contacto">Empezar Gratis</a>
-                </div>
               </div>
-            </div>
+              <!-- Plan gratuito (abajo, ancho completo) -->
+              <b:if cond='!data:view.isLayoutMode'>
+                  <div class="pricing-free-plan">
+                      <div class="pricing-card free-card animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+                          <div class="free-plan-content">
+                          <div class="free-plan-info">
+                              <div class="plan-name">Plan Gratuito</div>
+                              <div class="plan-price">$0</div>
+                              <div class="plan-period">Para siempre</div>
+                          </div>
+                          <div class="free-plan-features">
+                              <div class="features-column">
+                              <h4>✅ Incluye:</h4>
+                              <ul>
+                                  <li>LinkBio básico</li>
+                                  <li>Solo botones de enlaces</li>
+                                  <li>Formularios avanzados</li>
+                                  <li>Subdominio incluido</li>
+                                  <li>Fácil de configurar</li>
+                              </ul>
+                              </div>
+                              <div class="features-column">
+                              <h4>❌ No incluye:</h4>
+                              <ul>
+                                  <li>Tienda online</li>
+                                  <li>Blog post profesional</li>
+                                  <li>Portafolio digital</li>
+                                  <li>Reseñas</li>
+                                  <li>Soporte técnico</li>
+                              </ul>
+                              </div>
+                          </div>
+                          <div class="free-plan-cta">
+                              <a class="btn-secondary" href="#contacto">Empezar Gratis</a>
+                          </div>
+                          </div>
+                      </div>
+                  </div>
+              </b:if>
           </div>
-        </div>
       </div>
-
+    
     <section class='demo-section'>
       <div class='container'>
         <div class='demo-header'>
@@ -1346,184 +1753,191 @@
             </b:widget>
           </b:section>
         </main>
-        <section class="contact" id="contacto">
-          <div class="container">
-            <div class="section-title">
-              <h2>¿List@ para empezar?</h2>
-              <p>Completa el formulario y nosotros nos encargamos de todo. Solo necesitas crear una cuenta en <strong>Cloudflare</strong>, crear una carpeta "Linkbio" en tu Drive y compartir el acceso con nosotros.</p>
-              <div style="background:#f3f4f6; border-left:4px solid #059669; padding:1em; margin:1em 0;">
-                <div style="text-align:left;">
-                  <strong>Instrucciones para el cliente:</strong>
-                  <ol style="margin-left:1.5em;">
-                    <li>Crea una cuenta en <strong>Cloudflare</strong>.</li>
-                    <li>Comparte el acceso con nosotros enviando tu correo o enlace al email: <a href="mailto:linkbio@kolectiva.co">linkbio@kolectiva.co</a></li>
-                    <li>Una vez confirmemos el acceso, procederemos con la configuración de tu servicio.</li>
-                  </ol>
-                  <strong>🚀 Tres simples pasos para empezar:</strong>
-                  <ol style="margin-left:1.5em;">
-                    <li>Elige tu plan.</li>
-                    <li>Realiza tu pago.</li>
-                    <li>Compártenos tu cuenta de Cloudflare (correo o invitación) al email <a href="mailto:linkbio@kolectiva.co">linkbio@kolectiva.co</a>.</li>
-                  </ol>
+        <b:if cond='!data:view.isLayoutMode'>
+          <section class="contact" id="contacto">
+            <div class="container">
+              <div class="section-title">
+                <h2>¿List@ para empezar?</h2>
+                <p>Completa el formulario y nosotros nos encargamos de todo. Solo necesitas crear una cuenta en <strong>Cloudflare</strong>, crear una carpeta "Linkbio" en tu Drive y compartir el acceso con nosotros.</p>
+                <div style="background:#f3f4f6; border-left:4px solid #059669; padding:1em; margin:1em 0;">
+                  <div style="text-align:left;">
+                    <strong>Instrucciones para el cliente:</strong>
+                    <ol style="margin-left:1.5em;">
+                      <li>Crea una cuenta en <strong>Cloudflare</strong>.</li>
+                      <li>Comparte el acceso con nosotros enviando tu correo o enlace al email: <a href="mailto:linkbio@kolectiva.co">linkbio@kolectiva.co</a></li>
+                      <li>Una vez confirmemos el acceso, procederemos con la configuración de tu servicio.</li>
+                    </ol>
+                    <strong>🚀 Tres simples pasos para empezar:</strong>
+                    <ol style="margin-left:1.5em;">
+                      <li>Elige tu plan.</li>
+                      <li>Realiza tu pago.</li>
+                      <li>Compártenos tu cuenta de Cloudflare (correo o invitación) al email <a href="mailto:linkbio@kolectiva.co">linkbio@kolectiva.co</a>.</li>
+                    </ol>
+                  </div>
                 </div>
               </div>
-            </div>
-            <div class="form-container">
-                <form id="contactForm" action="https://formsubmit.co/linkbio.kolectiva@gmail.com" method="POST" target="hidden_iframe">
-                <!-- FormSubmit.co configuration -->
-                <input type="hidden" name="_subject" value="Nueva solicitud de LinkBio" />
-                <input type="hidden" name="_captcha" value="false" />
-                <input type="hidden" name="_template" value="table" />
-                <input type="hidden" name="_next" value="https://formsubmit.co/thanks" />
+              <div class="form-container">
+                  <form id="contactForm" action="https://formsubmit.co/linkbio.kolectiva@gmail.com" method="POST" target="hidden_iframe">
+                  <!-- FormSubmit.co configuration -->
+                  <input type="hidden" name="_subject" value="Nueva solicitud de LinkBio" />
+                  <input type="hidden" name="_captcha" value="false" />
+                  <input type="hidden" name="_template" value="table" />
+                  <input type="hidden" name="_next" value="https://formsubmit.co/thanks" />
 
-                <!-- Hidden iframe to prevent redirect -->
-                <iframe name="hidden_iframe" style="display:none;"></iframe>
+                  <!-- Hidden iframe to prevent redirect -->
+                  <iframe name="hidden_iframe" style="display:none;"></iframe>
 
-                <div class="form-group">
-                  <label for="instagram">Usuari@ de Instagram</label>
-                  <input id="instagram" name="instagram" placeholder="@tunombre" required="required" type="text" />
-                </div>
-                <div class="form-group">
-                  <label for="whatsapp">Número de WhatsApp</label>
-                  <input id="whatsapp" name="whatsapp" placeholder="+57 3001234567" required="required" type="tel" />
-                </div>
-                <div class="form-group">
-                  <label for="email">Correo electrónico</label>
-                  <input id="email" name="email" placeholder="tu@email.com" required="required" type="email" />
-                </div>
-                <div class="form-group">
-                  <label for="driveLink">Enlace de tu carpeta "Linkbio" en Google Drive</label>
-                  <input id="driveLink" name="driveLink" placeholder="https://drive.google.com/drive/folders/..." required="required" type="url" />
-                  <small style="color: #666; font-size: 0.8rem; margin-top: 0.5rem; display: block;">
-                    <strong>Instrucciones:</strong><br/>
-                    1. Crea una carpeta titulada <strong>Linkbio (nombre de marca)</strong> en tu Google Drive<br/>
-                    2. Comparte la carpeta con acceso de <strong>Editor</strong> a: <strong>linkbio.kolectiva@gmail.com</strong><br/>
-                    3. Copia y pega aquí el enlace de la carpeta<br/>
-                    4. Una vez configurado todo, podrás retirar el acceso si lo deseas
-                  </small>
-                </div>
-                <div class="form-group">
-                  <label for="domain">Dominio personalizado (opcional)</label>
-                  <input id="domain" name="domain" placeholder="miempresa.com (si no tienes, te regalamos un subdominio)" type="text" />
-                  <small style="color: #666; font-size: 0.8rem; margin-top: 0.5rem; display: block;">Si no tienes dominio propio, te proporcionamos un subdominio gratuito como: <strong>miempresa.kolectiva.co</strong></small>
-                </div>
-                <div class="form-group">
-                  <label for="plan">Plan seleccionado</label>
-                  <select id="plan" name="plan" required="required" style="width: 100%; padding: 1rem; border: 2px solid #e5e7eb; border-radius: 10px; font-size: 1rem;">
-                    <option value="">Selecciona un plan</option>
-                    <option value="gratuito">Plan Gratuito - $0 COP</option>
-                    <option value="anual">Plan Anual - $360.000 COP</option>
-                    <option value="vitalicio">Plan Vitalicio - $3.000.000 COP</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="vendedor">Vendedor asignado</label>
-                  <select id="vendedor" name="vendedor" required="required" style="width: 100%; padding: 1rem; border: 2px solid #e5e7eb; border-radius: 10px; font-size: 1rem;">
-                    <option value="">Selecciona un vendedor</option>
-                  </select>
-                  <small style="color: #666; font-size: 0.8rem; margin-top: 0.5rem; display: block;">Elige el vendedor que te está asesorando o que te contactó.</small>
-                </div>
-                <div class="form-group">
-                  <label for="comments">Comentarios o dudas (opcional)</label>
-                  <textarea id="comments" name="comments" placeholder="Escribe aquí cualquier pregunta o requerimiento especial..."></textarea>
-                </div>
-                <div class="form-group">
-                  <input type="checkbox" id="privacyPolicy" name="privacyPolicy" required="required" />
-                  <label for="privacyPolicy" style="display:inline;">He leído y acepto la <a href="https://landing.kolectiva.co/p/privacy-policy.html" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">Política de Privacidad</a> y los <a href="https://landing.kolectiva.co/p/terminos-y-condiciones.html" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">Términos y Condiciones</a> de la página.</label>
-                </div>
-                <button class="form-submit" type="submit">
-                  🚀 Enviar solicitud y empezar
-                </button>
-                <script>
-                  // Llenar el selector de vendedores solo con el campo 'Nombre' desde el AppScript
-                  fetch('https://script.google.com/macros/s/AKfycbxY3_KL6WIXPXMvTQxa-8b9OUe8EDplEQkeqrE8XYIr0bwCZu2nuh5MHoJijuz3SL1AUg/exec')
-                    .then(response => response.json())
-                    .then(data => {
-                      var vendedorSelect = document.getElementById('vendedor');
-                      if (Array.isArray(data)) {
-                        data.forEach(function(vendedor) {
-                          if (vendedor.Nombre) {
-                            var option = document.createElement('option');
-                            option.value = vendedor.Nombre;
-                            option.textContent = vendedor.Nombre;
-                            vendedorSelect.appendChild(option);
-                          }
-                        });
-                      }
-                    })
-                    .catch(() => {
-                      var vendedorSelect = document.getElementById('vendedor');
-                      var option = document.createElement('option');
-                      option.value = '';
-                      option.textContent = 'No disponible';
-                      vendedorSelect.appendChild(option);
+                  <div class="form-group">
+                    <label for="instagram">Usuari@ de Instagram</label>
+                    <input id="instagram" name="instagram" placeholder="@tunombre" required="required" type="text" />
+                  </div>
+                  <div class="form-group">
+                    <label for="whatsapp">Número de WhatsApp</label>
+                    <input id="whatsapp" name="whatsapp" placeholder="+57 3001234567" required="required" type="tel" />
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input id="email" name="email" placeholder="tu@email.com" required="required" type="email" />
+                  </div>
+                  <div class="form-group">
+                    <label for="driveLink">Enlace de tu carpeta "Linkbio" en Google Drive</label>
+                    <input id="driveLink" name="driveLink" placeholder="https://drive.google.com/drive/folders/..." required="required" type="url" />
+                    <small style="color: #666; font-size: 0.8rem; margin-top: 0.5rem; display: block;">
+                      <strong>Instrucciones:</strong><br/>
+                      1. Crea una carpeta titulada <strong>Linkbio (nombre de marca)</strong> en tu Google Drive<br/>
+                      2. Comparte la carpeta con acceso de <strong>Editor</strong> a: <strong>linkbio.kolectiva@gmail.com</strong><br/>
+                      3. Copia y pega aquí el enlace de la carpeta<br/>
+                      4. Una vez configurado todo, podrás retirar el acceso si lo deseas
+                    </small>
+                  </div>
+                  <div class="form-group">
+                    <label for="domain">Dominio personalizado (opcional)</label>
+                    <input id="domain" name="domain" placeholder="miempresa.com (si no tienes, te regalamos un subdominio)" type="text" />
+                    <small style="color: #666; font-size: 0.8rem; margin-top: 0.5rem; display: block;">Si no tienes dominio propio, te proporcionamos un subdominio gratuito como: <strong>miempresa.kolectiva.co</strong></small>
+                  </div>
+                  <div class="form-group">
+                    <label for="plan">Plan seleccionado</label>
+                    <select id="plan" name="plan" required="required" style="width: 100%; padding: 1rem; border: 2px solid #e5e7eb; border-radius: 10px; font-size: 1rem;">
+                      <option value="">Selecciona un plan</option>
+                      <option value="gratuito">Plan Gratuito - $0 COP</option>
+                      <option value="anual">Plan Anual - $360.000 COP</option>
+                      <option value="vitalicio">Plan Vitalicio - $3.000.000 COP</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="vendedor">Vendedor asignado</label>
+                    <select id="vendedor" name="vendedor" required="required" style="width: 100%; padding: 1rem; border: 2px solid #e5e7eb; border-radius: 10px; font-size: 1rem;">
+                      <option value="">Selecciona un vendedor</option>
+                    </select>
+                    <small style="color: #666; font-size: 0.8rem; margin-top: 0.5rem; display: block;">Elige el vendedor que te está asesorando o que te contactó.</small>
+                  </div>
+                  <div class="form-group">
+                    <label for="comments">Comentarios o dudas (opcional)</label>
+                    <textarea id="comments" name="comments" placeholder="Escribe aquí cualquier pregunta o requerimiento especial..."></textarea>
+                  </div>
+                  <div class="form-group">
+                    <input type="checkbox" id="privacyPolicy" name="privacyPolicy" required="required" />
+                    <label for="privacyPolicy" style="display:inline;">He leído y acepto la <a href="https://landing.kolectiva.co/p/privacy-policy.html" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">Política de Privacidad</a> y los <a href="https://landing.kolectiva.co/p/terminos-y-condiciones.html" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">Términos y Condiciones</a> de la página.</label>
+                  </div>
+                  <button class="form-submit" type="submit">
+                    🚀 Enviar solicitud y empezar
+                  </button>
+                  <script>
+                    // Llenar el selector de vendedores solo con el campo 'Nombre' desde el AppScript
+                    fetch('https://script.google.com/macros/s/AKfycbxY3_KL6WIXPXMvTQxa-8b9OUe8EDplEQkeqrE8XYIr0bwCZu2nuh5MHoJijuz3SL1AUg/exec')
+                      .then(response => response.json())
+                      .then(data => {
+                        var vendedorSelect = document.getElementById('vendedor');
+                        if (Array.isArray(data)) {
+                          data.forEach(function(vendedor) {
+                            if (vendedor.Nombre) {
+                              var option = document.createElement('option');
+                              option.value = vendedor.Nombre;
+                              option.textContent = vendedor.Nombre;
+                              vendedorSelect.appendChild(option);
+                            }
+                          });
+                        }
+                      })
+                      .catch(() => {
+                        var vendedorSelect = document.getElementById('vendedor');
+                        var option = document.createElement('option');
+                        option.value = '';
+                        option.textContent = 'No disponible';
+                        vendedorSelect.appendChild(option);
+                      });
+
+                    document.getElementById('contactForm').addEventListener('submit', function(e) {
+                      e.preventDefault();
+                      var form = e.target;
+                      var dataArr = [
+                        'Instagram: ' + form.instagram.value,
+                        'WhatsApp: ' + form.whatsapp.value,
+                        'Email: ' + form.email.value,
+                        'Drive: ' + form.driveLink.value,
+                        'Dominio: ' + form.domain.value,
+                        'Plan: ' + form.plan.value,
+                        'Vendedor: ' + form.vendedor.value,
+                        'Comentarios: ' + (form.comments.value || '-')
+                      ];
+                      var data = dataArr.filter(Boolean).join('\n');
+                      // Enviar el formulario a FormSubmit
+                      var iframe = document.querySelector('iframe[name="hidden_iframe"]');
+                      form.target = 'hidden_iframe';
+                      form.submit();
+                      // Redirigir a WhatsApp en nueva pestaña con los datos
+                      setTimeout(function() {
+                        var msg = encodeURIComponent('Solicitud LinkBio:%0A' + data.replace(/\n/g, '%0A'));
+                        window.open('https://wa.me/573115093291?text=' + msg, '_blank');
+                      }, 1200);
                     });
-
-                  document.getElementById('contactForm').addEventListener('submit', function(e) {
-                    e.preventDefault();
-                    var form = e.target;
-                    var dataArr = [
-                      'Instagram: ' + form.instagram.value,
-                      'WhatsApp: ' + form.whatsapp.value,
-                      'Email: ' + form.email.value,
-                      'Drive: ' + form.driveLink.value,
-                      'Dominio: ' + form.domain.value,
-                      'Plan: ' + form.plan.value,
-                      'Vendedor: ' + form.vendedor.value,
-                      'Comentarios: ' + (form.comments.value || '-')
-                    ];
-                    var data = dataArr.filter(Boolean).join('\n');
-                    // Enviar el formulario a FormSubmit
-                    var iframe = document.querySelector('iframe[name="hidden_iframe"]');
-                    form.target = 'hidden_iframe';
-                    form.submit();
-                    // Redirigir a WhatsApp en nueva pestaña con los datos
-                    setTimeout(function() {
-                      var msg = encodeURIComponent('Solicitud LinkBio:%0A' + data.replace(/\n/g, '%0A'));
-                      window.open('https://wa.me/573115093291?text=' + msg, '_blank');
-                    }, 1200);
-                  });
-                </script>
-              </form>
+                  </script>
+                </form>
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        </b:if>
         <footer class='footer'>
-          <div class="footer-legal" style="text-align:center; margin:1em 0; font-size:0.97em; color:#666;">
-            <a href="https://landing.kolectiva.co/p/privacy-policy.html" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline; margin-right:1em;">Política de Privacidad</a>
-            <a href="https://landing.kolectiva.co/p/terminos-y-condiciones.html" target="_blank" rel="noopener" style="color:#059669; text-decoration:underline;">Términos y Condiciones</a>
-          </div>
-          <div class="footer-content">
-            <h3>🔗 LinkBio Kolectiva</h3>
-            <p>Transformamos tu presencia digital en una herramienta de ventas poderosa</p>
-            <div class="social-links">
-              <a href="https://instagram.com/kolectiva.co" target="_blank" rel="noopener" title="Instagram">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                  <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                </svg>
-              </a>
-              <a href="https://wa.me/573115093291" target="_blank" rel="noopener" title="WhatsApp">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z"></path>
-                  <path d="M9 10a3 3 0 0 1 5 3l-1 3h-2l-1-3z"></path>
-                </svg>
-              </a>
-              <a href="mailto:hola@kolectiva.co" title="Email">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                  <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-              </a>
-              <a href="https://facebook.com/kolectiva.co" target="_blank" rel="noopener" title="Facebook">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                </svg>
-              </a>
-            </div>
-            <p>© 2025 LinkBio Kolectiva. Todos los derechos reservados.</p>
-          </div>
+          <b:section id='footer-legal' maxwidgets='1'>
+            <b:widget id='PageList10' type='PageList' title='Legal' locked='true' version='2'>
+              <b:includable id='main'>
+                <div class="footer-legal" style="text-align:center;margin:1em 0;font-size:0.97em;color:#666;display: flex;justify-content: center;gap: 1em;flex-wrap: wrap;">
+                  <b:loop var='link' values='data:links'>
+                    <a expr:href='data:link.href' style='color:#059669; text-decoration:underline;'><data:link.title /></a>
+                  </b:loop>
+                </div>
+              </b:includable>
+            </b:widget>
+          </b:section>
+          
+          <b:section id="footer" class="footer-content" maxwidgets='3'>
+            <b:widget id='Text9' type='Text' title='Sobre la web' locked='true' version='2'>
+                <b:includable id='main'>
+                  <h3>🔗 <data:title/></h3>
+                  <p style="margin-top:0;margin-bottom:2rem;font-size:1rem;opacity:0.8;"><data:content/></p>
+                </b:includable>
+            </b:widget>
+          
+            <b:widget id='LinkList9' type='LinkList' title='Redes sociales' locked='true' version='2'>
+              <b:includable id='main'>
+                <ul class='social-links'>
+                  <b:loop var='link' values='data:links'>
+                    <a expr:href='data:link.target'><b:include name='@meteor' data='{ icon: data:link.name }' /></a>
+                  </b:loop>
+                </ul>
+              </b:includable>
+            </b:widget>
+            
+            <b:widget id='Text10' type='Text' title='Derechos de autor' locked='true' visible='true' version='2'>
+                <b:includable id='main'>
+                  <b:if cond='data:content'>
+                      <p><data:content/></p>
+                    <b:else/>
+                      <p>© 2025 LinkBio Kolectiva. Todos los derechos reservados.</p>
+                  </b:if>
+                </b:includable>
+            </b:widget>
+          </b:section>
         </footer>
 
   </div>

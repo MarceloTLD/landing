@@ -1,0 +1,24 @@
+<b:widget id="TextList1" type='TextList' title='Showcase' locked='true'>
+    <b:includable id='main'>
+        <div class="features-showcase">
+            <b:loop values='data:items' var='item'>
+                <b:if cond='contains(data:item, "{") and contains(data:item, "}")'>
+                    <b:with var='obj' expr:value='data:item'>
+                        <div class="feature-item animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+                            <div class="feature-visual">
+                                <div class="feature-icon" style="animation: 3s ease-in-out 0.5s infinite normal none running float;"><data:obj.icon/></div>
+                                <div class="feature-label"><data:obj.label/></div>
+                            </div>
+                            <div class="feature-content">
+                                <h3><data:obj.title/></h3>
+                                <p><data:obj.description/></p>
+                            </div>
+                        </div>
+                    </b:with>
+                <b:else/>
+                    <data:item/>
+                </b:if>
+            </b:loop>
+        </div>
+    </b:includable>
+</b:widget>

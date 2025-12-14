@@ -1,0 +1,22 @@
+<b:includable id='pricing:plan-card.features'>
+    <ul class='plan-features'>
+        <b:loop values='data:items' var='item'>
+            <li><data:item /></li>
+        </b:loop>
+    </ul>
+    <b:if cond='data:title == "Características: anual"'>
+        <a class="btn-primary" href="#contacto">Seleccionar Plan</a>
+        <div class="plan-support-info" style="margin-top:1em; color:#059669; font-size:0.98em; background:#f9fafb; border-radius:8px; padding:0.7em;">
+            <strong>¿Qué incluye el soporte?</strong><br/>
+            <span style="display:block; text-align:left;">Ayuda personalizada para la configuración inicial, solución de problemas técnicos, asesoría sobre el uso de la plataforma y resolución de dudas sobre tu LinkBio. Puedes contactarnos por email, WhatsApp o solicitar una videollamada por Meet.</span>
+        </div>
+        <b:elseif cond='data:title == "Características: vitalicio"' />
+        <div class="plan-change-note" style="background:#f9fafb; border-left:4px solid #059669; padding:1em; margin:1em 0;" bis_skin_checked="1">
+            <strong>¿Quieres cambiar de plan?</strong> Si adquieres el Plan Anual y luego deseas cambiar al Plan Vitalicio, podrás hacerlo dentro de los primeros 30 días posteriores a tu compra.<br/>
+                    Se te descontará del valor del Plan Vitalicio los $360.000 COP ya pagados por el Plan Anual.<br/>
+            <span style="color:#059669;">Ejemplo: Pagarías $3.000.000 – $360.000 = $2.640.000 COP por el cambio.</span><br/>
+            <span style="color:#b91c1c;">Luego de los 30 días, si en algún momento deseas cambiar al Plan Vitalicio, deberás pagar el precio completo sin descuento.</span>
+        </div>
+        <a class="btn-primary" href="#contacto">¡Mejor Oferta!</a>
+    </b:if>
+</b:includable>

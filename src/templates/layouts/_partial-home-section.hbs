@@ -1,0 +1,116 @@
+{{!-- Hero Section --}}
+<b:section id='home-hero-section' maxwidgets='1'>
+    <b:widget id='Text1' type='Text' title='Hero' locked='true'>
+        <b:widget-settings>
+          <b:widget-setting name='content'>{title: "Gestiona todo tu contenido con un solo link &lt;br/>y una hoja de Excel.", description: "Crea tu LinkBio profesional con tienda, blog, portafolio, formularios y más. Todo administrado fácilmente desde Google Sheets. ¡Sin complicaciones técnicas!"}</b:widget-setting>
+        </b:widget-settings>
+        {{> hero-section}}
+    </b:widget>
+</b:section>
+
+
+{{!-- Features Section --}}
+<section class='features-section' id='caracteristicas'>
+    <b:section id='home-features-section' maxwidgets='3' class="container">
+        {{!-- Features content --}}
+        {{> features-content}}
+
+        {{!-- Features showcase --}}
+        {{> features-showcase}}
+
+        {{!-- Guarantee badge --}}
+        {{> guarantee-badge}}
+    </b:section>
+</section>
+
+{{!-- How It Works Section --}}
+<section class='how-it-works-section'>
+    <div class='container'>
+        <b:section id="how-it-works-home-section" maxwidgets='1'>
+            {{> how-it-works-header }}
+        </b:section>
+        <div class='steps-container'>
+            <b:section id='how-it-works-steps-first' maxwidgets='1'>
+                {{> how-it-works-step-first }}
+            </b:section>
+            <b:section id='how-it-works-steps-grid' class='steps-grid' maxwidgets='2'>
+                {{> how-it-works-step-second }}
+                {{> how-it-works-step-third }}
+            </b:section>
+        </div>
+        <b:section id='how-it-works-extra' maxwidgets='1'>
+            {{> how-it-works-extra }}
+        </b:section>
+    </div>
+</section>
+
+{{!-- Comparativa de precios VS --}}
+{{> pricing-vs-section }}
+
+{{!-- Plan Anual/Vitalicio --}}
+<div class='container'>
+    <div class="section-title">
+        <h2>Precios claros, resultados reales.</h2>
+        <p>Selecciona el plan ideal para ti y monetiza tu presencia digital</p>
+    </div>
+    <div class='pricing-cards'>
+        <div class="pricing-paid-plans">
+            <div class="pricing-paid-plans">
+                {{!-- Plan Anual --}}
+                <b:section id='pricing-card-anual' class='pricing-card' maxwidgets='2'>
+                    {{!-- Encabezado --}}
+                    {{> pricing-card-header index=6}}
+                    {{!-- Features --}}
+                    {{> pricing-card-features title="Características: anual" index=7}}
+                </b:section>
+
+                {{!-- Plan vitalicio --}}
+                <b:section id='pricing-card-vitalicio' class='pricing-card featured' maxwidgets='2'>
+                    {{!-- Encabezado --}}
+                    {{> pricing-card-header index=8}}
+                    {{!-- Features --}}
+                    {{> pricing-card-features title="Características: vitalicio" index=9}}
+                </b:section>
+            </div>
+        </div>
+        <!-- Plan gratuito (abajo, ancho completo) -->
+        <b:if cond='!data:view.isLayoutMode'>
+            <div class="pricing-free-plan">
+                <div class="pricing-card free-card animate-fade-in" style="opacity: 1; transform: translateY(0px); transition: opacity 0.8s, transform 0.8s;">
+                    <div class="free-plan-content">
+                    <div class="free-plan-info">
+                        <div class="plan-name">Plan Gratuito</div>
+                        <div class="plan-price">$0</div>
+                        <div class="plan-period">Para siempre</div>
+                    </div>
+                    <div class="free-plan-features">
+                        <div class="features-column">
+                        <h4>✅ Incluye:</h4>
+                        <ul>
+                            <li>LinkBio básico</li>
+                            <li>Solo botones de enlaces</li>
+                            <li>Formularios avanzados</li>
+                            <li>Subdominio incluido</li>
+                            <li>Fácil de configurar</li>
+                        </ul>
+                        </div>
+                        <div class="features-column">
+                        <h4>❌ No incluye:</h4>
+                        <ul>
+                            <li>Tienda online</li>
+                            <li>Blog post profesional</li>
+                            <li>Portafolio digital</li>
+                            <li>Reseñas</li>
+                            <li>Soporte técnico</li>
+                        </ul>
+                        </div>
+                    </div>
+                    <div class="free-plan-cta">
+                        <a class="btn-secondary" href="#contacto">Empezar Gratis</a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </b:if>
+    </div>
+</div>

@@ -1,0 +1,24 @@
+<b:widget id="TextList2" type='TextList' title='Comparativa de precios' locked='true'>
+    <b:includable id='main'>
+        <div class='pricing-vs-table' style='display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;'>
+            <b:loop values='data:items' var='item'>
+                <b:if cond='contains(data:item, "{") and contains(data:item, "}")'>
+                    <b:with var='obj' expr:value='data:item'>
+                    <div class="vs-card">
+                        <b:attr cond='!data:obj.highlight' name='style' value='background:#fff; border-radius:12px; box-shadow:0 2px 12px #0001; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px;' />
+                        <b:attr cond='data:obj.highlight' name='style' value='background:#10b981; color:#fff; border-radius:12px; box-shadow:0 2px 12px #0002; padding:1.5rem; min-width:220px; flex:1 1 220px; max-width:260px; border:2px solid #059669;' />
+                        <h3><data:obj.title/></h3>
+                        <b:if cond='data:obj.url'>
+                            <div><a expr:href='data:obj.url' target="_blank" rel="noopener" style="font-size:0.95em; color:#059669; text-decoration:underline; display:inline-block; margin-bottom:0.3em;">Ver tarifas oficiales</a></div>
+                        </b:if>
+                        <div class="vs-price"><data:obj.price/></div>
+                        <div class="vs-note"><data:obj.note/></div>
+                    </div>
+                    </b:with>
+                <b:else/>
+                    <data:item/>
+                </b:if>
+            </b:loop>
+        </div>
+    </b:includable>
+</b:widget>
